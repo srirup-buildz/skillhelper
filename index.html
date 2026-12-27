@@ -1,0 +1,3167 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0b0918" id="themeColorMeta">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SkillGraph – Discover Your Dream Job & Skill Roadmap</title>
+<meta name="description" content="Upload your resume, pick a target job or paste a job description, and get your skill gap, an interactive dependency graph, a personalised learning roadmap and projects.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%238b5cf6'/%3E%3Cstop offset='100%25' stop-color='%23fb923c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='32' cy='32' r='18' fill='url(%23g)'/%3E%3Cellipse cx='32' cy='32' rx='28' ry='9' fill='none' stroke='%23fb923c' stroke-width='4' transform='rotate(-22 32 32)'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
+<style>
+/* ==================== THEME TOKENS ==================== */
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0b0918;
+  --bg-elev: #120f26;
+  --bg-grad-1: rgba(124, 58, 237, 0.28);
+  --bg-grad-2: rgba(251, 146, 60, 0.16);
+  --bg-grad-3: rgba(192, 38, 211, 0.16);
+  --nav-bg: rgba(14, 11, 30, 0.72);
+  --nav-border: rgba(167, 139, 250, 0.16);
+  --surf: rgba(22, 18, 44, 0.78);
+  --surf-solid: #16122c;
+  --surf-2: rgba(31, 25, 62, 0.72);
+  --surf-hover: rgba(42, 34, 82, 0.85);
+  --ink: #f6f3ff;
+  --ink-soft: #d9d2f4;
+  --mute: #a39bc7;
+  --line: rgba(167, 139, 250, 0.18);
+  --line-strong: rgba(167, 139, 250, 0.34);
+  --purple: #8b5cf6;
+  --purple-deep: #6d28d9;
+  --purple-glow: rgba(139, 92, 246, 0.42);
+  --magenta: #d946ef;
+  --orange: #fb923c;
+  --orange-glow: rgba(251, 146, 60, 0.35);
+  --have: #34d399;
+  --have-bg: rgba(16, 185, 129, 0.16);
+  --have-border: rgba(52, 211, 153, 0.42);
+  --miss: #fbbf24;
+  --miss-bg: rgba(245, 158, 11, 0.15);
+  --miss-border: rgba(251, 191, 36, 0.42);
+  --shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 18px 46px rgba(0, 0, 0, 0.42);
+  --shadow-glow: 0 12px 36px rgba(139, 92, 246, 0.32), 0 6px 20px rgba(251, 146, 60, 0.18);
+  --wave-1: rgba(124, 58, 237, 0.20);
+  --wave-2: rgba(251, 146, 60, 0.13);
+  --wave-3: rgba(192, 38, 211, 0.15);
+  --pill-bg: rgba(139, 92, 246, 0.18);
+  --pill-border: rgba(167, 139, 250, 0.32);
+  --pill-ink: #ddd6fe;
+  --search-bg: rgba(24, 19, 48, 0.9);
+  --star-opacity: 0.7;
+  --c-blue: rgba(56, 189, 248, 0.13);
+  --c-blue-b: rgba(56, 189, 248, 0.28);
+  --c-violet: rgba(139, 92, 246, 0.15);
+  --c-violet-b: rgba(167, 139, 250, 0.30);
+  --c-peach: rgba(251, 146, 60, 0.13);
+  --c-peach-b: rgba(251, 146, 60, 0.28);
+  --c-pink: rgba(236, 72, 153, 0.13);
+  --c-pink-b: rgba(244, 114, 182, 0.28);
+  --c-mint: rgba(52, 211, 153, 0.12);
+  --c-mint-b: rgba(52, 211, 153, 0.28);
+  --c-indigo: rgba(99, 102, 241, 0.15);
+  --c-indigo-b: rgba(129, 140, 248, 0.30);
+  --arrow-bg: rgba(139, 92, 246, 0.22);
+  --arrow-ink: #e9d5ff;
+  --input-bg: rgba(12, 9, 26, 0.75);
+  --spotlight: rgba(167, 139, 250, 0.14);
+  --tooltip-bg: rgba(15, 11, 34, 0.96);
+  --graph-edge: rgba(167, 139, 250, 0.28);
+  --graph-edge-hot: #fbbf24;
+  --char-aura: rgba(139, 92, 246, 0.32);
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f9f6ff;
+  --bg-elev: #ffffff;
+  --bg-grad-1: rgba(167, 139, 250, 0.30);
+  --bg-grad-2: rgba(253, 186, 116, 0.24);
+  --bg-grad-3: rgba(244, 114, 182, 0.16);
+  --nav-bg: rgba(255, 255, 255, 0.80);
+  --nav-border: rgba(124, 58, 237, 0.12);
+  --surf: rgba(255, 255, 255, 0.88);
+  --surf-solid: #ffffff;
+  --surf-2: rgba(245, 240, 255, 0.86);
+  --surf-hover: #ffffff;
+  --ink: #221b3d;
+  --ink-soft: #413763;
+  --mute: #6b618a;
+  --line: rgba(124, 58, 237, 0.14);
+  --line-strong: rgba(124, 58, 237, 0.28);
+  --purple: #7c3aed;
+  --purple-deep: #6d28d9;
+  --purple-glow: rgba(124, 58, 237, 0.28);
+  --magenta: #c026d3;
+  --orange: #f97316;
+  --orange-glow: rgba(249, 115, 22, 0.25);
+  --have: #059669;
+  --have-bg: #d1fae5;
+  --have-border: #34d399;
+  --miss: #b45309;
+  --miss-bg: #fef3c7;
+  --miss-border: #fbbf24;
+  --shadow-sm: 0 6px 20px rgba(76, 29, 149, 0.07);
+  --shadow-md: 0 18px 44px rgba(76, 29, 149, 0.11);
+  --shadow-glow: 0 14px 32px rgba(124, 58, 237, 0.26), 0 6px 18px rgba(249, 115, 22, 0.22);
+  --wave-1: rgba(196, 181, 253, 0.42);
+  --wave-2: rgba(254, 215, 170, 0.44);
+  --wave-3: rgba(245, 208, 254, 0.38);
+  --pill-bg: #f3ecff;
+  --pill-border: rgba(124, 58, 237, 0.18);
+  --pill-ink: #6d28d9;
+  --search-bg: #ffffff;
+  --star-opacity: 0;
+  --c-blue: #eaf6ff;
+  --c-blue-b: #cfe9fc;
+  --c-violet: #f3efff;
+  --c-violet-b: #dfd5ff;
+  --c-peach: #fff2ea;
+  --c-peach-b: #ffe0cc;
+  --c-pink: #fdf0f8;
+  --c-pink-b: #f7d7ec;
+  --c-mint: #ebf9f4;
+  --c-mint-b: #c7efe0;
+  --c-indigo: #eef0ff;
+  --c-indigo-b: #d6dbff;
+  --arrow-bg: #f2ebff;
+  --arrow-ink: #7c3aed;
+  --input-bg: #fbfaff;
+  --spotlight: rgba(124, 58, 237, 0.08);
+  --tooltip-bg: rgba(34, 27, 61, 0.95);
+  --graph-edge: #cfc5ec;
+  --graph-edge-hot: #ea580c;
+  --char-aura: rgba(167, 139, 250, 0.22);
+}
+
+/* ==================== RESET & BASE ==================== */
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; }
+html, body { margin: 0; min-height: 100%; overflow-x: hidden; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  font-size: 15.5px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 24px);
+  transition: background 0.45s cubic-bezier(0.22, 1, 0.36, 1), color 0.35s ease;
+  position: relative;
+}
+
+h1, h2, h3, h4, .brand-name, .font-display {
+  font-family: "Outfit", "Plus Jakarta Sans", system-ui, sans-serif;
+  letter-spacing: -0.025em;
+  margin: 0;
+}
+
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; background: none; border: 0; }
+a { color: inherit; text-decoration: none; }
+
+:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+
+/* ==================== AMBIENT COSMIC BACKDROP ==================== */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(78px);
+  opacity: 0.9;
+  will-change: transform;
+  animation: orbFloat 18s ease-in-out infinite;
+}
+.orb-1 {
+  width: 520px; height: 520px;
+  background: var(--bg-grad-1);
+  top: -160px; left: -120px;
+}
+.orb-2 {
+  width: 460px; height: 460px;
+  background: var(--bg-grad-2);
+  top: 40px; right: -120px;
+  animation-delay: -6s;
+  animation-duration: 22s;
+}
+.orb-3 {
+  width: 500px; height: 500px;
+  background: var(--bg-grad-3);
+  bottom: -180px; left: 26%;
+  animation-delay: -11s;
+  animation-duration: 25s;
+}
+.stars {
+  position: absolute;
+  inset: 0;
+  opacity: var(--star-opacity);
+  transition: opacity 0.6s ease;
+  background-image:
+    radial-gradient(1.5px 1.5px at 8% 14%, #fff 80%, transparent 100%),
+    radial-gradient(1.2px 1.2px at 18% 42%, #ddd6fe 80%, transparent 100%),
+    radial-gradient(1.8px 1.8px at 29% 19%, #fff 80%, transparent 100%),
+    radial-gradient(1px 1px at 42% 8%, #fde68a 80%, transparent 100%),
+    radial-gradient(1.4px 1.4px at 56% 24%, #fff 80%, transparent 100%),
+    radial-gradient(1.2px 1.2px at 69% 12%, #c4b5fd 80%, transparent 100%),
+    radial-gradient(1.6px 1.6px at 81% 31%, #fff 80%, transparent 100%),
+    radial-gradient(1.1px 1.1px at 91% 17%, #fed7aa 80%, transparent 100%),
+    radial-gradient(1.3px 1.3px at 12% 72%, #fff 80%, transparent 100%),
+    radial-gradient(1.2px 1.2px at 34% 64%, #c4b5fd 80%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 64% 78%, #fff 80%, transparent 100%),
+    radial-gradient(1.2px 1.2px at 86% 68%, #ddd6fe 80%, transparent 100%);
+  animation: twinkle 6s ease-in-out infinite alternate;
+}
+@keyframes orbFloat {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(28px, 22px, 0) scale(1.06); }
+}
+@keyframes twinkle {
+  from { opacity: calc(var(--star-opacity) * 0.65); }
+  to { opacity: var(--star-opacity); }
+}
+
+/* ==================== LAYOUT CONTAINER ==================== */
+.wrap {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 22px;
+}
+
+/* ==================== HEADER / NAVBAR ==================== */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  padding-top: env(safe-area-inset-top, 0px);
+  background: var(--nav-bg);
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  border-bottom: 1px solid var(--nav-border);
+  transition: background 0.4s ease, border-color 0.4s ease, box-shadow 0.3s ease;
+}
+.topbar.scrolled { box-shadow: var(--shadow-sm); }
+.topbar-inner {
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: "Outfit", sans-serif;
+  font-weight: 800;
+  font-size: 1.4rem;
+  letter-spacing: -0.03em;
+  user-select: none;
+}
+.brand-logo {
+  width: 38px; height: 38px;
+  display: grid; place-items: center;
+  filter: drop-shadow(0 4px 12px var(--purple-glow));
+  transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.brand:hover .brand-logo { transform: rotate(-14deg) scale(1.1); }
+.brand-word-1 { color: var(--purple); }
+[data-theme="dark"] .brand-word-1 { color: #b794f6; }
+.brand-word-2 {
+  background: linear-gradient(95deg, #fb923c, #f97316);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.nav-right { display: flex; align-items: center; gap: 8px; }
+.nav-tabs { display: flex; align-items: center; gap: 6px; }
+.nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 15px;
+  border-radius: 99px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--mute);
+  position: relative;
+  transition: color 0.25s ease, background 0.25s ease, transform 0.2s ease;
+}
+.nav-btn svg { width: 17px; height: 17px; }
+.nav-btn:hover { color: var(--ink); background: var(--pill-bg); }
+.nav-btn.active {
+  color: var(--purple);
+  background: var(--pill-bg);
+}
+[data-theme="dark"] .nav-btn.active { color: #ddd6fe; }
+.nav-btn.active::after {
+  content: "";
+  position: absolute;
+  left: 16px; right: 16px; bottom: 2px;
+  height: 2.5px;
+  border-radius: 99px;
+  background: linear-gradient(90deg, var(--purple), var(--orange));
+}
+.plan-badge {
+  min-width: 18px; height: 18px;
+  padding: 0 5px;
+  border-radius: 99px;
+  background: linear-gradient(135deg, var(--purple), var(--orange));
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  display: inline-grid;
+  place-items: center;
+}
+
+/* Theme Toggle Pill */
+.theme-toggle {
+  position: relative;
+  width: 60px; height: 32px;
+  border-radius: 99px;
+  background: var(--surf-2);
+  border: 1.5px solid var(--line-strong);
+  padding: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: background 0.4s ease, border-color 0.4s ease, box-shadow 0.3s ease;
+}
+.theme-toggle:hover { box-shadow: 0 0 0 4px var(--purple-glow); }
+.theme-thumb {
+  position: absolute;
+  top: 2.5px; left: 3px;
+  width: 24px; height: 24px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #7c3aed, #a855f7);
+  box-shadow: 0 2px 10px rgba(124, 58, 237, 0.5);
+  display: grid;
+  place-items: center;
+  color: #fff;
+  transition: transform 0.42s cubic-bezier(0.34, 1.56, 0.64, 1), background 0.4s ease, box-shadow 0.4s ease;
+}
+[data-theme="light"] .theme-thumb {
+  transform: translateX(27px);
+  background: linear-gradient(135deg, #f59e0b, #fb923c);
+  box-shadow: 0 2px 10px rgba(249, 115, 22, 0.45);
+}
+.theme-thumb svg {
+  width: 14px; height: 14px;
+  transition: transform 0.5s ease;
+}
+.theme-toggle:active .theme-thumb svg { transform: rotate(90deg) scale(0.85); }
+.theme-icon-bg {
+  width: 20px; height: 20px;
+  display: grid; place-items: center;
+  color: var(--mute);
+  opacity: 0.6;
+}
+.theme-icon-bg svg { width: 13px; height: 13px; }
+
+/* ==================== VIEW TRANSITIONS ==================== */
+.view {
+  animation: viewEnter 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes viewEnter {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ==================== HERO SECTION ==================== */
+.hero-section {
+  position: relative;
+  padding: 36px 0 64px;
+  overflow: visible;
+}
+.hero-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: 190px 1fr 190px;
+  align-items: center;
+  gap: 18px;
+  min-height: 290px;
+}
+.hero-art {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+}
+.hero-art-left svg, .hero-art-right svg {
+  width: 100%;
+  max-width: 188px;
+  height: auto;
+  overflow: visible;
+  filter: drop-shadow(0 16px 32px var(--char-aura));
+}
+
+/* Character & Illustration Animations */
+.float-slow { animation: floatY 5.2s ease-in-out infinite; transform-origin: center; }
+.float-med { animation: floatY 3.8s ease-in-out infinite; transform-origin: center; }
+.float-q1 { animation: floatQ 4.1s ease-in-out infinite; transform-origin: center; }
+.float-q2 { animation: floatQ 4.8s ease-in-out infinite 0.7s; transform-origin: center; }
+.float-q3 { animation: floatQ 3.6s ease-in-out infinite 1.3s; transform-origin: center; }
+.bulb-glow { animation: bulbPulse 2.8s ease-in-out infinite; transform-origin: 95px 62px; }
+.bulb-rays { animation: raysPulse 3.2s ease-in-out infinite; transform-origin: 95px 56px; }
+.eye-blink { animation: blink 5.5s ease-in-out infinite; transform-origin: center; }
+.sparkle-twinkle { animation: sparklePop 2.4s ease-in-out infinite; transform-origin: center; }
+.sparkle-twinkle.s2 { animation-delay: 0.9s; }
+.sparkle-twinkle.s3 { animation-delay: 1.6s; }
+@keyframes floatY {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-9px); }
+}
+@keyframes floatQ {
+  0%, 100% { transform: translateY(0) rotate(-4deg); }
+  50% { transform: translateY(-10px) rotate(5deg); }
+}
+@keyframes bulbPulse {
+  0%, 100% { opacity: 0.42; transform: scale(0.95); }
+  50% { opacity: 0.82; transform: scale(1.12); }
+}
+@keyframes raysPulse {
+  0%, 100% { opacity: 0.75; transform: scale(0.96); }
+  50% { opacity: 1; transform: scale(1.06); }
+}
+@keyframes blink {
+  0%, 92%, 100% { transform: scaleY(1); }
+  95% { transform: scaleY(0.12); }
+}
+@keyframes sparklePop {
+  0%, 100% { opacity: 0.35; transform: scale(0.8); }
+  50% { opacity: 1; transform: scale(1.25); }
+}
+
+.hero-center {
+  text-align: center;
+  position: relative;
+  z-index: 5;
+}
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 16px 7px 9px;
+  border-radius: 99px;
+  background: var(--pill-bg);
+  border: 1px solid var(--pill-border);
+  color: var(--pill-ink);
+  font-size: 0.88rem;
+  font-weight: 600;
+  margin-bottom: 18px;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+  animation: fadeSlideDown 0.6s ease both;
+}
+.hero-badge:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 10px 24px var(--purple-glow);
+}
+.hero-badge .q-dot {
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--purple), var(--magenta));
+  color: #fff;
+  font-weight: 800;
+  font-size: 0.82rem;
+  display: grid;
+  place-items: center;
+}
+
+.hero-title {
+  font-size: clamp(2.25rem, 5.1vw, 3.6rem);
+  font-weight: 800;
+  line-height: 1.07;
+  background: linear-gradient(92deg, #7c3aed 0%, #c026d3 45%, #fb923c 95%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: fadeSlideUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.08s both, gradientFlow 7s ease infinite;
+}
+[data-theme="dark"] .hero-title {
+  background: linear-gradient(92deg, #b794f6 0%, #e879f9 44%, #fdba74 96%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 6px 26px rgba(139, 92, 246, 0.25));
+}
+@keyframes gradientFlow {
+  0%, 100% { background-position: 0% center; }
+  50% { background-position: 100% center; }
+}
+.hero-sub {
+  max-width: 530px;
+  margin: 14px auto 26px;
+  color: var(--ink-soft);
+  font-size: clamp(0.96rem, 1.5vw, 1.08rem);
+  font-weight: 500;
+  animation: fadeSlideUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.16s both;
+}
+
+/* Search Pill Bar */
+.search-shell {
+  position: relative;
+  max-width: 600px;
+  margin: 0 auto;
+  animation: fadeSlideUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.24s both;
+}
+.search-pill {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--search-bg);
+  border: 1.5px solid var(--line-strong);
+  border-radius: 99px;
+  padding: 6px 6px 6px 18px;
+  box-shadow: var(--shadow-md);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+.search-pill:focus-within {
+  border-color: var(--purple);
+  box-shadow: 0 0 0 5px var(--purple-glow), var(--shadow-md);
+  transform: translateY(-2px);
+}
+.search-pill svg {
+  width: 20px; height: 20px;
+  color: var(--purple);
+  flex: none;
+}
+[data-theme="dark"] .search-pill svg { color: #c4b5fd; }
+.search-pill input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  outline: none;
+  font-size: 0.98rem;
+  color: var(--ink);
+  padding: 8px 0;
+}
+.search-pill input::placeholder { color: var(--mute); }
+.search-btn {
+  padding: 11px 26px;
+  border-radius: 99px;
+  background: linear-gradient(135deg, #7c3aed, #9333ea);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.94rem;
+  flex: none;
+  box-shadow: 0 8px 20px var(--purple-glow);
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.25s ease;
+}
+.search-btn:hover { transform: translateY(-1px) scale(1.03); filter: brightness(1.08); }
+.search-btn:active { transform: scale(0.97); }
+
+/* Search Dropdown */
+.search-drop {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0; right: 0;
+  background: var(--surf-solid);
+  border: 1px solid var(--line-strong);
+  border-radius: 20px;
+  padding: 8px;
+  box-shadow: var(--shadow-md);
+  z-index: 30;
+  max-height: 290px;
+  overflow-y: auto;
+  text-align: left;
+  animation: dropIn 0.22s ease both;
+}
+@keyframes dropIn {
+  from { opacity: 0; transform: translateY(-6px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.drop-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: 13px;
+  text-align: left;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.drop-item:hover, .drop-item.active {
+  background: var(--pill-bg);
+  transform: translateX(3px);
+}
+.drop-item .d-name { font-weight: 700; font-size: 0.95rem; }
+.drop-item .d-meta { font-size: 0.8rem; color: var(--mute); }
+
+/* ==================== SECTION HEADINGS ==================== */
+.sec { margin-top: 30px; }
+.sec-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.sec-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.32rem;
+  font-weight: 800;
+}
+.sec-icon {
+  width: 28px; height: 28px;
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--purple);
+  padding: 6px 12px;
+  border-radius: 99px;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+[data-theme="dark"] .text-link { color: #c4b5fd; }
+.text-link:hover { background: var(--pill-bg); transform: translateX(2px); }
+
+/* ==================== POPULAR CAREERS GRID ==================== */
+.careers-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 14px;
+}
+.career-card {
+  position: relative;
+  border-radius: 22px;
+  padding: 18px 14px 16px;
+  border: 1.5px solid var(--c-border, var(--line));
+  background: var(--c-bg, var(--surf));
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  min-height: 158px;
+  text-align: left;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.34s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.34s ease, border-color 0.3s ease;
+}
+.career-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(220px circle at var(--mx, 50%) var(--my, 50%), var(--spotlight), transparent 65%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+.career-card:hover::before { opacity: 1; }
+.career-card:hover {
+  transform: translateY(-7px) scale(1.02);
+  box-shadow: var(--shadow-md);
+  border-color: var(--purple);
+}
+.career-card:active { transform: translateY(-2px) scale(0.99); }
+.career-card.tone-blue { --c-bg: var(--c-blue); --c-border: var(--c-blue-b); }
+.career-card.tone-violet { --c-bg: var(--c-violet); --c-border: var(--c-violet-b); }
+.career-card.tone-peach { --c-bg: var(--c-peach); --c-border: var(--c-peach-b); }
+.career-card.tone-pink { --c-bg: var(--c-pink); --c-border: var(--c-pink-b); }
+.career-card.tone-mint { --c-bg: var(--c-mint); --c-border: var(--c-mint-b); }
+.career-card.tone-indigo { --c-bg: var(--c-indigo); --c-border: var(--c-indigo-b); }
+
+.c-art {
+  width: 64px; height: 56px;
+  margin: 2px auto 0;
+  display: grid;
+  place-items: center;
+  transition: transform 0.38s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.career-card:hover .c-art { transform: scale(1.12) rotate(-4deg); }
+.c-art svg { width: 58px; height: 52px; }
+.c-foot {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px;
+}
+.c-foot > span:first-child {
+  display: block;
+  min-width: 0;
+  flex: 1;
+}
+.c-name {
+  display: block;
+  font-family: "Outfit", sans-serif;
+  font-weight: 700;
+  font-size: 0.96rem;
+  line-height: 1.18;
+  color: var(--ink);
+}
+.c-sub {
+  display: block;
+  font-size: 0.72rem;
+  color: var(--mute);
+  margin-top: 3px;
+  font-weight: 500;
+}
+.c-arrow {
+  width: 28px; height: 28px;
+  border-radius: 50%;
+  background: var(--arrow-bg);
+  color: var(--arrow-ink);
+  display: grid;
+  place-items: center;
+  flex: none;
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), background 0.25s ease, color 0.25s ease;
+}
+.career-card:hover .c-arrow {
+  background: linear-gradient(135deg, var(--purple), var(--orange));
+  color: #fff;
+  transform: translateX(3px);
+}
+.c-arrow svg { width: 14px; height: 14px; }
+
+/* Extra careers drawer */
+.careers-extra {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 14px;
+  margin-top: 14px;
+  animation: fadeSlideUp 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* ==================== WHAT YOU'LL GET ==================== */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+.feat-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 22px;
+  border-radius: 22px;
+  background: var(--surf);
+  border: 1.5px solid var(--line);
+  box-shadow: var(--shadow-sm);
+  backdrop-filter: blur(12px);
+  text-align: left;
+  overflow: hidden;
+  transition: transform 0.32s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.feat-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(240px circle at var(--mx, 50%) var(--my, 50%), var(--spotlight), transparent 65%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+.feat-card:hover::before { opacity: 1; }
+.feat-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--line-strong);
+  box-shadow: var(--shadow-md);
+}
+.f-icon {
+  width: 60px; height: 60px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  transition: transform 0.38s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.feat-card:hover .f-icon { transform: scale(1.1) rotate(5deg); }
+.f-icon svg { width: 58px; height: 58px; }
+.f-title {
+  font-family: "Outfit", sans-serif;
+  font-weight: 700;
+  font-size: 1.06rem;
+  margin-bottom: 3px;
+}
+.f-desc { font-size: 0.86rem; color: var(--mute); line-height: 1.42; }
+
+/* ==================== PRIMARY GRADIENT CTA ==================== */
+.cta-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 38px 0 10px;
+  position: relative;
+  z-index: 4;
+}
+.cta-main {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 40px;
+  border-radius: 99px;
+  background: linear-gradient(96deg, #9333ea 0%, #c026d3 42%, #fb923c 100%);
+  background-size: 180% auto;
+  color: #fff;
+  font-family: "Outfit", sans-serif;
+  font-weight: 700;
+  font-size: 1.12rem;
+  box-shadow: var(--shadow-glow);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease, background-position 0.5s ease;
+}
+.cta-main::after {
+  content: "";
+  position: absolute;
+  top: -20%; left: -60%;
+  width: 45%; height: 140%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.38), transparent);
+  transform: skewX(-22deg);
+  animation: shimmer 3.6s ease-in-out infinite;
+}
+@keyframes shimmer {
+  0%, 60% { left: -60%; }
+  100% { left: 130%; }
+}
+.cta-main:hover {
+  transform: translateY(-3px) scale(1.03);
+  background-position: right center;
+  box-shadow: 0 18px 44px rgba(147, 51, 234, 0.42), 0 8px 26px rgba(251, 146, 60, 0.32);
+}
+.cta-main:active { transform: scale(0.98); }
+.cta-main svg { width: 20px; height: 20px; transition: transform 0.25s ease; }
+.cta-main:hover svg { transform: translateX(4px); }
+.cta-hint { font-size: 0.84rem; color: var(--mute); }
+
+/* Wavy Footer Divider */
+.wave-band {
+  width: 100%;
+  margin-top: -12px;
+  line-height: 0;
+  pointer-events: none;
+}
+.wave-band svg { width: 100%; height: 84px; display: block; }
+
+/* ==================== PANELS & ANALYZER VIEW ==================== */
+.analyze-wrap { padding: 34px 0 40px; }
+.view-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+.view-header h1 {
+  font-size: clamp(1.8rem, 3.6vw, 2.5rem);
+  font-weight: 800;
+  background: linear-gradient(95deg, var(--purple), var(--magenta), var(--orange));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+[data-theme="dark"] .view-header h1 {
+  background: linear-gradient(95deg, #c4b5fd, #e879f9, #fdba74);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.view-header p { margin: 6px 0 0; color: var(--mute); max-width: 560px; }
+
+.panel {
+  background: var(--surf);
+  border: 1.5px solid var(--line);
+  border-radius: 24px;
+  padding: 24px;
+  margin-bottom: 22px;
+  box-shadow: var(--shadow-sm);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.panel-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+.panel h2 { font-size: 1.38rem; font-weight: 800; }
+
+.row-2 {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 24px;
+}
+.step-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.step-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-family: "Outfit", sans-serif;
+  font-weight: 700;
+  font-size: 1.04rem;
+}
+.step-num {
+  width: 26px; height: 26px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--purple), var(--orange));
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+}
+.detect-pill {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 99px;
+  background: var(--have-bg);
+  color: var(--have);
+  border: 1px solid var(--have-border);
+  transition: transform 0.25s ease;
+}
+
+/* Dropzone */
+.dropzone {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 16px;
+  border-radius: 16px;
+  border: 1.5px dashed var(--line-strong);
+  background: var(--surf-2);
+  cursor: pointer;
+  margin-bottom: 12px;
+  transition: border-color 0.25s ease, background 0.25s ease, transform 0.25s ease;
+}
+.dropzone:hover, .dropzone.drag {
+  border-color: var(--purple);
+  background: var(--pill-bg);
+  transform: translateY(-1px);
+}
+.dropzone input { display: none; }
+.dropzone .dz-ic {
+  width: 40px; height: 40px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--purple), var(--magenta));
+  color: #fff;
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+.dropzone .dz-ic svg { width: 20px; height: 20px; }
+.dropzone strong { display: block; font-size: 0.92rem; }
+.dropzone span { display: block; font-size: 0.79rem; color: var(--mute); }
+
+textarea, select {
+  width: 100%;
+  background: var(--input-bg);
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  padding: 12px 14px;
+  color: var(--ink);
+  font-size: 0.94rem;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+textarea { min-height: 158px; resize: vertical; line-height: 1.5; }
+select { cursor: pointer; font-weight: 600; }
+textarea:focus, select:focus {
+  outline: none;
+  border-color: var(--purple);
+  box-shadow: 0 0 0 4px var(--purple-glow);
+}
+
+.hint { color: var(--mute); font-size: 0.84rem; margin: 8px 0 0; }
+.err {
+  color: var(--miss);
+  background: var(--miss-bg);
+  border: 1px solid var(--miss-border);
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin: 14px 0 0;
+}
+
+.btns {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 20px;
+  border-radius: 99px;
+  font-weight: 700;
+  font-size: 0.92rem;
+  border: 1.5px solid var(--line-strong);
+  background: var(--surf-2);
+  color: var(--ink);
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+}
+.btn svg { width: 17px; height: 17px; }
+.btn:hover { transform: translateY(-2px); border-color: var(--purple); background: var(--pill-bg); }
+.btn:active { transform: scale(0.97); }
+.btn-primary {
+  background: linear-gradient(96deg, #9333ea 0%, #c026d3 50%, #fb923c 100%);
+  background-size: 160% auto;
+  border-color: transparent;
+  color: #fff;
+  padding: 12px 28px;
+  box-shadow: var(--shadow-glow);
+}
+.btn-primary:hover {
+  background-position: right center;
+  border-color: transparent;
+  box-shadow: 0 14px 34px rgba(147, 51, 234, 0.38);
+}
+.btn-sm { padding: 7px 14px; font-size: 0.83rem; }
+.btn-danger { color: #f87171; border-color: rgba(248, 113, 113, 0.35); }
+.btn-danger:hover { background: rgba(248, 113, 113, 0.14); border-color: #f87171; }
+
+/* Scanning animation */
+.btn-primary.loading { pointer-events: none; opacity: 0.9; }
+.spinner {
+  width: 16px; height: 16px;
+  border: 2.5px solid rgba(255, 255, 255, 0.35);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ==================== RESULTS DASHBOARD ==================== */
+.score-grid {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 28px;
+  align-items: center;
+}
+.ring-box {
+  position: relative;
+  width: 144px; height: 144px;
+  display: grid;
+  place-items: center;
+}
+.ring-box svg { width: 144px; height: 144px; transform: rotate(-90deg); }
+.ring-bg { fill: none; stroke: var(--line); stroke-width: 11; }
+.ring-fg {
+  fill: none;
+  stroke: url(#ringGrad);
+  stroke-width: 11;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+  filter: drop-shadow(0 0 8px var(--purple-glow));
+}
+.ring-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.ring-pct {
+  font-family: "Outfit", sans-serif;
+  font-size: 2.3rem;
+  font-weight: 800;
+  line-height: 1;
+}
+.ring-lbl { font-size: 0.72rem; color: var(--mute); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; margin-top: 3px; }
+
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin: 14px 0 12px;
+}
+.stat-mini {
+  background: var(--surf-2);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 10px 12px;
+}
+.stat-mini .sv {
+  font-family: "Outfit", sans-serif;
+  font-weight: 800;
+  font-size: 1.18rem;
+  line-height: 1.1;
+}
+.stat-mini .sv.good { color: var(--have); }
+.stat-mini .sv.warn { color: var(--miss); }
+.stat-mini .sk { font-size: 0.75rem; color: var(--mute); margin-top: 2px; font-weight: 600; }
+
+.lin-bar {
+  height: 10px;
+  border-radius: 99px;
+  background: var(--surf-2);
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+.lin-bar i {
+  display: block;
+  height: 100%;
+  width: 0;
+  border-radius: 99px;
+  background: linear-gradient(90deg, var(--purple), var(--magenta), var(--orange), var(--have));
+  transition: width 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 13px;
+  border-radius: 99px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.chip:hover { transform: translateY(-2px) scale(1.04); }
+.chip.h { background: var(--have-bg); color: var(--have); border-color: var(--have-border); }
+.chip.m { background: var(--miss-bg); color: var(--miss); border-color: var(--miss-border); }
+
+/* ==================== DEPENDENCY GRAPH ==================== */
+.graph-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 8px 0 12px;
+}
+.legend {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  font-size: 0.83rem;
+  color: var(--mute);
+  font-weight: 600;
+}
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend b {
+  display: inline-block;
+  width: 12px; height: 12px;
+  border-radius: 4px;
+}
+.graph-scroll {
+  overflow: auto;
+  border-radius: 16px;
+  background: var(--input-bg);
+  border: 1px solid var(--line);
+  padding: 16px;
+  position: relative;
+}
+.graph-scroll svg { display: block; transform-origin: 0 0; transition: transform 0.25s ease; }
+.g-edge {
+  fill: none;
+  stroke: var(--graph-edge);
+  stroke-width: 2;
+  transition: stroke 0.3s ease, opacity 0.3s ease, stroke-width 0.3s ease;
+}
+.g-edge.hot {
+  stroke: var(--graph-edge-hot);
+  stroke-width: 2.2;
+  stroke-dasharray: 6 6;
+  animation: dashFlow 1.4s linear infinite;
+}
+.g-edge.dim { opacity: 0.14; }
+.g-edge.focus { stroke: var(--purple); stroke-width: 3; opacity: 1; stroke-dasharray: none; }
+@keyframes dashFlow {
+  to { stroke-dashoffset: -24; }
+}
+.g-node { cursor: pointer; transition: opacity 0.25s ease; }
+.g-node.dim { opacity: 0.22; }
+.g-node rect {
+  stroke-width: 2;
+  transition: transform 0.2s ease, filter 0.2s ease, fill 0.3s ease, stroke 0.3s ease;
+}
+.g-node:hover rect, .g-node.focus rect {
+  filter: drop-shadow(0 0 10px var(--purple-glow));
+  stroke-width: 2.6;
+}
+.g-node.have rect { fill: var(--have-bg); stroke: var(--have); }
+.g-node.have text { fill: var(--have); }
+.g-node.miss rect { fill: var(--miss-bg); stroke: var(--miss); }
+.g-node.miss text { fill: var(--miss); }
+.g-node.base rect { stroke-dasharray: 5 3; }
+.g-node text {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 12.2px;
+  font-weight: 700;
+  pointer-events: none;
+}
+
+.graph-tip {
+  position: fixed;
+  z-index: 90;
+  pointer-events: none;
+  background: var(--tooltip-bg);
+  color: #f8f6ff;
+  border: 1px solid rgba(167, 139, 250, 0.35);
+  border-radius: 12px;
+  padding: 9px 13px;
+  font-size: 0.8rem;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+  max-width: 240px;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+.graph-tip.show { opacity: 1; transform: translateY(0); }
+
+/* ==================== ROADMAP LIST ==================== */
+.road-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 14px 0 16px;
+}
+.filter-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+.fpill {
+  padding: 6px 14px;
+  border-radius: 99px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  border: 1px solid var(--line);
+  background: var(--surf-2);
+  color: var(--mute);
+  transition: all 0.22s ease;
+}
+.fpill:hover { color: var(--ink); border-color: var(--purple); }
+.fpill.active {
+  background: linear-gradient(135deg, var(--purple), var(--magenta));
+  color: #fff;
+  border-color: transparent;
+}
+.road-sort { min-width: 200px; max-width: 260px; }
+.road-sort select { padding: 8px 12px; font-size: 0.85rem; border-radius: 12px; }
+
+.road { list-style: none; margin: 0; padding: 0; position: relative; }
+.road li.step {
+  position: relative;
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  border: 1.5px solid var(--line);
+  background: var(--surf-2);
+  border-radius: 18px;
+  padding: 16px 18px;
+  margin-bottom: 12px;
+  transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.28s ease, background 0.28s ease, box-shadow 0.28s ease;
+}
+.road li.step:hover {
+  transform: translateY(-2px);
+  border-color: var(--line-strong);
+  box-shadow: var(--shadow-sm);
+}
+.road li.step.d {
+  background: var(--have-bg);
+  border-color: var(--have-border);
+}
+.road li.step.d h3 { text-decoration: line-through; opacity: 0.78; }
+.road li.step.flash {
+  animation: flashPulse 1.2s ease;
+}
+@keyframes flashPulse {
+  0%, 100% { box-shadow: none; }
+  35% { box-shadow: 0 0 0 4px var(--purple-glow), 0 0 28px var(--orange-glow); border-color: var(--orange); }
+}
+
+/* Custom animated checkbox */
+.chk-wrap {
+  position: relative;
+  width: 26px; height: 26px;
+  flex: none;
+  margin-top: 2px;
+}
+.chk-wrap input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+  margin: 0;
+  z-index: 2;
+}
+.chk-ui {
+  width: 26px; height: 26px;
+  border-radius: 9px;
+  border: 2px solid var(--line-strong);
+  background: var(--input-bg);
+  display: grid;
+  place-items: center;
+  transition: all 0.28s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.chk-ui svg {
+  width: 15px; height: 15px;
+  stroke: #fff;
+  stroke-width: 3;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transform: scale(0);
+  transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.chk-wrap input:checked + .chk-ui {
+  background: linear-gradient(135deg, #10b981, #34d399);
+  border-color: #10b981;
+  transform: scale(1.08);
+  box-shadow: 0 4px 14px rgba(16, 185, 129, 0.45);
+}
+.chk-wrap input:checked + .chk-ui svg { transform: scale(1); }
+.chk-wrap input:focus-visible + .chk-ui { outline: 3px solid var(--orange); outline-offset: 2px; }
+
+.step-body { flex: 1; min-width: 0; }
+.step-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.road h3 { font-size: 1.08rem; font-weight: 700; }
+.badge-f {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: 99px;
+  background: var(--pill-bg);
+  color: var(--pill-ink);
+  border: 1px dashed var(--line-strong);
+}
+.badge-hrs {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: 99px;
+  background: var(--miss-bg);
+  color: var(--miss);
+}
+.step.d .badge-hrs { background: var(--have-bg); color: var(--have); }
+.step-meta { color: var(--mute); font-size: 0.83rem; margin-top: 3px; }
+.prove-box {
+  margin-top: 9px;
+  padding: 9px 13px;
+  border-radius: 12px;
+  background: var(--input-bg);
+  border-left: 3px solid var(--purple);
+  font-size: 0.88rem;
+}
+.prove-box b { color: var(--purple); }
+[data-theme="dark"] .prove-box b { color: #c4b5fd; }
+
+.vid { margin-top: 9px; }
+.vid summary {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--orange);
+  list-style: none;
+  padding: 4px 10px 4px 0;
+}
+.vid summary::-webkit-details-marker { display: none; }
+.vid summary:hover { text-decoration: underline; }
+.vid ol { margin: 8px 0 6px; padding-left: 20px; }
+.vid ol li { margin-bottom: 6px; font-size: 0.86rem; }
+.vid a { color: var(--ink); font-weight: 600; text-decoration: underline; text-decoration-color: var(--line-strong); }
+.vid a:hover { color: var(--purple); }
+.vid .m { display: block; font-size: 0.78rem; color: var(--mute); }
+
+/* ==================== MY PLAN VIEW ==================== */
+.plan-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 18px;
+}
+.plan-card {
+  border-radius: 22px;
+  padding: 20px;
+  background: var(--surf);
+  border: 1.5px solid var(--line);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+}
+.plan-card:hover { transform: translateY(-4px); border-color: var(--purple); box-shadow: var(--shadow-md); }
+.plan-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.mini-ring { position: relative; width: 58px; height: 58px; flex: none; display: grid; place-items: center; }
+.mini-ring svg { width: 58px; height: 58px; transform: rotate(-90deg); }
+.mini-ring span { position: absolute; font-family: "Outfit", sans-serif; font-weight: 800; font-size: 0.88rem; }
+.empty-state {
+  text-align: center;
+  padding: 56px 24px;
+  border-radius: 26px;
+  background: var(--surf);
+  border: 1.5px dashed var(--line-strong);
+}
+.empty-state h2 { margin-top: 10px; font-size: 1.4rem; }
+.empty-state p { color: var(--mute); max-width: 420px; margin: 8px auto 20px; }
+
+/* ==================== QUIZ MODAL ==================== */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background: rgba(7, 5, 16, 0.68);
+  backdrop-filter: blur(8px);
+  display: grid;
+  place-items: center;
+  padding: 18px;
+  animation: fadeIn 0.22s ease both;
+}
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+.modal-card {
+  width: 100%;
+  max-width: 520px;
+  background: var(--surf-solid);
+  border: 1.5px solid var(--line-strong);
+  border-radius: 26px;
+  padding: 26px;
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.5);
+  animation: modalPop 0.34s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+@keyframes modalPop {
+  from { opacity: 0; transform: scale(0.92) translateY(16px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+.modal-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+.modal-close {
+  width: 34px; height: 34px;
+  border-radius: 50%;
+  background: var(--surf-2);
+  display: grid;
+  place-items: center;
+  color: var(--mute);
+  transition: all 0.2s ease;
+}
+.modal-close:hover { color: var(--ink); background: var(--pill-bg); transform: rotate(90deg); }
+.quiz-opts { display: grid; gap: 10px; margin-top: 14px; }
+.quiz-opt {
+  padding: 13px 16px;
+  border-radius: 15px;
+  background: var(--surf-2);
+  border: 1.5px solid var(--line);
+  text-align: left;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.22s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.quiz-opt:hover { border-color: var(--purple); background: var(--pill-bg); transform: translateX(4px); }
+.quiz-emoji {
+  width: 34px; height: 34px;
+  border-radius: 10px;
+  background: var(--pill-bg);
+  display: grid; place-items: center;
+  font-size: 1.1rem;
+  flex: none;
+}
+.quiz-dots { display: flex; gap: 6px; margin-top: 18px; justify-content: center; }
+.quiz-dots i { width: 8px; height: 8px; border-radius: 99px; background: var(--line-strong); transition: all 0.3s ease; }
+.quiz-dots i.on { width: 22px; background: linear-gradient(90deg, var(--purple), var(--orange)); }
+
+/* ==================== TOAST & CONFETTI ==================== */
+#confetti {
+  position: fixed;
+  inset: 0;
+  width: 100%; height: 100%;
+  pointer-events: none;
+  z-index: 120;
+}
+.toast {
+  position: fixed;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 22px);
+  left: 50%;
+  transform: translateX(-50%) translateY(20px);
+  background: var(--tooltip-bg);
+  color: #fff;
+  padding: 11px 20px;
+  border-radius: 99px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: 1px solid rgba(167, 139, 250, 0.35);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 100;
+  transition: opacity 0.25s ease, transform 0.32s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+/* ==================== MOBILE BOTTOM APP NAV ==================== */
+.mobile-nav {
+  display: none;
+  position: fixed;
+  left: 12px; right: 12px;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 10px);
+  z-index: 50;
+  background: var(--nav-bg);
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  border: 1px solid var(--nav-border);
+  border-radius: 22px;
+  padding: 6px;
+  box-shadow: var(--shadow-md);
+  justify-content: space-around;
+}
+.mobile-nav button {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 7px 6px;
+  border-radius: 15px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--mute);
+  position: relative;
+  transition: all 0.25s ease;
+}
+.mobile-nav button svg { width: 19px; height: 19px; }
+.mobile-nav button.active {
+  color: var(--purple);
+  background: var(--pill-bg);
+}
+[data-theme="dark"] .mobile-nav button.active { color: #e9d5ff; }
+
+footer {
+  text-align: center;
+  color: var(--mute);
+  font-size: 0.82rem;
+  padding: 20px 16px 32px;
+}
+
+/* ==================== KEYFRAMES ==================== */
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeSlideDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 1020px) {
+  .hero-grid { grid-template-columns: 145px 1fr 145px; }
+  .careers-grid, .careers-extra { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 820px) {
+  .hero-grid { grid-template-columns: 1fr; text-align: center; min-height: auto; padding-top: 8px; }
+  .hero-art { display: none; }
+  .hero-mobile-art { display: flex !important; justify-content: center; gap: 18px; margin-bottom: 10px; }
+  .features-grid { grid-template-columns: 1fr; }
+  .row-2 { grid-template-columns: 1fr; }
+  .score-grid { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+  .stats-row { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 680px) {
+  body { padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 84px); }
+  .nav-tabs { display: none; }
+  .mobile-nav { display: flex; }
+  .careers-grid, .careers-extra { grid-template-columns: repeat(2, 1fr); gap: 11px; }
+  .career-card { min-height: 144px; padding: 14px 12px; }
+  .search-pill { padding-left: 14px; }
+  .search-btn { padding: 10px 18px; font-size: 0.88rem; }
+  .hero-section { padding: 20px 0 42px; }
+  .panel { padding: 18px 16px; border-radius: 20px; }
+  .cta-main { width: 100%; max-width: 340px; }
+  .toast { bottom: calc(env(safe-area-inset-bottom, 0px) + 86px); }
+}
+
+.hero-mobile-art { display: none; }
+
+/* Print Styles */
+@media print {
+  .topbar, .mobile-nav, .backdrop, .wave-band, .btns, .road-toolbar, #analyzerPanel, footer, .cta-wrap { display: none !important; }
+  body { background: #fff !important; color: #000 !important; padding: 0 !important; }
+  .panel { box-shadow: none !important; border: 1px solid #ccc !important; background: #fff !important; break-inside: avoid; }
+  #view-home, #view-plan { display: none !important; }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- Ambient Background Orbs & Stars -->
+<div class="backdrop" aria-hidden="true">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+  <div class="stars"></div>
+</div>
+
+<!-- Shared SVG Gradients -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="52%" stop-color="#d946ef"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="60%" stop-color="#c026d3"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<!-- Top Navbar -->
+<header class="topbar" id="topbar">
+  <div class="wrap topbar-inner">
+    <a href="#home" class="brand" id="brandHome" aria-label="SkillGraph Home">
+      <span class="brand-logo">
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="14" fill="url(#brandGrad)"/>
+          <circle cx="19" cy="18" r="4" fill="rgba(255,255,255,0.28)"/>
+          <ellipse cx="24" cy="25" rx="21" ry="6.6" stroke="#fb923c" stroke-width="3.4" transform="rotate(-22 24 25)" stroke-linecap="round"/>
+          <path d="M12.5 29.8c3.6 1.8 9.2 1.8 14.8-.4" stroke="#fde68a" stroke-width="1.6" stroke-linecap="round" opacity="0.8"/>
+          <circle cx="40" cy="12" r="2.6" fill="#fde68a"/>
+        </svg>
+      </span>
+      <span class="brand-name"><span class="brand-word-1">Skill</span><span class="brand-word-2">Graph</span></span>
+    </a>
+
+    <div class="nav-right">
+      <nav class="nav-tabs" aria-label="Primary navigation">
+        <button class="nav-btn active" data-nav="home">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4.5v-6h3v6H18a1 1 0 0 0 1-1V9.5"/></svg>
+          Home
+        </button>
+        <button class="nav-btn" data-nav="analyze">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>
+          Analyzer
+        </button>
+        <button class="nav-btn" data-nav="plan">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>
+          My Plan
+          <span class="plan-badge" id="planBadge" hidden>0</span>
+        </button>
+      </nav>
+
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode" aria-pressed="true" title="Toggle Dark / Light theme">
+        <span class="theme-icon-bg" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </span>
+        <span class="theme-icon-bg" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        </span>
+        <span class="theme-thumb" id="themeThumb" aria-hidden="true">
+          <svg id="themeThumbIcon" viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- ==================== VIEW 1: HOME (Matches Reference Layout) ==================== -->
+  <section class="view view-home" id="view-home">
+    <div class="hero-section">
+      <div class="wrap">
+        <!-- Mobile compact illustration badge -->
+        <div class="hero-mobile-art" aria-hidden="true">
+          <svg width="64" height="64" viewBox="0 0 120 120" class="float-med">
+            <circle cx="60" cy="60" r="46" fill="var(--pill-bg)" stroke="var(--line-strong)" stroke-width="2"/>
+            <path d="M60 26a22 22 0 0 0-12 40.4V75a4 4 0 0 0 4 4h16a4 4 0 0 0 4-4v-8.6A22 22 0 0 0 60 26z" fill="#fde047" stroke="#f59e0b" stroke-width="4"/>
+            <rect x="49" y="81" width="22" height="10" rx="4" fill="#a78bfa"/>
+            <path d="M54 62l4-10 4 10 4-10" stroke="#ea580c" stroke-width="3" fill="none" stroke-linecap="round"/>
+          </svg>
+        </div>
+
+        <div class="hero-grid">
+          <!-- Left Illustration: Curious Student Thinking -->
+          <div class="hero-art hero-art-left" aria-hidden="true">
+            <svg viewBox="0 0 210 220" fill="none">
+              <!-- Floating question marks -->
+              <g class="float-q1">
+                <text x="18" y="64" font-family="Outfit, sans-serif" font-size="44" font-weight="900" fill="#8b5cf6" transform="rotate(-14 26 52)">?</text>
+              </g>
+              <g class="float-q2">
+                <text x="148" y="54" font-family="Outfit, sans-serif" font-size="40" font-weight="900" fill="#d946ef" transform="rotate(14 156 44)">?</text>
+              </g>
+              <g class="float-q3">
+                <circle cx="152" cy="86" r="5" fill="#c4b5fd" opacity="0.8"/>
+                <circle cx="141" cy="99" r="3.2" fill="#fb923c" opacity="0.9"/>
+                <text x="48" y="34" font-family="Outfit, sans-serif" font-size="22" font-weight="900" fill="#fb923c">?</text>
+              </g>
+
+              <g class="float-slow">
+                <!-- Soft backdrop halo -->
+                <circle cx="104" cy="138" r="70" fill="url(#stuGlow)" opacity="0.35"/>
+                <!-- Hoodie shoulders -->
+                <path d="M40 210c4-34 25-54 64-54s60 20 64 54H40z" fill="#7c3aed"/>
+                <path d="M40 210c4-34 25-54 64-54 6 0 11 .4 16 1.2-22 10-33 27-36 52.8H40z" fill="#6d28d9" opacity="0.65"/>
+                <!-- Hood collar -->
+                <path d="M68 158c8 12 22 18 36 18s28-6 36-18c-4-7-15-11-36-11s-32 4-36 11z" fill="#5b21b6"/>
+                <!-- Drawstrings -->
+                <path d="M90 171v22M118 171v18" stroke="#e9d5ff" stroke-width="3.2" stroke-linecap="round"/>
+                <circle cx="90" cy="194" r="2.6" fill="#fde68a"/>
+                <!-- Neck -->
+                <rect x="92" y="138" width="24" height="24" rx="10" fill="#f3b692"/>
+                <path d="M92 145c8 6 16 6 24 0" fill="#d99670" opacity="0.5"/>
+                <!-- Ears -->
+                <circle cx="64" cy="108" r="10" fill="#f3b692"/>
+                <circle cx="144" cy="108" r="10" fill="#f3b692"/>
+                <!-- Head -->
+                <ellipse cx="104" cy="104" rx="40" ry="44" fill="#f8c6a6"/>
+                <!-- Soft rosy cheeks -->
+                <ellipse cx="81" cy="117" rx="7" ry="4" fill="#f472b6" opacity="0.35"/>
+                <ellipse cx="127" cy="117" rx="7" ry="4" fill="#f472b6" opacity="0.35"/>
+                <!-- Fluffy dark hair -->
+                <path d="M62 102c-4-24 6-46 28-52 14-4 32-3 44 6 14 10 20 26 14 48-2 6-6 9-9 4-2-10-4-17-9-23-7 5-19 8-32 7-11-1-20-6-26-10-2 8-4 17-6 23-2 4-4 2-4-3z" fill="#3a231c"/>
+                <circle cx="76" cy="60" r="13" fill="#3a231c"/>
+                <circle cx="98" cy="51" r="15" fill="#462b22"/>
+                <circle cx="122" cy="55" r="14" fill="#3a231c"/>
+                <circle cx="139" cy="70" r="12" fill="#462b22"/>
+                <path d="M88 47c7-3 15-3 22 1" stroke="#6c4536" stroke-width="3.2" stroke-linecap="round" opacity="0.65"/>
+                <!-- Eyebrows (curious) -->
+                <path d="M77 92c5-4 12-4 17-1" stroke="#3a231c" stroke-width="3.6" stroke-linecap="round"/>
+                <path d="M114 89c5-3 12-2 17 2" stroke="#3a231c" stroke-width="3.6" stroke-linecap="round"/>
+                <!-- Eyes -->
+                <g class="eye-blink">
+                  <ellipse cx="87" cy="106" rx="5.2" ry="6.2" fill="#2a1a17"/>
+                  <circle cx="88.8" cy="103.6" r="1.9" fill="#fff"/>
+                  <ellipse cx="121" cy="106" rx="5.2" ry="6.2" fill="#2a1a17"/>
+                  <circle cx="122.8" cy="103.6" r="1.9" fill="#fff"/>
+                </g>
+                <!-- Small nose & pensive mouth -->
+                <path d="M104 111c2 3 2 6-1 8" stroke="#d99670" stroke-width="2.6" stroke-linecap="round"/>
+                <path d="M97 129c4-2 9-2 13 0" stroke="#9c5a44" stroke-width="2.8" stroke-linecap="round"/>
+                <!-- Thinking arm & hand on chin -->
+                <path d="M148 210c-2-22-8-46-18-58-4-5-11-3-13 4-3 12-5 36-5 54h36z" fill="#8b5cf6"/>
+                <path d="M126 144c-4-4-11-6-16-2-6 4-4 12 3 13l11 2c5 1 7-8 2-13z" fill="#f8c6a6"/>
+                <path d="M114 138l-3-10c-1-3 3-5 5-2l5 11" fill="#f8c6a6" stroke="#d99670" stroke-width="1.4" stroke-linecap="round"/>
+              </g>
+              <defs>
+                <radialGradient id="stuGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#a78bfa"/>
+                  <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+            </svg>
+          </div>
+
+          <!-- Center Headline & Search -->
+          <div class="hero-center">
+            <button type="button" class="hero-badge" id="openQuizBtn">
+              <span class="q-dot">?</span>
+              <span>Not sure what to study?</span>
+            </button>
+
+            <h1 class="hero-title">Discover Your Dream Job</h1>
+            <p class="hero-sub">Tell us what you’re interested in, and we’ll show you the skills you need, when to study them, and your personalised roadmap!</p>
+
+            <div class="search-shell">
+              <form class="search-pill" id="heroSearchForm" autocomplete="off">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>
+                <input id="heroSearchInput" type="text" placeholder="Search for a job (e.g. Data Scientist, Frontend, ML…)" aria-label="Search for a dream job">
+                <button class="search-btn" type="submit">Search</button>
+              </form>
+              <div class="search-drop" id="searchDrop" hidden role="listbox" aria-label="Matching careers"></div>
+            </div>
+          </div>
+
+          <!-- Right Illustration: Glowing Lightbulb & Stacked Books -->
+          <div class="hero-art hero-art-right" aria-hidden="true">
+            <svg viewBox="0 0 190 220" fill="none">
+              <!-- Radiating lightbulb -->
+              <g class="float-med">
+                <circle class="bulb-glow" cx="95" cy="60" r="46" fill="url(#bulbHalo)"/>
+                <g class="bulb-rays" stroke="#fbbf24" stroke-width="4" stroke-linecap="round">
+                  <path d="M95 10v10"/>
+                  <path d="M58 24l7 7"/>
+                  <path d="M132 24l-7 7"/>
+                  <path d="M42 58h10"/>
+                  <path d="M138 58h10"/>
+                  <path d="M56 91l6-6"/>
+                  <path d="M134 91l-6-6"/>
+                </g>
+                <!-- Bulb glass -->
+                <path d="M95 27c-18.8 0-33 14.3-33 32.5 0 12.2 6.8 22.8 17 28.4V96a5 5 0 0 0 5 5h22a5 5 0 0 0 5-5v-8.1c10.2-5.6 17-16.2 17-28.4C128 41.3 113.8 27 95 27z" fill="#fde047" stroke="#f59e0b" stroke-width="3"/>
+                <path d="M77 45c3.2-6.5 9.6-10.5 16.5-10.8" stroke="#fff7ed" stroke-width="4.2" stroke-linecap="round" opacity="0.9"/>
+                <!-- Filament -->
+                <path d="M88 86V65l7 7 7-7v21" stroke="#ea580c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <!-- Screw base -->
+                <rect x="79" y="97" width="32" height="14" rx="5" fill="#8b5cf6"/>
+                <path d="M82 104h26" stroke="#c4b5fd" stroke-width="2.4" stroke-linecap="round"/>
+                <path d="M86 111h18a5 5 0 0 1-5 6h-8a5 5 0 0 1-5-6z" fill="#6d28d9"/>
+              </g>
+
+              <!-- Floating sparkles -->
+              <path class="sparkle-twinkle" d="M36 96l3-8 3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#c084fc"/>
+              <path class="sparkle-twinkle s2" d="M158 106l2-6 2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#fb923c"/>
+              <circle class="sparkle-twinkle s3" cx="46" cy="46" r="3" fill="#fde047"/>
+
+              <!-- Stack of 3 rounded books -->
+              <g class="float-slow" style="animation-delay: -1.4s">
+                <ellipse cx="98" cy="200" rx="64" ry="10" fill="rgba(109,40,217,0.22)"/>
+                <!-- Bottom Orange Book -->
+                <g transform="rotate(3 98 184)">
+                  <rect x="36" y="170" width="124" height="24" rx="7" fill="#fb923c"/>
+                  <rect x="44" y="174" width="110" height="16" rx="4" fill="#fff7ed"/>
+                  <path d="M36 177h124M36 188h124" stroke="#ea580c" stroke-width="2"/>
+                  <rect x="36" y="170" width="16" height="24" rx="6" fill="#ea580c"/>
+                </g>
+                <!-- Middle Blue Book -->
+                <g transform="rotate(-2.5 96 158)">
+                  <rect x="42" y="146" width="112" height="23" rx="7" fill="#60a5fa"/>
+                  <rect x="49" y="150" width="99" height="15" rx="4" fill="#eff6ff"/>
+                  <path d="M42 153h112M42 163h112" stroke="#2563eb" stroke-width="2"/>
+                  <rect x="42" y="146" width="15" height="23" rx="6" fill="#3b82f6"/>
+                </g>
+                <!-- Top Purple Book -->
+                <g transform="rotate(1.5 98 134)">
+                  <rect x="48" y="123" width="102" height="22" rx="7" fill="#8b5cf6"/>
+                  <rect x="55" y="127" width="89" height="14" rx="4" fill="#f5f3ff"/>
+                  <path d="M48 130h102M48 140h102" stroke="#6d28d9" stroke-width="2"/>
+                  <rect x="48" y="123" width="14" height="22" rx="6" fill="#6d28d9"/>
+                </g>
+              </g>
+              <defs>
+                <radialGradient id="bulbHalo" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#fde047"/>
+                  <stop offset="60%" stop-color="#fbbf24" stop-opacity="0.35"/>
+                  <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Popular Careers -->
+        <div class="sec">
+          <div class="sec-head">
+            <h2 class="sec-title">
+              <span class="sec-icon" aria-hidden="true">
+                <svg viewBox="0 0 28 28" fill="none"><path d="M14 2.5l3.3 6.7 7.4 1.1-5.3 5.2 1.2 7.3L14 19.3l-6.6 3.5 1.2-7.3-5.3-5.2 7.4-1.1L14 2.5z" fill="#fbbf24" stroke="#f59e0b" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </span>
+              Popular Careers
+            </h2>
+            <button class="text-link" id="toggleAllCareers" type="button" aria-expanded="false">
+              <span>View all 12</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+          </div>
+          <div class="careers-grid" id="popularCareers"></div>
+          <div class="careers-extra" id="extraCareers" hidden></div>
+        </div>
+
+        <!-- What You'll Get -->
+        <div class="sec">
+          <div class="sec-head">
+            <h2 class="sec-title">
+              <span class="sec-icon" aria-hidden="true">
+                <svg viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="11.5" fill="#6366f1"/><path d="M9 14.3l3.2 3.2 6.8-7" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              What You’ll Get
+            </h2>
+          </div>
+          <div class="features-grid">
+            <button type="button" class="feat-card spotlight" data-goto="analyze">
+              <span class="f-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none">
+                  <circle cx="30" cy="34" r="22" fill="#e0d4fc"/>
+                  <circle cx="30" cy="34" r="17" fill="#7c3aed"/>
+                  <circle cx="30" cy="34" r="11.5" fill="#fff"/>
+                  <circle cx="30" cy="34" r="6.5" fill="#f43f5e"/>
+                  <circle cx="30" cy="34" r="2.6" fill="#fff"/>
+                  <path d="M30 34L50 14" stroke="#6366f1" stroke-width="3.6" stroke-linecap="round"/>
+                  <path d="M46 10l4 4-6 2 2-6z" fill="#fb923c"/>
+                  <path d="M51 15l4 4-6 2 2-6z" fill="#a855f7"/>
+                </svg>
+              </span>
+              <div>
+                <div class="f-title">Required Skills</div>
+                <div class="f-desc">Know exactly what skills you need for your chosen job & dependency graph.</div>
+              </div>
+            </button>
+
+            <button type="button" class="feat-card spotlight" data-goto="analyze">
+              <span class="f-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none">
+                  <rect x="10" y="16" width="44" height="38" rx="10" fill="#ede9fe" stroke="#8b5cf6" stroke-width="3"/>
+                  <path d="M10 26a10 10 0 0 1 10-10h24a10 10 0 0 1 10 10v2H10v-2z" fill="#8b5cf6"/>
+                  <rect x="19" y="10" width="6" height="12" rx="3" fill="#6d28d9"/>
+                  <rect x="39" y="10" width="6" height="12" rx="3" fill="#6d28d9"/>
+                  <rect x="18" y="34" width="7" height="6" rx="2" fill="#8b5cf6"/>
+                  <rect x="29" y="34" width="7" height="6" rx="2" fill="#fb923c"/>
+                  <rect x="40" y="34" width="7" height="6" rx="2" fill="#8b5cf6"/>
+                  <rect x="18" y="43" width="7" height="6" rx="2" fill="#8b5cf6"/>
+                  <rect x="29" y="43" width="7" height="6" rx="2" fill="#c4b5fd"/>
+                  <rect x="40" y="43" width="7" height="6" rx="2" fill="#34d399"/>
+                </svg>
+              </span>
+              <div>
+                <div class="f-title">Study Plan</div>
+                <div class="f-desc">Get a personalised week-by-week timeline with curated videos & projects.</div>
+              </div>
+            </button>
+
+            <button type="button" class="feat-card spotlight" data-goto="plan">
+              <span class="f-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none">
+                  <rect x="12" y="36" width="10" height="18" rx="4" fill="#fbbf24"/>
+                  <rect x="26" y="27" width="10" height="27" rx="4" fill="#fb923c"/>
+                  <rect x="40" y="18" width="10" height="36" rx="4" fill="#8b5cf6"/>
+                  <path d="M13 30l14-10 9 5 14-14" stroke="#6366f1" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M43 11h8v8" stroke="#6366f1" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <div>
+                <div class="f-title">Progress Tracker</div>
+                <div class="f-desc">Tick off skills as you learn, watch your score climb, saved in your browser.</div>
+              </div>
+            </button>
+          </div>
+        </div>
+
+        <!-- Primary CTA Button -->
+        <div class="cta-wrap">
+          <button type="button" class="cta-main" id="ctaStart">
+            <span>Find My Dream Job</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+          <span class="cta-hint">100% private · Runs entirely in your browser · No signup needed</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Decorative Wavy Bottom Band -->
+    <div class="wave-band" aria-hidden="true">
+      <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
+        <path d="M0 58 C 220 115, 420 10, 720 62 C 1020 114, 1220 18, 1440 60 L1440 110 L0 110 Z" fill="var(--wave-1)"/>
+        <path d="M0 78 C 260 28, 520 112, 820 68 C 1100 28, 1290 92, 1440 72 L1440 110 L0 110 Z" fill="var(--wave-2)"/>
+        <path d="M0 90 C 310 56, 600 110, 960 76 C 1180 56, 1340 94, 1440 84 L1440 110 L0 110 Z" fill="var(--wave-3)"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ==================== VIEW 2: SKILL ANALYZER & RESULTS ==================== -->
+  <section class="view" id="view-analyze" hidden>
+    <div class="wrap analyze-wrap">
+      <div class="view-header">
+        <div>
+          <h1>Skill Gap Analyzer</h1>
+          <p>Upload your resume (PDF/TXT) or paste your experience, pick a target career or real job description, and unlock your interactive roadmap.</p>
+        </div>
+        <button type="button" class="btn btn-sm" id="backHomeBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+          Back Home
+        </button>
+      </div>
+
+      <!-- Analyzer Input Panel -->
+      <div class="panel" id="analyzerPanel">
+        <div class="row-2">
+          <!-- Step 1: Resume -->
+          <div>
+            <div class="step-head">
+              <span class="step-label"><span class="step-num">1</span>Your resume</span>
+              <span class="detect-pill" id="detectPill">0 skills detected</span>
+            </div>
+
+            <label class="dropzone" id="dropzone">
+              <input type="file" id="file" accept=".pdf,.txt,application/pdf,text/plain">
+              <span class="dz-ic" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M17 8l-5-5-5 5"/><path d="M12 3v12"/></svg>
+              </span>
+              <span>
+                <strong>Upload PDF or TXT resume</strong>
+                <span>Click to browse or drag & drop · Processed locally</span>
+              </span>
+            </label>
+
+            <textarea id="cv" aria-label="Resume text" placeholder="…or paste your resume text here. Mention tools, languages, courses or projects. Nothing leaves your browser."></textarea>
+            <p class="hint" id="fstat">Tip: try “Load sample” below for an instant demo.</p>
+          </div>
+
+          <!-- Step 2: Target Job -->
+          <div>
+            <div class="step-head">
+              <span class="step-label"><span class="step-num">2</span>Target job</span>
+            </div>
+
+            <select id="job" aria-label="Target job"></select>
+            <div id="jdbox" hidden style="margin-top:12px">
+              <label for="jd" style="display:block;font-weight:700;font-size:.86rem;margin-bottom:6px">Paste job description</label>
+              <textarea id="jd" style="min-height:158px" placeholder="Paste any job listing here. SkillGraph automatically extracts the required skills."></textarea>
+            </div>
+          </div>
+        </div>
+
+        <p class="err" id="err" role="alert" hidden></p>
+
+        <div class="btns">
+          <button type="button" class="btn btn-primary" id="go">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z"/></svg>
+            <span>Analyze my skills</span>
+          </button>
+          <button type="button" class="btn" id="sample">Load sample resume</button>
+          <button type="button" class="btn btn-sm" id="clearBtn">Clear</button>
+        </div>
+      </div>
+
+      <!-- Analysis Results Output -->
+      <div id="out" hidden>
+        <!-- Score Overview Panel -->
+        <div class="panel">
+          <div class="score-grid">
+            <div class="ring-box">
+              <svg viewBox="0 0 144 144" aria-hidden="true">
+                <circle class="ring-bg" cx="72" cy="72" r="60"/>
+                <circle class="ring-fg" id="ringFg" cx="72" cy="72" r="60" stroke-dasharray="376.99" stroke-dashoffset="376.99"/>
+              </svg>
+              <div class="ring-center">
+                <span class="ring-pct" id="sc">0%</span>
+                <span class="ring-lbl">Ready</span>
+              </div>
+            </div>
+
+            <div>
+              <h2 id="sm" style="font-size:1.42rem">Your skill match</h2>
+              <p class="hint" id="hrs" style="margin-top:4px"></p>
+
+              <div class="stats-row">
+                <div class="stat-mini"><div class="sv good" id="stMatched">0</div><div class="sk">Skills Matched</div></div>
+                <div class="stat-mini"><div class="sv warn" id="stMissing">0</div><div class="sk">Skills Missing</div></div>
+                <div class="stat-mini"><div class="sv" id="stHours">0h</div><div class="sk">Hours Left</div></div>
+                <div class="stat-mini"><div class="sv" id="stDate">—</div><div class="sk">Target Finish</div></div>
+              </div>
+
+              <div class="lin-bar"><i id="bar"></i></div>
+              <div class="chips" id="chips" aria-label="Skill status chips"></div>
+
+              <div class="btns" style="margin-top:16px">
+                <button type="button" class="btn btn-sm" id="savePlanBtn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>
+                  Save to My Plan
+                </button>
+                <button type="button" class="btn btn-sm" id="dl">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                  Download plan (.txt)
+                </button>
+                <button type="button" class="btn btn-sm" id="pr">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v8H6z"/></svg>
+                  Print
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Dependency Graph Panel -->
+        <div class="panel">
+          <div class="panel-title">
+            <div>
+              <h2>Skill Dependency Graph</h2>
+              <p class="hint" style="margin:2px 0 0">Read left to right. Click any node to highlight its prerequisites & what it unlocks.</p>
+            </div>
+            <div style="display:flex;gap:6px">
+              <button type="button" class="btn btn-sm" id="zoomOut" title="Zoom out">−</button>
+              <button type="button" class="btn btn-sm" id="zoomReset" title="Reset zoom & focus">Fit</button>
+              <button type="button" class="btn btn-sm" id="zoomIn" title="Zoom in">+</button>
+            </div>
+          </div>
+          <div class="graph-controls">
+            <div class="legend">
+              <span><b style="background:var(--have-bg);border:1.5px solid var(--have)"></b>You have it</span>
+              <span><b style="background:var(--miss-bg);border:1.5px solid var(--miss)"></b>Missing</span>
+              <span><b style="border:1.5px dashed var(--mute)"></b>Foundation skill</span>
+            </div>
+          </div>
+          <div class="graph-scroll" id="graphScroll">
+            <div id="graph"></div>
+          </div>
+        </div>
+
+        <!-- Learning Roadmap Panel -->
+        <div class="panel">
+          <div class="panel-title">
+            <div>
+              <h2>Your Learning Roadmap</h2>
+              <p class="hint" style="margin:2px 0 0">Ordered so each skill comes after the ones it depends on. Tick a skill to celebrate & update your score live.</p>
+            </div>
+          </div>
+
+          <div class="road-toolbar">
+            <div class="filter-pills" role="tablist" aria-label="Filter roadmap">
+              <button type="button" class="fpill active" data-filter="all">All</button>
+              <button type="button" class="fpill" data-filter="todo">Remaining</button>
+              <button type="button" class="fpill" data-filter="done">Completed</button>
+              <button type="button" class="fpill" data-filter="base">Foundation</button>
+            </div>
+            <div class="road-sort">
+              <select id="vs" aria-label="Sort videos by">
+                <option value="views">Videos: Most viewed</option>
+                <option value="rated">Videos: Best rated (likes/view)</option>
+              </select>
+            </div>
+          </div>
+
+          <ul class="road" id="road"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== VIEW 3: MY PLAN ==================== -->
+  <section class="view" id="view-plan" hidden>
+    <div class="wrap analyze-wrap">
+      <div class="view-header">
+        <div>
+          <h1>My Saved Plans</h1>
+          <p>All your progress stays saved locally in this browser. Pick up any career roadmap right where you left off.</p>
+        </div>
+        <button type="button" class="btn btn-primary btn-sm" id="newPlanBtn">+ Analyze a new role</button>
+      </div>
+      <div id="planContent"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  SkillGraph runs entirely in your browser — your resume is never uploaded. Skill matching uses keyword aliases, and timelines are estimates.
+</footer>
+
+<!-- Mobile Bottom Navigation -->
+<nav class="mobile-nav" aria-label="Mobile navigation">
+  <button type="button" class="active" data-nav="home">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4.5v-6h3v6H18a1 1 0 0 0 1-1V9.5"/></svg>
+    Home
+  </button>
+  <button type="button" data-nav="analyze">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>
+    Analyze
+  </button>
+  <button type="button" data-nav="plan">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>
+    My Plan
+  </button>
+</nav>
+
+<!-- Career Finder Quiz Modal -->
+<div class="modal-backdrop" id="quizModal" hidden role="dialog" aria-modal="true" aria-labelledby="quizTitle">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h2 id="quizTitle" style="font-size:1.3rem">Quick Career Matcher</h2>
+      <button type="button" class="modal-close" id="quizClose" aria-label="Close quiz">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div id="quizBody"></div>
+    <div class="quiz-dots" id="quizDots"></div>
+  </div>
+</div>
+
+<!-- Graph Hover Tooltip -->
+<div class="graph-tip" id="graphTip" role="tooltip"></div>
+
+<!-- Toast Notification -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- Confetti Celebration Canvas -->
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<script>
+(() => {
+  'use strict';
+
+  /* ==================== ORIGINAL SKILLGRAPH DATA ==================== */
+  const S = {
+    python:  ['Python', ['python'], [], 25, 'Build a command-line tool that cleans messy CSV files.'],
+    java:    ['Java', ['java'], [], 30, 'Build a library-management app with JDBC.'],
+    ds:      ['Data Structures', ['data structures', 'algorithms'], ['python'], 30, 'Solve 50 problems and write up the patterns you found.'],
+    git:     ['Git', ['git', 'github'], [], 5, 'Publish a repo with a clean, readable commit history.'],
+    linux:   ['Linux', ['linux', 'bash', 'shell'], [], 10, 'Automate backups with a shell script and cron.'],
+    sql:     ['SQL', ['sql', 'mysql', 'postgres', 'postgresql'], [], 15, 'Analyze a public dataset using joins and window functions.'],
+    stats:   ['Statistics', ['statistics', 'probability', 'hypothesis testing'], [], 20, 'Run and write up an A/B test analysis.'],
+    pandas:  ['Pandas', ['pandas', 'numpy'], ['python'], 12, 'Publish an exploratory notebook on a Kaggle dataset.'],
+    viz:     ['Data Visualization', ['tableau', 'power bi', 'matplotlib', 'data visualization'], ['pandas'], 10, 'Build an interactive dashboard with a clear story.'],
+    ml:      ['Machine Learning', ['machine learning', 'scikit-learn', 'sklearn'], ['pandas', 'stats'], 35, 'Predict customer churn end to end, with an honest evaluation.'],
+    dl:      ['Deep Learning', ['deep learning', 'neural network', 'neural networks'], ['ml'], 30, 'Train an image classifier and explain its mistakes.'],
+    pytorch: ['PyTorch', ['pytorch', 'tensorflow'], ['dl'], 20, 'Re-implement a small paper and compare results.'],
+    nlp:     ['NLP', ['nlp', 'natural language processing', 'embeddings', 'transformers'], ['dl'], 25, 'Build semantic search over your own notes.'],
+    docker:  ['Docker', ['docker', 'containers'], ['linux'], 10, 'Containerize an app with docker compose.'],
+    k8s:     ['Kubernetes', ['kubernetes', 'k8s'], ['docker'], 18, 'Run a two-service app on a local cluster.'],
+    mlops:   ['MLOps', ['mlops', 'mlflow', 'model deployment'], ['ml', 'docker'], 20, 'Deploy a model behind an API with basic monitoring.'],
+    etl:     ['ETL & Pipelines', ['etl', 'airflow', 'data pipeline', 'data pipelines'], ['sql', 'python'], 18, 'Build a daily pipeline that loads an API into a database.'],
+    spark:   ['Apache Spark', ['spark', 'pyspark', 'hadoop'], ['python', 'sql'], 20, 'Process a large public dataset with PySpark.'],
+    html:    ['HTML/CSS', ['html', 'css', 'tailwind'], [], 15, 'Clone a landing page that works on phones.'],
+    js:      ['JavaScript', ['javascript', 'js', 'es6'], ['html'], 25, 'Build a to-do app without any framework.'],
+    ts:      ['TypeScript', ['typescript'], ['js'], 12, 'Port a JavaScript project to TypeScript.'],
+    react:   ['React', ['react', 'redux', 'next.js'], ['js'], 25, 'Build a data-driven dashboard in React.'],
+    node:    ['Node.js', ['node.js', 'node', 'express'], ['js'], 18, 'Create a REST API with login and authorization.'],
+    api:     ['REST APIs', ['rest', 'rest api', 'rest apis', 'fastapi', 'flask', 'django', 'spring boot'], [], 12, 'Design and document a CRUD API.'],
+    db:      ['Database Design', ['mongodb', 'database design', 'orm'], ['sql'], 15, 'Model a multi-table schema with indexes.'],
+    aws:     ['Cloud (AWS)', ['aws', 'azure', 'gcp', 'cloud'], ['linux'], 20, 'Deploy an app on the AWS free tier.'],
+    sysd:    ['System Design', ['system design', 'scalable', 'microservices'], ['api', 'db'], 25, 'Write a design doc for a URL shortener.'],
+    test:    ['Testing', ['testing', 'pytest', 'jest', 'junit', 'unit tests'], ['git'], 8, 'Raise an existing project to 80% test coverage.'],
+    cicd:    ['CI/CD', ['ci/cd', 'github actions', 'jenkins'], ['git', 'test'], 10, 'Add a pipeline that tests and deploys on every push.'],
+    figma:   ['Figma', ['figma', 'wireframe', 'wireframes', 'prototyping'], [], 12, 'Design and prototype a three-screen mobile app.'],
+    ux:      ['UX Research', ['ux', 'user research', 'usability'], ['figma'], 15, 'Interview five users and redesign one flow.']
+  };
+
+  const J = {
+    'Data Scientist':       ['python', 'sql', 'stats', 'pandas', 'ml', 'dl', 'viz', 'git'],
+    'Data Analyst':         ['sql', 'python', 'pandas', 'stats', 'viz', 'git'],
+    'Data Engineer':        ['python', 'sql', 'etl', 'spark', 'aws', 'docker', 'git'],
+    'ML Engineer':          ['python', 'ml', 'dl', 'pytorch', 'mlops', 'docker', 'aws', 'test', 'git'],
+    'NLP Engineer':         ['python', 'nlp', 'pytorch', 'ml', 'docker', 'api', 'git'],
+    'Frontend Developer':   ['html', 'js', 'ts', 'react', 'test', 'api', 'git'],
+    'Backend Developer':    ['node', 'sql', 'api', 'db', 'docker', 'aws', 'sysd', 'test', 'git'],
+    'Full-Stack Developer': ['html', 'js', 'react', 'node', 'sql', 'api', 'git', 'docker'],
+    'Java Developer':       ['java', 'sql', 'api', 'db', 'git', 'test', 'sysd'],
+    'Software Engineer':    ['ds', 'git', 'test', 'api', 'sysd', 'sql'],
+    'DevOps Engineer':      ['linux', 'docker', 'k8s', 'aws', 'cicd', 'git', 'python'],
+    'UI/UX Designer':       ['figma', 'ux', 'html', 'js']
+  };
+
+  const SAMPLE = "Priya Sen, B.Tech Computer Science, 3rd year\nProjects: Movie recommender using Python, pandas and numpy. Built a Flask API for a campus events app. Visualized exam results with matplotlib.\nSkills: Python, SQL (MySQL), Git, HTML, CSS, basic statistics\nInterests: machine learning, Linux";
+
+  /* Custom colorful flat-shaded SVG icons for every role */
+  const CAREER_ICONS = {
+    'Software Engineer': `<svg viewBox="0 0 64 56" fill="none"><rect x="10" y="9" width="44" height="30" rx="5" fill="#4f46e5"/><rect x="14" y="13" width="36" height="22" rx="2.5" fill="#a5b4fc"/><path d="M26 19l-5 5 5 5M38 19l5 5-5 5M34 17l-4 14" stroke="#312e81" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 41h56l-5 7H9l-5-7z" fill="#6366f1"/><rect x="26" y="42" width="12" height="3" rx="1.5" fill="#c7d2fe"/></svg>`,
+    'Data Scientist': `<svg viewBox="0 0 64 56" fill="none"><rect x="12" y="32" width="10" height="17" rx="3" fill="#fbbf24"/><rect x="26" y="24" width="10" height="25" rx="3" fill="#fb923c"/><rect x="40" y="15" width="10" height="34" rx="3" fill="#6366f1"/><path d="M12 27l14-9 9 4 15-13" stroke="#ea580c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M43 9h8v8" stroke="#ea580c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+    'UI/UX Designer': `<svg viewBox="0 0 64 56" fill="none"><path d="M32 7c-14.5 0-25 10.5-25 22.5S17 50 29 50c4.5 0 7-2.6 7-5.8 0-3-2.2-5-2.2-7.4 0-3.2 3-5.2 6.6-5.2h6.6C53 31.6 57 26.8 57 21.5 57 12.6 45.6 7 32 7z" fill="#fbbf24" stroke="#d97706" stroke-width="2"/><circle cx="20" cy="24" r="4.2" fill="#f43f5e"/><circle cx="29" cy="16" r="4.2" fill="#8b5cf6"/><circle cx="42" cy="18" r="4" fill="#38bdf8"/><circle cx="19" cy="37" r="4" fill="#10b981"/><path d="M44 26l12-13 4 4-12 13-6 2 2-6z" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.6"/></svg>`,
+    'ML Engineer': `<svg viewBox="0 0 64 56" fill="none"><g stroke="#a78bfa" stroke-width="2.5"><path d="M14 28l18-14 18 14-18 14-18-14z"/><path d="M32 14v28M14 28h36"/></g><circle cx="14" cy="28" r="6" fill="#6366f1"/><circle cx="32" cy="14" r="6.5" fill="#d946ef"/><circle cx="50" cy="28" r="6" fill="#fb923c"/><circle cx="32" cy="42" r="6" fill="#38bdf8"/><circle cx="32" cy="28" r="7" fill="#8b5cf6" stroke="#fff" stroke-width="2"/></svg>`,
+    'DevOps Engineer': `<svg viewBox="0 0 64 56" fill="none"><circle cx="32" cy="28" r="14" fill="#8b5cf6" stroke="#5b21b6" stroke-width="2.5"/><path d="M32 6v7M32 43v7M10 28h7M47 28h7M16.5 12.5l5 5M42.5 38.5l5 5M47.5 12.5l-5 5M21.5 38.5l-5 5" stroke="#6366f1" stroke-width="6.5" stroke-linecap="round"/><circle cx="32" cy="28" r="7.5" fill="#ede9fe" stroke="#5b21b6" stroke-width="2.2"/></svg>`,
+    'NLP Engineer': `<svg viewBox="0 0 64 56" fill="none"><path d="M24 9h16v12l12 22a6 6 0 0 1-5.2 9H17.2a6 6 0 0 1-5.2-9l12-22V9z" fill="#dbeafe" stroke="#3b82f6" stroke-width="2.6" stroke-linejoin="round"/><path d="M18 35h28l4 8a3 3 0 0 1-2.6 4.5H16.6A3 3 0 0 1 14 43l4-8z" fill="#60a5fa"/><rect x="20" y="6" width="24" height="5.5" rx="2.7" fill="#3b82f6"/><circle cx="27" cy="41" r="2.6" fill="#fff" opacity="0.8"/><circle cx="37" cy="39" r="1.8" fill="#fff" opacity="0.8"/></svg>`,
+    'Data Analyst': `<svg viewBox="0 0 64 56" fill="none"><circle cx="30" cy="28" r="19" fill="#c7d2fe"/><path d="M30 9a19 19 0 0 1 19 19H30V9z" fill="#8b5cf6"/><path d="M30 28h19a19 19 0 0 1-14 18.3L30 28z" fill="#fb923c"/><circle cx="30" cy="28" r="9" fill="#fff"/></svg>`,
+    'Data Engineer': `<svg viewBox="0 0 64 56" fill="none"><ellipse cx="32" cy="14" rx="20" ry="7" fill="#60a5fa"/><path d="M12 14v11c0 3.9 9 7 20 7s20-3.1 20-7V14" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.6"/><path d="M12 25v11c0 3.9 9 7 20 7s20-3.1 20-7V25" fill="#6366f1" stroke="#4338ca" stroke-width="1.6"/><ellipse cx="32" cy="14" rx="20" ry="7" fill="#93c5fd"/><path d="M12 36v8c0 3.9 9 7 20 7s20-3.1 20-7v-8" fill="#8b5cf6" stroke="#5b21b6" stroke-width="1.6"/></svg>`,
+    'Frontend Developer': `<svg viewBox="0 0 64 56" fill="none"><rect x="8" y="10" width="48" height="36" rx="7" fill="#fce7f3" stroke="#ec4899" stroke-width="2.5"/><path d="M8 17a7 7 0 0 1 7-7h34a7 7 0 0 1 7 7v4H8v-4z" fill="#ec4899"/><circle cx="15" cy="15.5" r="2" fill="#fff"/><circle cx="22" cy="15.5" r="2" fill="#fff"/><rect x="14" y="27" width="16" height="13" rx="3" fill="#f472b6"/><rect x="34" y="27" width="16" height="5" rx="2" fill="#c084fc"/><rect x="34" y="35" width="12" height="5" rx="2" fill="#fb923c"/></svg>`,
+    'Backend Developer': `<svg viewBox="0 0 64 56" fill="none"><rect x="12" y="7" width="40" height="13" rx="4" fill="#34d399"/><rect x="12" y="22" width="40" height="13" rx="4" fill="#10b981"/><rect x="12" y="37" width="40" height="13" rx="4" fill="#059669"/><circle cx="20" cy="13.5" r="2.6" fill="#fef08a"/><circle cx="20" cy="28.5" r="2.6" fill="#fef08a"/><circle cx="20" cy="43.5" r="2.6" fill="#fef08a"/><path d="M29 13.5h15M29 28.5h15M29 43.5h15" stroke="#d1fae5" stroke-width="3" stroke-linecap="round"/></svg>`,
+    'Full-Stack Developer': `<svg viewBox="0 0 64 56" fill="none"><path d="M32 8L54 19 32 30 10 19 32 8z" fill="#8b5cf6"/><path d="M10 28l22 11 22-11" stroke="#fb923c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 38l22 11 22-11" stroke="#38bdf8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+    'Java Developer': `<svg viewBox="0 0 64 56" fill="none"><path d="M14 23h30v13a13 13 0 0 1-13 13h-4A13 13 0 0 1 14 36V23z" fill="#fb923c" stroke="#c2410c" stroke-width="2"/><path d="M44 26h5a5 5 0 0 1 0 10h-5" stroke="#c2410c" stroke-width="3.5" stroke-linecap="round"/><path d="M22 17c-2-3 2-5 0-8M31 17c-2-3 2-5 0-8M39 17c-2-3 2-5 0-8" stroke="#ea580c" stroke-width="2.6" stroke-linecap="round"/><rect x="12" y="48" width="34" height="4" rx="2" fill="#9a3412"/></svg>`
+  };
+
+  const FEATURED_ROLES = [
+    { role: 'Software Engineer', tone: 'blue' },
+    { role: 'ML Engineer', tone: 'violet' },
+    { role: 'Data Scientist', tone: 'indigo' },
+    { role: 'UI/UX Designer', tone: 'peach' },
+    { role: 'DevOps Engineer', tone: 'pink' },
+    { role: 'NLP Engineer', tone: 'mint' }
+  ];
+  const EXTRA_ROLES = [
+    { role: 'Frontend Developer', tone: 'pink' },
+    { role: 'Backend Developer', tone: 'mint' },
+    { role: 'Full-Stack Developer', tone: 'violet' },
+    { role: 'Data Analyst', tone: 'blue' },
+    { role: 'Data Engineer', tone: 'indigo' },
+    { role: 'Java Developer', tone: 'peach' }
+  ];
+
+  /* ==================== HELPERS & STATE ==================== */
+  const $ = id => document.getElementById(id);
+  const esc = s => s.replace(/[.*+?^${}()|[\]\\\/]/g, '\\$&');
+  const eh = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const fmt = n => n >= 1e6 ? (n / 1e6).toFixed(1) + 'M' : n >= 1e3 ? Math.round(n / 1e3) + 'K' : String(n);
+  const reduceMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const found = text => {
+    const t = text.toLowerCase(), r = new Set();
+    for (const id in S) {
+      if (S[id][1].some(a => new RegExp('(^|[^a-z0-9+#.])' + esc(a) + '($|[^a-z0-9+#])').test(t))) r.add(id);
+    }
+    return r;
+  };
+
+  const lvl = {};
+  const L = id => lvl[id] ?? (lvl[id] = S[id][2].length ? 1 + Math.max(...S[id][2].map(L)) : 0);
+  Object.keys(S).forEach(L);
+
+  let st = null;
+  let PL = null;
+  let prefs = { lvl: 'i', lang: 'en', wk: '10' };
+  let roadFilter = 'all';
+  let graphZoom = 1;
+  let focusedNode = null;
+  let lastPct = 0;
+
+  fetch('playlists.json').then(r => r.ok ? r.json() : null).then(j => { PL = j; if (st) renderResults(false); }).catch(() => {});
+
+  const hh = i => Math.round(S[i][3] * ({ b: 1.3, i: 1, a: 0.7 })[prefs.lvl]);
+  const keyFor = role => 'sg:' + role;
+  const loadDone = role => {
+    try { return new Set(JSON.parse(localStorage.getItem(keyFor(role)) || '[]')); }
+    catch { return new Set(); }
+  };
+  const saveDone = () => {
+    try {
+      localStorage.setItem(keyFor(st.role), JSON.stringify([...st.done]));
+      updatePlanBadge();
+    } catch {}
+  };
+  const loadSavedList = () => {
+    try { return JSON.parse(localStorage.getItem('sg:plans') || '[]'); }
+    catch { return []; }
+  };
+  const savePlanMeta = role => {
+    const list = loadSavedList().filter(x => x.role !== role);
+    list.unshift({ role, savedAt: Date.now() });
+    try { localStorage.setItem('sg:plans', JSON.stringify(list.slice(0, 20))); } catch {}
+    updatePlanBadge();
+  };
+  const getSavedRoles = () => {
+    const set = new Set(loadSavedList().map(x => x.role));
+    try {
+      for (let i = 0; i < localStorage.length; i++) {
+        const k = localStorage.key(i);
+        if (k && k.startsWith('sg:') && k !== 'sg:theme' && k !== 'sg:plans') {
+          const r = k.slice(3);
+          if (J[r] || r === 'Custom job') set.add(r);
+        }
+      }
+    } catch {}
+    return [...set];
+  };
+  function updatePlanBadge() {
+    const count = getSavedRoles().length;
+    const b = $('planBadge');
+    b.hidden = count === 0;
+    b.textContent = String(count);
+  }
+
+  /* Toast */
+  let toastTimer = null;
+  function showToast(msg) {
+    const t = $('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => t.classList.remove('show'), 2600);
+  }
+
+  /* ==================== THEME TOGGLE (DEFAULT: DARK) ==================== */
+  const MOON_SVG = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
+  const SUN_SVG = '<circle cx="12" cy="12" r="4.5"/><path stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none" d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>';
+
+  function applyTheme(theme) {
+    const isDark = theme !== 'light';
+    document.documentElement.dataset.theme = isDark ? 'dark' : 'light';
+    $('themeColorMeta').setAttribute('content', isDark ? '#0b0918' : '#f9f6ff');
+    const btn = $('themeToggle');
+    btn.setAttribute('aria-pressed', String(isDark));
+    btn.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
+    $('themeThumbIcon').innerHTML = isDark ? MOON_SVG : SUN_SVG;
+    try { localStorage.setItem('sg:theme', isDark ? 'dark' : 'light'); } catch {}
+  }
+
+  const storedTheme = (() => { try { return localStorage.getItem('sg:theme'); } catch { return null; } })();
+  applyTheme(storedTheme === 'light' ? 'light' : 'dark');
+
+  $('themeToggle').addEventListener('click', () => {
+    const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    applyTheme(next);
+    showToast(next === 'dark' ? 'Dark mode enabled' : 'Light mode enabled');
+  });
+
+  /* ==================== SCROLL SHADOW ON NAVBAR ==================== */
+  window.addEventListener('scroll', () => {
+    $('topbar').classList.toggle('scrolled', window.scrollY > 12);
+  }, { passive: true });
+
+  /* ==================== NAVIGATION ==================== */
+  function navigate(viewName) {
+    ['home', 'analyze', 'plan'].forEach(v => {
+      $('view-' + v).hidden = v !== viewName;
+    });
+    document.querySelectorAll('[data-nav]').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.nav === viewName);
+    });
+    if (viewName === 'plan') renderPlans();
+    window.scrollTo({ top: 0, behavior: reduceMotion() ? 'auto' : 'smooth' });
+  }
+
+  document.querySelectorAll('[data-nav]').forEach(btn => {
+    btn.addEventListener('click', () => navigate(btn.dataset.nav));
+  });
+  $('brandHome').addEventListener('click', e => { e.preventDefault(); navigate('home'); });
+  $('backHomeBtn').addEventListener('click', () => navigate('home'));
+  $('ctaStart').addEventListener('click', () => navigate('analyze'));
+  $('newPlanBtn').addEventListener('click', () => navigate('analyze'));
+  document.querySelectorAll('[data-goto]').forEach(el => {
+    el.addEventListener('click', () => navigate(el.dataset.goto));
+  });
+
+  /* ==================== POPULAR CAREERS RENDERING ==================== */
+  function makeCareerCard({ role, tone }) {
+    const count = J[role].length;
+    return `
+      <button type="button" class="career-card tone-${tone} spotlight" data-role="${eh(role)}">
+        <span class="c-art" aria-hidden="true">${CAREER_ICONS[role] || CAREER_ICONS['Software Engineer']}</span>
+        <span class="c-foot">
+          <span>
+            <span class="c-name">${eh(role)}</span>
+            <span class="c-sub">${count} core skills</span>
+          </span>
+          <span class="c-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </span>
+        </span>
+      </button>`;
+  }
+
+  $('popularCareers').innerHTML = FEATURED_ROLES.map(makeCareerCard).join('');
+  $('extraCareers').innerHTML = EXTRA_ROLES.map(makeCareerCard).join('');
+
+  $('toggleAllCareers').addEventListener('click', function () {
+    const open = $('extraCareers').hidden;
+    $('extraCareers').hidden = !open;
+    this.setAttribute('aria-expanded', String(open));
+    this.querySelector('span').textContent = open ? 'Show fewer' : 'View all 12';
+    this.querySelector('svg').style.transform = open ? 'rotate(180deg)' : '';
+  });
+
+  function selectRoleFromHome(role) {
+    sel.value = role;
+    sel.onchange();
+    navigate('analyze');
+    if ($('cv').value.trim()) {
+      analyze();
+    } else {
+      showToast(`Selected ${role} — add your resume or load sample!`);
+      setTimeout(() => $('cv').focus(), 250);
+    }
+  }
+
+  document.addEventListener('click', e => {
+    const card = e.target.closest('.career-card');
+    if (card && card.dataset.role) selectRoleFromHome(card.dataset.role);
+  });
+
+  /* Subtle mouse spotlight effect on cards */
+  document.addEventListener('mousemove', e => {
+    const target = e.target.closest('.spotlight');
+    if (!target) return;
+    const r = target.getBoundingClientRect();
+    target.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+    target.style.setProperty('--my', (e.clientY - r.top) + 'px');
+  }, { passive: true });
+
+  /* ==================== HERO SEARCH AUTOCOMPLETE ==================== */
+  const allRoles = Object.keys(J);
+  const searchInput = $('heroSearchInput');
+  const searchDrop = $('searchDrop');
+
+  function updateSearchDrop(query) {
+    const q = query.trim().toLowerCase();
+    const matches = q
+      ? allRoles.filter(r => r.toLowerCase().includes(q) || J[r].some(id => S[id][0].toLowerCase().includes(q)))
+      : allRoles.slice(0, 6);
+
+    let html = matches.map(r => `
+      <button type="button" class="drop-item" role="option" data-pick="${eh(r)}">
+        <span class="d-name">${eh(r)}</span>
+        <span class="d-meta">${J[r].length} skills →</span>
+      </button>`).join('');
+
+    if (q && !matches.length) {
+      html = `
+        <button type="button" class="drop-item" role="option" data-pick="__jd">
+          <span class="d-name">Analyze custom job description for “${eh(query.trim())}”</span>
+          <span class="d-meta">Paste JD →</span>
+        </button>`;
+    }
+    searchDrop.innerHTML = html;
+    searchDrop.hidden = !html;
+  }
+
+  searchInput.addEventListener('focus', () => updateSearchDrop(searchInput.value));
+  searchInput.addEventListener('input', () => updateSearchDrop(searchInput.value));
+  searchDrop.addEventListener('click', e => {
+    const btn = e.target.closest('.drop-item');
+    if (!btn) return;
+    const pick = btn.dataset.pick;
+    searchDrop.hidden = true;
+    searchInput.value = pick === '__jd' ? '' : pick;
+    selectRoleFromHome(pick);
+  });
+  document.addEventListener('click', e => {
+    if (!e.target.closest('.search-shell')) searchDrop.hidden = true;
+  });
+  $('heroSearchForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const q = searchInput.value.trim().toLowerCase();
+    searchDrop.hidden = true;
+    if (!q) { navigate('analyze'); return; }
+    const hit = allRoles.find(r => r.toLowerCase() === q)
+      || allRoles.find(r => r.toLowerCase().includes(q))
+      || allRoles.find(r => J[r].some(id => S[id][0].toLowerCase().includes(q)));
+    if (hit) selectRoleFromHome(hit);
+    else selectRoleFromHome('__jd');
+  });
+
+  /* ==================== CAREER FINDER QUIZ MODAL ==================== */
+  const QUIZ = [
+    {
+      q: 'What kind of project sounds most fun to build?',
+      opts: [
+        { emoji: '📊', label: 'Predicting trends from messy data', scores: { 'Data Scientist': 3, 'Data Analyst': 2, 'ML Engineer': 2, 'Data Engineer': 1 } },
+        { emoji: '🎨', label: 'A gorgeous, interactive app screen', scores: { 'Frontend Developer': 3, 'UI/UX Designer': 3, 'Full-Stack Developer': 2 } },
+        { emoji: '⚙️', label: 'Fast servers, APIs & cloud pipelines', scores: { 'Backend Developer': 3, 'DevOps Engineer': 3, 'Data Engineer': 2, 'Software Engineer': 2 } },
+        { emoji: '🤖', label: 'AI assistants & smart language tools', scores: { 'NLP Engineer': 3, 'ML Engineer': 3, 'Data Scientist': 2 } }
+      ]
+    },
+    {
+      q: 'Which superpower would you pick first?',
+      opts: [
+        { emoji: '🧠', label: 'Math, statistics & experiments', scores: { 'Data Scientist': 3, 'Data Analyst': 2, 'ML Engineer': 2 } },
+        { emoji: '✨', label: 'Design thinking & user empathy', scores: { 'UI/UX Designer': 3, 'Frontend Developer': 2 } },
+        { emoji: '🏗️', label: 'Clean architecture & scalability', scores: { 'Software Engineer': 3, 'Backend Developer': 2, 'Java Developer': 3, 'Full-Stack Developer': 2 } },
+        { emoji: '🚀', label: 'Automation & rock-solid deployments', scores: { 'DevOps Engineer': 3, 'ML Engineer': 2, 'Data Engineer': 2 } }
+      ]
+    },
+    {
+      q: 'Where do you see yourself spending most days?',
+      opts: [
+        { emoji: '📈', label: 'Dashboards, notebooks & insights', scores: { 'Data Analyst': 3, 'Data Scientist': 2, 'Data Engineer': 1 } },
+        { emoji: '💻', label: 'Coding both screens and APIs', scores: { 'Full-Stack Developer': 3, 'Frontend Developer': 2, 'Backend Developer': 2 } },
+        { emoji: '🔬', label: 'Training neural nets & models', scores: { 'ML Engineer': 3, 'NLP Engineer': 3, 'Data Scientist': 1 } },
+        { emoji: '🧩', label: 'Solving tough backend & system puzzles', scores: { 'Software Engineer': 3, 'Java Developer': 2, 'Backend Developer': 2, 'DevOps Engineer': 1 } }
+      ]
+    }
+  ];
+  let qStep = 0, qScore = {};
+
+  function openQuiz() {
+    qStep = 0; qScore = {};
+    $('quizModal').hidden = false;
+    renderQuizStep();
+  }
+  function closeQuiz() { $('quizModal').hidden = true; }
+
+  function renderQuizStep() {
+    const dots = $('quizDots');
+    if (qStep < QUIZ.length) {
+      const item = QUIZ[qStep];
+      $('quizBody').innerHTML = `
+        <p style="font-weight:700;font-size:1.04rem;margin:0">${eh(item.q)}</p>
+        <div class="quiz-opts">
+          ${item.opts.map((o, i) => `
+            <button type="button" class="quiz-opt" data-qi="${i}">
+              <span class="quiz-emoji">${o.emoji}</span>
+              <span>${eh(o.label)}</span>
+            </button>`).join('')}
+        </div>`;
+      dots.innerHTML = QUIZ.map((_, i) => `<i class="${i === qStep ? 'on' : ''}"></i>`).join('');
+    } else {
+      const ranked = Object.entries(qScore).sort((a, b) => b[1] - a[1]);
+      const top = ranked[0]?.[0] || 'Data Scientist';
+      const alt = ranked[1]?.[0] || 'Software Engineer';
+      $('quizBody').innerHTML = `
+        <div style="text-align:center">
+          <div style="width:72px;height:64px;margin:0 auto 10px">${CAREER_ICONS[top] || ''}</div>
+          <p class="hint" style="margin:0;text-transform:uppercase;letter-spacing:.08em;font-weight:700">Your Top Match</p>
+          <h3 style="font-size:1.6rem;margin:4px 0 8px">${eh(top)}</h3>
+          <p class="hint" style="margin:0 0 18px">Requires ${J[top].length} core skills. Runner-up: <b>${eh(alt)}</b>.</p>
+          <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+            <button type="button" class="btn btn-primary" id="quizPickTop">Explore ${eh(top)} →</button>
+            <button type="button" class="btn btn-sm" id="quizPickAlt">Try ${eh(alt)}</button>
+          </div>
+        </div>`;
+      dots.innerHTML = '';
+      $('quizPickTop').onclick = () => { closeQuiz(); selectRoleFromHome(top); };
+      $('quizPickAlt').onclick = () => { closeQuiz(); selectRoleFromHome(alt); };
+      burstConfetti(window.innerWidth / 2, window.innerHeight * 0.42, 42);
+    }
+  }
+
+  $('openQuizBtn').addEventListener('click', openQuiz);
+  $('quizClose').addEventListener('click', closeQuiz);
+  $('quizModal').addEventListener('click', e => { if (e.target === $('quizModal')) closeQuiz(); });
+  $('quizBody').addEventListener('click', e => {
+    const btn = e.target.closest('.quiz-opt');
+    if (!btn) return;
+    const chosen = QUIZ[qStep].opts[Number(btn.dataset.qi)];
+    Object.entries(chosen.scores).forEach(([role, pts]) => { qScore[role] = (qScore[role] || 0) + pts; });
+    qStep++;
+    renderQuizStep();
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { closeQuiz(); searchDrop.hidden = true; }
+  });
+
+  /* ==================== ANALYZER CONTROLS ==================== */
+  const sel = $('job');
+  Object.keys(J).forEach(k => sel.add(new Option(k)));
+  sel.add(new Option('Paste a job description…', '__jd'));
+  sel.onchange = () => { $('jdbox').hidden = sel.value !== '__jd'; };
+
+  /* Live resume skill count */
+  let detectTimer = null;
+  function updateDetectPill() {
+    const n = found($('cv').value).size;
+    $('detectPill').textContent = `${n} skill${n === 1 ? '' : 's'} detected`;
+  }
+  $('cv').addEventListener('input', () => {
+    clearTimeout(detectTimer);
+    detectTimer = setTimeout(updateDetectPill, 140);
+  });
+
+  /* Drag & drop + File Upload (PDF.js + TXT) */
+  async function handleFile(f) {
+    if (!f) return;
+    $('fstat').textContent = 'Reading ' + f.name + '…';
+    try {
+      let t = '';
+      if (/\.pdf$/i.test(f.name)) {
+        if (typeof pdfjsLib === 'undefined') throw new Error('PDF reader not loaded yet');
+        pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+        const pdf = await pdfjsLib.getDocument({ data: await f.arrayBuffer() }).promise;
+        for (let i = 1; i <= pdf.numPages; i++) {
+          const c = await (await pdf.getPage(i)).getTextContent();
+          t += c.items.map(x => x.str).join(' ') + '\n';
+        }
+      } else {
+        t = await f.text();
+      }
+      if (!t.trim()) throw new Error('No text found (scanned PDF?)');
+      $('cv').value = t;
+      updateDetectPill();
+      $('fstat').textContent = `Loaded ${f.name} — ready to analyze!`;
+      showToast(`Loaded ${f.name}`);
+    } catch (err) {
+      $('fstat').textContent = `Couldn’t read that file (${err.message}). Please paste your resume text instead.`;
+    }
+  }
+  $('file').onchange = e => handleFile(e.target.files[0]);
+
+  const dz = $('dropzone');
+  ['dragenter', 'dragover'].forEach(ev => dz.addEventListener(ev, e => { e.preventDefault(); dz.classList.add('drag'); }));
+  ['dragleave', 'drop'].forEach(ev => dz.addEventListener(ev, e => { e.preventDefault(); dz.classList.remove('drag'); }));
+  dz.addEventListener('drop', e => handleFile(e.dataTransfer.files[0]));
+
+  /* Videos helper (keeps playlists.json compatibility) */
+  function vids(i, open) {
+    const lang = prefs.lang, lv = prefs.lvl;
+    const q = encodeURIComponent(S[i][0] + ' full course' + ({ b: ' for beginners', i: '', a: ' advanced' })[lv] + (lang === 'hi' ? ' in hindi' : ''));
+    const link = `<a href="https://www.youtube.com/results?search_query=${q}" target="_blank" rel="noopener">Search YouTube for ${eh(S[i][0])} ↗</a>`;
+    let list = (((PL || {}).skills || {})[i] || {})[lang] || [];
+    if (!list.length) {
+      return `<details class="vid" data-id="${i}"><summary>▶ Find curated videos</summary><p style="margin:6px 0 0;font-size:.86rem">${link}</p></details>`;
+    }
+    list = list.slice();
+    if ($('vs').value === 'rated') list = list.filter(v => v.views >= 5000).sort((a, b) => b.likes / b.views - a.likes / a.views);
+    else list.sort((a, b) => b.views - a.views);
+    return `<details class="vid" data-id="${i}"${open ? ' open' : ''}><summary>▶ Top ${list.length} videos</summary><ol>${list.map(v => `<li><a href="https://www.youtube.com/watch?v=${eh(v.id)}" target="_blank" rel="noopener">${eh(v.title)}</a><span class="m">${eh(v.channel)} · ${fmt(v.views)} views · ${fmt(v.likes)} likes · ${v.views ? (v.likes / v.views * 100).toFixed(1) : 0}% liked · ${eh(v.dur)}</span></li>`).join('')}</ol><p style="margin:4px 0 0;font-size:.85rem">${link}</p></details>`;
+  }
+
+  /* ==================== ANALYZE & RENDER ==================== */
+  function analyze() {
+    const err = $('err');
+    err.hidden = true;
+    err.textContent = '';
+    const text = $('cv').value.trim();
+    if (!text) {
+      err.textContent = 'Add your resume first: upload a PDF/TXT, paste text, or click “Load sample resume”.';
+      err.hidden = false;
+      return;
+    }
+    let req, role = sel.value;
+    if (role === '__jd') {
+      const jd = found($('jd').value);
+      if (!jd.size) {
+        err.textContent = 'I couldn’t find any known skills in that job description. Paste more of it, or pick a built-in role.';
+        err.hidden = false;
+        return;
+      }
+      req = [...jd].sort((a, b) => lvl[a] - lvl[b]);
+      role = 'Custom job';
+    } else {
+      req = J[role];
+    }
+
+    const goBtn = $('go');
+    const origHtml = goBtn.innerHTML;
+    goBtn.classList.add('loading');
+    goBtn.innerHTML = `<span class="spinner"></span><span>Analyzing…</span>`;
+
+    setTimeout(() => {
+      goBtn.classList.remove('loading');
+      goBtn.innerHTML = origHtml;
+      st = { role, req, resume: found(text), done: loadDone(role) };
+      focusedNode = null;
+      graphZoom = 1;
+      savePlanMeta(role);
+      renderResults(true);
+    }, reduceMotion() ? 0 : 380);
+  }
+
+  function animateScore(targetPct) {
+    const el = $('sc');
+    const ring = $('ringFg');
+    const circ = 2 * Math.PI * 60;
+    ring.style.strokeDashoffset = String(circ * (1 - targetPct / 100));
+    $('bar').style.width = targetPct + '%';
+
+    if (reduceMotion()) { el.textContent = targetPct + '%'; lastPct = targetPct; return; }
+    const start = lastPct;
+    const t0 = performance.now();
+    const dur = 680;
+    function tick(now) {
+      const p = Math.min(1, (now - t0) / dur);
+      const eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(start + (targetPct - start) * eased) + '%';
+      if (p < 1) requestAnimationFrame(tick);
+      else lastPct = targetPct;
+    }
+    requestAnimationFrame(tick);
+  }
+
+  function getAncestors(id, acc = new Set()) {
+    S[id][2].forEach(p => { if (!acc.has(p)) { acc.add(p); getAncestors(p, acc); } });
+    return acc;
+  }
+  function getDescendants(id, nodes, acc = new Set()) {
+    nodes.forEach(n => {
+      if (S[n][2].includes(id) && !acc.has(n)) { acc.add(n); getDescendants(n, nodes, acc); }
+    });
+    return acc;
+  }
+
+  function renderGraph(nodes, have, req) {
+    const cols = {};
+    [...nodes].forEach(i => (cols[lvl[i]] = cols[lvl[i]] || []).push(i));
+    const W = 142, H = 38, GX = 60, GY = 16;
+    const sortedLvls = Object.keys(cols).map(Number).sort((a, b) => a - b);
+    const mx = Math.max(...sortedLvls.map(l => cols[l].length));
+    const tw = sortedLvls.length * (W + GX) - GX + 24;
+    const th = mx * (H + GY) + 18;
+    const pos = {};
+    sortedLvls.forEach((l, ci) => {
+      const c = cols[l];
+      const off = (th - c.length * (H + GY)) / 2;
+      c.forEach((id, k) => { pos[id] = [12 + ci * (W + GX), off + k * (H + GY) + 8]; });
+    });
+
+    const related = focusedNode && nodes.has(focusedNode)
+      ? new Set([focusedNode, ...getAncestors(focusedNode), ...getDescendants(focusedNode, nodes)])
+      : null;
+
+    let edgesSvg = '', nodesSvg = '';
+    nodes.forEach(id => S[id][2].forEach(p => {
+      if (!pos[p] || !pos[id]) return;
+      const [x1, y1] = pos[p], [x2, y2] = pos[id];
+      const m = (x1 + W + x2) / 2;
+      const isFocused = related && related.has(p) && related.has(id);
+      const isDim = related && !isFocused;
+      const cls = `g-edge${have.has(id) ? '' : ' hot'}${isFocused ? ' focus' : ''}${isDim ? ' dim' : ''}`;
+      edgesSvg += `<path class="${cls}" d="M${x1 + W} ${y1 + H / 2} C ${m} ${y1 + H / 2}, ${m} ${y2 + H / 2}, ${x2} ${y2 + H / 2}"/>`;
+    }));
+
+    nodes.forEach(id => {
+      const [x, y] = pos[id];
+      const isHave = have.has(id);
+      const isBase = !req.includes(id);
+      const isDim = related && !related.has(id);
+      const isFoc = focusedNode === id;
+      nodesSvg += `
+        <g class="g-node ${isHave ? 'have' : 'miss'}${isBase ? ' base' : ''}${isFoc ? ' focus' : ''}${isDim ? ' dim' : ''}" data-nid="${id}">
+          <rect x="${x}" y="${y}" width="${W}" height="${H}" rx="10"/>
+          <text x="${x + W / 2}" y="${y + H / 2 + 4.5}" text-anchor="middle">${eh(S[id][0])}</text>
+        </g>`;
+    });
+
+    $('graph').innerHTML = `<svg id="dagSvg" width="${tw}" height="${th}" viewBox="0 0 ${tw} ${th}" style="transform:scale(${graphZoom})" role="img" aria-label="Skill dependency graph">${edgesSvg}${nodesSvg}</svg>`;
+  }
+
+  function renderResults(scroll) {
+    const { req, resume, done, role } = st;
+    const have = new Set([...resume, ...done]);
+    const nodes = new Set();
+    const add = id => { if (nodes.has(id)) return; nodes.add(id); S[id][2].forEach(add); };
+    req.forEach(add);
+
+    const got = req.filter(i => have.has(i));
+    const miss = req.filter(i => !have.has(i));
+    const pct = Math.round(got.length / req.length * 100);
+
+    animateScore(pct);
+    $('sm').textContent = `You match ${got.length} of ${req.length} skills for ${role === 'Custom job' ? 'this job' : role}.`;
+
+    const todo = [...nodes].filter(i => !resume.has(i)).sort((a, b) => lvl[a] - lvl[b] || S[a][3] - S[b][3]);
+    const left = todo.filter(i => !done.has(i)).reduce((s, i) => s + hh(i), 0);
+    const wk = Number(prefs.wk);
+    const wks = Math.ceil(left / wk);
+    const fin = left ? new Date(Date.now() + wks * 7 * 864e5).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }) : 'Now!';
+
+    $('stMatched').textContent = String(got.length);
+    $('stMissing').textContent = String(miss.length);
+    $('stHours').textContent = left ? `${left}h` : '0h';
+    $('stDate').textContent = fin;
+    $('hrs').textContent = left
+      ? `About ${wks} week${wks === 1 ? '' : 's'} at ${wk} hrs/week to become job-ready.`
+      : '🎉 Incredible! You have every required skill — start applying!';
+
+    $('chips').innerHTML =
+      got.map(i => `<button type="button" class="chip h" data-chip="${i}">✓ ${eh(S[i][0])}</button>`).join('') +
+      miss.map(i => `<button type="button" class="chip m" data-chip="${i}">+ ${eh(S[i][0])}</button>`).join('');
+
+    renderGraph(nodes, have, req);
+
+    const opened = new Set([...document.querySelectorAll('#road details[open]')].map(d => d.dataset.id));
+    const filtered = todo.filter(i => {
+      if (roadFilter === 'todo') return !done.has(i);
+      if (roadFilter === 'done') return done.has(i);
+      if (roadFilter === 'base') return !req.includes(i);
+      return true;
+    });
+
+    $('road').innerHTML = filtered.map(i => {
+      const f = !req.includes(i);
+      const d = done.has(i);
+      const dep = S[i][2].filter(p => !have.has(p)).map(p => S[p][0]);
+      return `
+        <li class="step${d ? ' d' : ''}" id="step-${i}">
+          <label class="chk-wrap" aria-label="Mark ${eh(S[i][0])} as done">
+            <input type="checkbox" data-id="${i}" ${d ? 'checked' : ''}>
+            <span class="chk-ui"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5 9.5-10"/></svg></span>
+          </label>
+          <div class="step-body">
+            <div class="step-top">
+              <h3>${eh(S[i][0])}</h3>
+              <span class="badge-hrs">${d ? 'Done' : hh(i) + ' hrs'}</span>
+              ${f ? '<span class="badge-f">foundation</span>' : ''}
+            </div>
+            <div class="step-meta">${dep.length ? 'Recommended after: ' + eh(dep.join(', ')) : 'Ready to start right now!'}</div>
+            <div class="prove-box"><b>Prove it:</b> ${eh(S[i][4])}</div>
+            ${vids(i, opened.has(i))}
+          </div>
+        </li>`;
+    }).join('') || `<li class="step"><div class="step-body"><h3>Nothing to show here</h3><p class="hint" style="margin:4px 0 0">${todo.length ? 'Try switching the filter pill above.' : 'You’re ready! Polish your resume and start applying.'}</p></div></li>`;
+
+    $('out').hidden = false;
+    if (scroll) {
+      $('out').scrollIntoView({ behavior: reduceMotion() ? 'auto' : 'smooth', block: 'start' });
+    }
+  }
+
+  /* Graph hover tooltip + click focus */
+  const gTip = $('graphTip');
+  $('graph').addEventListener('mousemove', e => {
+    const node = e.target.closest('.g-node');
+    if (!node || !st) { gTip.classList.remove('show'); return; }
+    const id = node.dataset.nid;
+    const have = st.resume.has(id) || st.done.has(id);
+    const deps = S[id][2].map(p => S[p][0]).join(', ') || 'None (start here)';
+    gTip.innerHTML = `<strong>${eh(S[id][0])}</strong><br>${have ? '✓ You have it' : '○ Missing · ' + hh(id) + ' hrs'}<br><span style="opacity:.78">Needs: ${eh(deps)}</span>`;
+    gTip.style.left = Math.min(window.innerWidth - 255, e.clientX + 14) + 'px';
+    gTip.style.top = (e.clientY + 14) + 'px';
+    gTip.classList.add('show');
+  });
+  $('graph').addEventListener('mouseleave', () => gTip.classList.remove('show'));
+  $('graph').addEventListener('click', e => {
+    const node = e.target.closest('.g-node');
+    if (!node || !st) return;
+    const id = node.dataset.nid;
+    focusedNode = focusedNode === id ? null : id;
+    const nodes = new Set();
+    const add = x => { if (nodes.has(x)) return; nodes.add(x); S[x][2].forEach(add); };
+    st.req.forEach(add);
+    renderGraph(nodes, new Set([...st.resume, ...st.done]), st.req);
+  });
+
+  $('zoomIn').onclick = () => { graphZoom = Math.min(1.8, graphZoom + 0.15); const s = $('dagSvg'); if (s) s.style.transform = `scale(${graphZoom})`; };
+  $('zoomOut').onclick = () => { graphZoom = Math.max(0.55, graphZoom - 0.15); const s = $('dagSvg'); if (s) s.style.transform = `scale(${graphZoom})`; };
+  $('zoomReset').onclick = () => {
+    graphZoom = 1; focusedNode = null;
+    if (st) renderResults(false);
+  };
+
+  /* Clicking chips jumps to roadmap step or highlights graph */
+  $('chips').addEventListener('click', e => {
+    const chip = e.target.closest('.chip');
+    if (!chip || !st) return;
+    const id = chip.dataset.chip;
+    const step = $('step-' + id);
+    if (step) {
+      step.scrollIntoView({ behavior: reduceMotion() ? 'auto' : 'smooth', block: 'center' });
+      step.classList.remove('flash');
+      void step.offsetWidth;
+      step.classList.add('flash');
+    } else {
+      focusedNode = id;
+      renderResults(false);
+      $('graphScroll').scrollIntoView({ behavior: reduceMotion() ? 'auto' : 'smooth', block: 'center' });
+      showToast(`Highlighting ${S[id][0]} in graph`);
+    }
+  });
+
+  /* Roadmap checkboxes + Confetti celebration */
+  $('road').addEventListener('change', e => {
+    const id = e.target.dataset.id;
+    if (!id || !st) return;
+    const rect = e.target.getBoundingClientRect();
+    if (e.target.checked) {
+      st.done.add(id);
+      const have = new Set([...st.resume, ...st.done]);
+      const allDone = st.req.every(i => have.has(i));
+      burstConfetti(rect.left + 13, rect.top + 13, allDone ? 90 : 28);
+      if (allDone) showToast('🏆 100% job-ready! Amazing work!');
+      else showToast(`Completed ${S[id][0]}!`);
+    } else {
+      st.done.delete(id);
+    }
+    saveDone();
+    renderResults(false);
+  });
+
+  /* Filter pills & sort */
+  document.querySelectorAll('.fpill').forEach(p => {
+    p.addEventListener('click', () => {
+      document.querySelectorAll('.fpill').forEach(x => x.classList.remove('active'));
+      p.classList.add('active');
+      roadFilter = p.dataset.filter;
+      if (st) renderResults(false);
+    });
+  });
+  $('vs').onchange = () => { if (st) renderResults(false); };
+
+  /* Buttons */
+  $('go').onclick = analyze;
+  $('sample').onclick = () => {
+    $('cv').value = SAMPLE;
+    updateDetectPill();
+    sel.value = 'Data Scientist';
+    sel.onchange();
+    analyze();
+  };
+  $('clearBtn').onclick = () => {
+    $('cv').value = '';
+    $('jd').value = '';
+    $('fstat').textContent = 'Tip: try “Load sample resume” below for an instant demo.';
+    $('err').hidden = true;
+    $('out').hidden = true;
+    st = null;
+    updateDetectPill();
+  };
+  $('savePlanBtn').onclick = () => {
+    if (!st) return;
+    savePlanMeta(st.role);
+    saveDone();
+    showToast(`Saved “${st.role}” to My Plan`);
+  };
+  $('pr').onclick = () => window.print();
+  $('dl').onclick = () => {
+    if (!st) return;
+    const have = new Set([...st.resume, ...st.done]);
+    const lines = [
+      `SkillGraph plan: ${st.role}`, '',
+      `Skills you have: ${st.req.filter(i => have.has(i)).map(i => S[i][0]).join(', ') || 'none yet'}`,
+      `Skills missing: ${st.req.filter(i => !have.has(i)).map(i => S[i][0]).join(', ') || 'none'}`, '',
+      'ROADMAP'
+    ];
+    const nodes = new Set();
+    const add = id => { if (nodes.has(id)) return; nodes.add(id); S[id][2].forEach(add); };
+    st.req.forEach(add);
+    [...nodes].filter(i => !st.resume.has(i)).sort((a, b) => lvl[a] - lvl[b])
+      .forEach((i, k) => lines.push(`${k + 1}. [${st.done.has(i) ? 'x' : ' '}] ${S[i][0]} (${hh(i)} h) - ${S[i][4]}`));
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([lines.join('\n')], { type: 'text/plain' }));
+    a.download = 'skillgraph-plan.txt';
+    a.click();
+    showToast('Downloaded skillgraph-plan.txt');
+  };
+
+  /* ==================== MY PLAN VIEW ==================== */
+  function renderPlans() {
+    const roles = getSavedRoles();
+    const box = $('planContent');
+    if (!roles.length) {
+      box.innerHTML = `
+        <div class="empty-state">
+          <div style="width:76px;height:76px;margin:0 auto">${CAREER_ICONS['Data Scientist']}</div>
+          <h2>No saved plans yet</h2>
+          <p>Analyze your resume against any dream job and tick off skills — your plans will appear right here automatically.</p>
+          <button type="button" class="btn btn-primary" id="emptyStart">Explore careers →</button>
+        </div>`;
+      $('emptyStart').onclick = () => navigate('home');
+      return;
+    }
+
+    const circ = 2 * Math.PI * 23;
+    box.innerHTML = `<div class="plan-grid">${roles.map(role => {
+      const done = loadDone(role);
+      const req = J[role] || [];
+      const doneCount = req.length ? req.filter(i => done.has(i)).length : done.size;
+      const pct = req.length ? Math.round(doneCount / req.length * 100) : (done.size ? 100 : 0);
+      return `
+        <div class="plan-card">
+          <div class="plan-top">
+            <div style="display:flex;align-items:center;gap:12px">
+              <div style="width:44px;height:40px;flex:none">${CAREER_ICONS[role] || CAREER_ICONS['Software Engineer']}</div>
+              <div>
+                <h3 style="font-size:1.1rem">${eh(role)}</h3>
+                <div class="hint" style="margin:2px 0 0">${doneCount}${req.length ? ' / ' + req.length : ''} skills checked</div>
+              </div>
+            </div>
+            <div class="mini-ring">
+              <svg viewBox="0 0 58 58">
+                <circle cx="29" cy="29" r="23" fill="none" stroke="var(--line)" stroke-width="6"/>
+                <circle cx="29" cy="29" r="23" fill="none" stroke="url(#ringGrad)" stroke-width="6" stroke-linecap="round" stroke-dasharray="${circ}" stroke-dashoffset="${circ * (1 - pct / 100)}"/>
+              </svg>
+              <span>${pct}%</span>
+            </div>
+          </div>
+          <div class="btns" style="margin-top:0">
+            <button type="button" class="btn btn-primary btn-sm" data-open-plan="${eh(role)}">Open Plan →</button>
+            <button type="button" class="btn btn-sm btn-danger" data-del-plan="${eh(role)}">Remove</button>
+          </div>
+        </div>`;
+    }).join('')}</div>`;
+  }
+
+  $('planContent').addEventListener('click', e => {
+    const open = e.target.closest('[data-open-plan]');
+    if (open) {
+      const role = open.dataset.openPlan;
+      if (J[role]) {
+        sel.value = role;
+        sel.onchange();
+        navigate('analyze');
+        if (!$('cv').value.trim()) $('cv').value = SAMPLE;
+        updateDetectPill();
+        analyze();
+      } else {
+        navigate('analyze');
+      }
+      return;
+    }
+    const del = e.target.closest('[data-del-plan]');
+    if (del) {
+      const role = del.dataset.delPlan;
+      try {
+        localStorage.removeItem(keyFor(role));
+        localStorage.setItem('sg:plans', JSON.stringify(loadSavedList().filter(x => x.role !== role)));
+      } catch {}
+      updatePlanBadge();
+      renderPlans();
+      showToast(`Removed “${role}”`);
+    }
+  });
+
+  /* ==================== CONFETTI ENGINE ==================== */
+  const canvas = $('confetti');
+  const ctx = canvas.getContext('2d');
+  let particles = [], animId = null;
+
+  function resizeCanvas() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+  }
+  window.addEventListener('resize', resizeCanvas);
+  resizeCanvas();
+
+  function burstConfetti(x, y, count = 32) {
+    if (reduceMotion()) return;
+    const colors = ['#8b5cf6', '#d946ef', '#fb923c', '#34d399', '#fde047', '#38bdf8'];
+    for (let i = 0; i < count; i++) {
+      const angle = Math.random() * Math.PI * 2;
+      const speed = 2.8 + Math.random() * 6.8;
+      particles.push({
+        x, y,
+        vx: Math.cos(angle) * speed,
+        vy: Math.sin(angle) * speed - 3.6,
+        size: 4 + Math.random() * 5,
+        color: colors[i % colors.length],
+        rot: Math.random() * 360,
+        vrot: (Math.random() - 0.5) * 14,
+        life: 1
+      });
+    }
+    if (!animId) tickConfetti();
+  }
+
+  function tickConfetti() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    particles = particles.filter(p => p.life > 0.02);
+    for (const p of particles) {
+      p.x += p.vx;
+      p.y += p.vy;
+      p.vy += 0.18;
+      p.vx *= 0.985;
+      p.rot += p.vrot;
+      p.life -= 0.018;
+      ctx.save();
+      ctx.globalAlpha = Math.max(0, p.life);
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rot * Math.PI / 180);
+      ctx.fillStyle = p.color;
+      ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.65);
+      ctx.restore();
+    }
+    if (particles.length) animId = requestAnimationFrame(tickConfetti);
+    else { animId = null; ctx.clearRect(0, 0, canvas.width, canvas.height); }
+  }
+
+  /* Init */
+  updatePlanBadge();
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+})();
+</script>
+</body>
+</html>
