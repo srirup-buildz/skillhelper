@@ -18,7 +18,7 @@ def duration(iso):
 
 # Read skill ids and names straight from index.html so the two never drift apart
 html = open("index.html", encoding="utf-8").read()
-skills = dict(re.findall(r"^(\w+):\['([^']+)'", html, re.M))
+skills = dict(re.findall(r"^\s*(\w+):\s*\['([^']+)'", html, re.M))
 
 out = {"updated": datetime.date.today().isoformat(), "skills": {}}
 for sid, name in skills.items():
