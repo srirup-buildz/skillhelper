@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "skills": {
   "python": {
    "en": [
@@ -7,8 +7,8 @@
      "id": "_uQrJ0TkZlc",
      "title": "Python Full Course for Beginners",
      "channel": "Programming with Mosh",
-     "views": 49925027,
-     "likes": 1276953,
+     "views": 49929074,
+     "likes": 1276984,
      "dur": "6h 14m",
      "published": "2019-02-18"
     },
@@ -16,26 +16,17 @@
      "id": "rfscVS0vtbw",
      "title": "Learn Python - Full Course for Beginners [Tutorial]",
      "channel": "freeCodeCamp.org",
-     "views": 49779954,
-     "likes": 1124563,
+     "views": 49783142,
+     "likes": 1124582,
      "dur": "4h 26m",
      "published": "2018-07-11"
-    },
-    {
-     "id": "kqtD5dpn9C8",
-     "title": "Python for Beginners - Learn Coding with Python in 1 Hour",
-     "channel": "Programming with Mosh",
-     "views": 26332711,
-     "likes": 578456,
-     "dur": "1h 00m",
-     "published": "2020-09-16"
     },
     {
      "id": "XKHEtdqhLK8",
      "title": "Python Full Course for free 🐍",
      "channel": "Bro Code",
-     "views": 22466557,
-     "likes": 999357,
+     "views": 22468574,
+     "likes": 999370,
      "dur": "12h 00m",
      "published": "2021-02-15"
     },
@@ -43,8 +34,8 @@
      "id": "ix9cRaBkVe0",
      "title": "Python Full Course for free 🐍",
      "channel": "Bro Code",
-     "views": 14242839,
-     "likes": 387847,
+     "views": 14254228,
+     "likes": 387950,
      "dur": "12h 00m",
      "published": "2024-08-20"
     },
@@ -52,8 +43,8 @@
      "id": "nLRL_NcnK-4",
      "title": "Harvard CS50’s Introduction to Programming with Python – Full University Course",
      "channel": "freeCodeCamp.org",
-     "views": 9870228,
-     "likes": 244784,
+     "views": 9875404,
+     "likes": 244829,
      "dur": "15h 57m",
      "published": "2023-05-01"
     },
@@ -61,8 +52,8 @@
      "id": "K5KVEU3aaeQ",
      "title": "Python Full Course for Beginners",
      "channel": "Programming with Mosh",
-     "views": 8525168,
-     "likes": 176557,
+     "views": 8529675,
+     "likes": 176604,
      "dur": "2h 02m",
      "published": "2025-02-12"
     },
@@ -70,10 +61,19 @@
      "id": "8DvywoWv6fI",
      "title": "Python for Everybody - Full University Python Course",
      "channel": "freeCodeCamp.org",
-     "views": 7929088,
-     "likes": 199224,
+     "views": 7929578,
+     "likes": 199221,
      "dur": "13h 40m",
      "published": "2019-05-02"
+    },
+    {
+     "id": "t8pPdKYpowI",
+     "title": "Python Tutorial for Beginners - Learn Python in 5 Hours [FULL COURSE]",
+     "channel": "TechWorld with Nana",
+     "views": 6971853,
+     "likes": 171616,
+     "dur": "5h 31m",
+     "published": "2021-03-05"
     }
    ],
    "hi": [
@@ -81,8 +81,8 @@
      "id": "UrsmFxEIp5k",
      "title": "Python Tutorial For Beginners in Hindi | Complete Python Course 🔥",
      "channel": "CodeWithHarry",
-     "views": 27296560,
-     "likes": 484541,
+     "views": 27315768,
+     "likes": 484707,
      "dur": "10h 53m",
      "published": "2024-06-16"
     },
@@ -90,26 +90,17 @@
      "id": "gfDE2a7MKjA",
      "title": "Python Tutorial For Beginners In Hindi (With Notes) 🔥",
      "channel": "CodeWithHarry",
-     "views": 25269785,
-     "likes": 641130,
+     "views": 25270344,
+     "likes": 641125,
      "dur": "11h 52m",
      "published": "2020-09-24"
-    },
-    {
-     "id": "t2_Q2BRzeEE",
-     "title": "Python Full Course❤️ | Variables & Data Types | Lecture 1",
-     "channel": "Shradha Khapra",
-     "views": 24856474,
-     "likes": 347989,
-     "dur": "1h 22m",
-     "published": "2024-01-26"
     },
     {
      "id": "ERCMXc8x7mc",
      "title": "Python Tutorial for Beginners - Full Course (with Notes & Practice Questions)",
      "channel": "Apna College",
-     "views": 14994702,
-     "likes": 217192,
+     "views": 15003845,
+     "likes": 217237,
      "dur": "10h 24m",
      "published": "2024-02-12"
     },
@@ -117,8 +108,8 @@
      "id": "q3AuP01daL4",
      "title": "Python Full Course for Beginners",
      "channel": "Apna College",
-     "views": 3069263,
-     "likes": 41426,
+     "views": 3082225,
+     "likes": 41516,
      "dur": "2h 02m",
      "published": "2026-07-29"
     },
@@ -126,8 +117,8 @@
      "id": "eTyI-M50Hu4",
      "title": "Learn Python Programming in Hindi: Python Tutorial & Full Course for Beginners in Hindi",
      "channel": "Great Learning",
-     "views": 2354581,
-     "likes": 61631,
+     "views": 2354638,
+     "likes": 61630,
      "dur": "4h 25m",
      "published": "2020-03-14"
     },
@@ -135,8 +126,8 @@
      "id": "v9bOWjwdTlg",
      "title": "Complete Python for beginners in Hindi - Part 1",
      "channel": "Chai aur Code",
-     "views": 1881953,
-     "likes": 35960,
+     "views": 1882948,
+     "likes": 35967,
      "dur": "10h 22m",
      "published": "2024-02-26"
     },
@@ -144,113 +135,39 @@
      "id": "fqF9M92jzUo",
      "title": "Python Crash Course in Hindi | 5 Python Projects | Complete Python Tutorial",
      "channel": "CodeWithHarry",
-     "views": 1493219,
-     "likes": 36246,
+     "views": 1493564,
+     "likes": 36248,
      "dur": "3h 08m",
      "published": "2023-03-25"
+    },
+    {
+     "id": "sRrkqjqTTQQ",
+     "title": "Python Full Course | Free Python Tutorial for Beginners in Hindi",
+     "channel": "DataFlair",
+     "views": 736140,
+     "likes": 22185,
+     "dur": "9h 28m",
+     "published": "2024-06-15"
     }
    ]
   },
   "java": {
-   "en": [
-    {
-     "id": "eIrMbAQSU34",
-     "title": "Java Full Course for Beginners",
-     "channel": "Programming with Mosh",
-     "views": 14850856,
-     "likes": 319054,
-     "dur": "2h 30m",
-     "published": "2019-07-15"
-    },
-    {
-     "id": "xk4_1vDrzzo",
-     "title": "Java Full Course for free ☕",
-     "channel": "Bro Code",
-     "views": 13776670,
-     "likes": 512585,
-     "dur": "12h 00m",
-     "published": "2020-11-09"
-    },
-    {
-     "id": "xTtL8E4LzTQ",
-     "title": "Java Full Course for free ☕",
-     "channel": "Bro Code",
-     "views": 5595567,
-     "likes": 88261,
-     "dur": "12h 00m",
-     "published": "2025-01-02"
-    },
-    {
-     "id": "BGTx91t8q50",
-     "title": "Java Tutorial for Beginners",
-     "channel": "Telusko",
-     "views": 5040252,
-     "likes": 65111,
-     "dur": "12h 23m",
-     "published": "2023-01-08"
-    },
-    {
-     "id": "8cm1x4bC610",
-     "title": "Java Tutorial for Beginners | Full Course",
-     "channel": "Telusko",
-     "views": 4597493,
-     "likes": 71347,
-     "dur": "6h 48m",
-     "published": "2019-05-05"
-    },
-    {
-     "id": "hBh_CC5y8-s",
-     "title": "Java Full Course in 10 Hours | Java Tutorial for Beginners [2024] | Java Online Training | Edureka",
-     "channel": "edureka!",
-     "views": 4576989,
-     "likes": 73228,
-     "dur": "10h 10m",
-     "published": "2019-06-23"
-    },
-    {
-     "id": "32DLasxoOiM",
-     "title": "Java Programming Full Tutorial in One Video (2024) | Java full course",
-     "channel": "CoDing SeeKho ",
-     "views": 2588596,
-     "likes": 58696,
-     "dur": "18h 34m",
-     "published": "2023-12-14"
-    },
-    {
-     "id": "A74TOX803D0",
-     "title": "Java Programming for Beginners – Full Course",
-     "channel": "freeCodeCamp.org",
-     "views": 1983793,
-     "likes": 32555,
-     "dur": "4h 11m",
-     "published": "2022-09-27"
-    }
-   ],
    "hi": [
     {
      "id": "UmnCZ7-9yDY",
      "title": "Java Tutorial for Beginners | Learn Java in 2 Hours",
      "channel": "Apna College",
-     "views": 10789539,
-     "likes": 198340,
+     "views": 10793024,
+     "likes": 198355,
      "dur": "2h 04m",
      "published": "2021-07-03"
-    },
-    {
-     "id": "bSrm9RXwBaI",
-     "title": "Java OOPs in One Shot | Object Oriented Programming | Java Language | Placement Course",
-     "channel": "Apna College",
-     "views": 7639724,
-     "likes": 117243,
-     "dur": "1h 06m",
-     "published": "2021-11-03"
     },
     {
      "id": "VZg5r9i90z0",
      "title": "Java Full Course for Beginners (Hindi) | Learn Coding",
      "channel": "Learn Coding",
-     "views": 4430981,
-     "likes": 101514,
+     "views": 4431450,
+     "likes": 101518,
      "dur": "8h 58m",
      "published": "2021-10-02"
     },
@@ -258,7 +175,7 @@
      "id": "rV_3Lewxx6o",
      "title": "Java tutorial in hindi 🔥",
      "channel": "CodeWithHarry",
-     "views": 2760071,
+     "views": 2760294,
      "likes": 70252,
      "dur": "2h 30m",
      "published": "2019-08-09"
@@ -267,8 +184,8 @@
      "id": "32DLasxoOiM",
      "title": "Java Programming Full Tutorial in One Video (2024) | Java full course",
      "channel": "CoDing SeeKho ",
-     "views": 2588596,
-     "likes": 58696,
+     "views": 2589670,
+     "likes": 58704,
      "dur": "18h 34m",
      "published": "2023-12-14"
     },
@@ -276,8 +193,8 @@
      "id": "LBqE4YOvhyc",
      "title": "JAVA Full Course | Introduction to JAVA | Java Full Course for Beginners in 2026",
      "channel": "Coder Army",
-     "views": 1075825,
-     "likes": 9215,
+     "views": 1079524,
+     "likes": 9227,
      "dur": "59m",
      "published": "2026-02-16"
     },
@@ -285,8 +202,8 @@
      "id": "NNLoi8QqzaY",
      "title": "Complete Java in one Video | Java Tutorial For Beginners in Hindi (with Notes) 🔥",
      "channel": "Anuj Kumar Sharma",
-     "views": 879130,
-     "likes": 13456,
+     "views": 879566,
+     "likes": 13460,
      "dur": "11h 59m",
      "published": "2024-05-25"
     },
@@ -294,160 +211,95 @@
      "id": "7-lK9EpBS_Y",
      "title": "Master Java FAST: Ultimate One-Video Java Crash Course for 2026!",
      "channel": "Engineering Digest",
-     "views": 787279,
-     "likes": 16595,
+     "views": 788472,
+     "likes": 16599,
      "dur": "2h 23m",
      "published": "2025-01-21"
+    },
+    {
+     "id": "ECT-ehj-q7s",
+     "title": "Java Tutorial for Beginners in Hindi 🔥🔥🔥 || Core Java Full Course 2023 by JTC",
+     "channel": "JTC INDIA",
+     "views": 321532,
+     "likes": 7131,
+     "dur": "8h 59m",
+     "published": "2023-09-26"
     }
    ]
   },
   "ds": {
-   "en": [
-    {
-     "id": "RBSGKlAvoiM",
-     "title": "Data Structures Easy to Advanced Course - Full Tutorial from a Google Engineer",
-     "channel": "freeCodeCamp.org",
-     "views": 7590701,
-     "likes": 150595,
-     "dur": "8h 03m",
-     "published": "2019-09-19"
-    },
-    {
-     "id": "8hly31xKli0",
-     "title": "Algorithms and Data Structures Tutorial - Full Course for Beginners",
-     "channel": "freeCodeCamp.org",
-     "views": 6097310,
-     "likes": 154083,
-     "dur": "5h 22m",
-     "published": "2021-03-18"
-    },
-    {
-     "id": "B31LgI4Y4DQ",
-     "title": "Data Structures - Full Course Using C and C++",
-     "channel": "freeCodeCamp.org",
-     "views": 4129224,
-     "likes": 95714,
-     "dur": "9h 46m",
-     "published": "2021-01-27"
-    },
-    {
-     "id": "pkYVOmU3MgA",
-     "title": "Data Structures and Algorithms in Python - Full Course for Beginners",
-     "channel": "freeCodeCamp.org",
-     "views": 3476051,
-     "likes": 75706,
-     "dur": "12h 30m",
-     "published": "2021-09-08"
-    },
-    {
-     "id": "CBYHwZcbD-s",
-     "title": "Data Structures and Algorithms Full Course 📈",
-     "channel": "Bro Code",
-     "views": 3315656,
-     "likes": 117631,
-     "dur": "4h 00m",
-     "published": "2021-11-11"
-    },
-    {
-     "id": "BBpAmxU_NQo",
-     "title": "Data Structures and Algorithms for Beginners",
-     "channel": "Programming with Mosh",
-     "views": 2164620,
-     "likes": 42970,
-     "dur": "1h 18m",
-     "published": "2019-12-10"
-    },
-    {
-     "id": "t2CEgPsws3U",
-     "title": "Data Structures and Algorithms in JavaScript - Full Course for Beginners",
-     "channel": "freeCodeCamp.org",
-     "views": 1142506,
-     "likes": 25361,
-     "dur": "1h 52m",
-     "published": "2018-09-04"
-    },
-    {
-     "id": "Z_c4byLrNBU",
-     "title": "Data Structure and Algorithm Patterns for LeetCode Interviews – Tutorial",
-     "channel": "freeCodeCamp.org",
-     "views": 1032633,
-     "likes": 18627,
-     "dur": "1h 15m",
-     "published": "2025-07-22"
-    }
-   ],
    "hi": [
     {
      "id": "VTLCoHnyACE",
      "title": "Lecture 1 : Flowchart & Pseudocode + Installation | DSA Series by Shradha Khapra Ma'am | C++",
      "channel": "Apna College",
-     "views": 9475368,
-     "likes": 109684,
+     "views": 9484534,
+     "likes": 109704,
      "dur": "1h 25m",
      "published": "2024-09-02"
+    },
+    {
+     "id": "MdG0Vw9f1A4",
+     "title": "Complete DS Data Structure in one shot | Semester Exam | Hindi",
+     "channel": "KnowledgeGATE by Sanchit Sir",
+     "views": 3274960,
+     "likes": 46103,
+     "dur": "7h 09m",
+     "published": "2023-11-04"
     },
     {
      "id": "J0OvDNmAWNw",
      "title": "Complete Data Structures One Shot 4 Hours | Semester Exam Hindi",
      "channel": "5 Minutes Engineering",
-     "views": 2330863,
-     "likes": 42613,
+     "views": 2333356,
+     "likes": 42643,
      "dur": "3h 41m",
      "published": "2024-01-07"
+    },
+    {
+     "id": "8wmn7k1TTcI",
+     "title": "Array Data Structure - Part1 | DSA Series by Shradha Khapra Ma'am | C++",
+     "channel": "Apna College",
+     "views": 2209763,
+     "likes": 25080,
+     "dur": "54m",
+     "published": "2024-09-11"
     },
     {
      "id": "f9Aje_cN_CY",
      "title": "Data Structures and Algorithms using Python | Mega Video | DSA in Python in 1 video",
      "channel": "CampusX",
-     "views": 1946532,
-     "likes": 42753,
+     "views": 1947790,
+     "likes": 42760,
      "dur": "11h 41m",
      "published": "2023-01-17"
-    },
-    {
-     "id": "LyuuqCVkP5I",
-     "title": "Introduction to Linked List | Data Structures & Algorithms",
-     "channel": "Shradha Khapra",
-     "views": 1505898,
-     "likes": 15492,
-     "dur": "50m",
-     "published": "2024-12-27"
-    },
-    {
-     "id": "Z_c4byLrNBU",
-     "title": "Data Structure and Algorithm Patterns for LeetCode Interviews – Tutorial",
-     "channel": "freeCodeCamp.org",
-     "views": 1032633,
-     "likes": 18627,
-     "dur": "1h 15m",
-     "published": "2025-07-22"
     },
     {
      "id": "OkS9YkfW50s",
      "title": "Data Structures & Algorithms in Depth (DSA) | in C | C++ | By Vikas Singh | One Shot Video",
      "channel": "CoDing SeeKho ",
-     "views": 738767,
+     "views": 739211,
      "likes": 15860,
      "dur": "15h 06m",
      "published": "2024-01-14"
     },
     {
+     "id": "2o2vX0ZqQ_Y",
+     "title": "Data Structure | DS in one shot | Complete GATE Course | Hindi #withsanchitsir",
+     "channel": "KnowledgeGATE by Sanchit Sir",
+     "views": 668563,
+     "likes": 7528,
+     "dur": "11h 53m",
+     "published": "2024-10-12"
+    },
+    {
      "id": "RpLnQnurpLY",
      "title": "Learn Data Structures and Algorithms Visually – Crash Course",
      "channel": "freeCodeCamp.org",
-     "views": 412193,
-     "likes": 10089,
+     "views": 413055,
+     "likes": 10099,
      "dur": "1h 14m",
      "published": "2026-08-20"
-    },
-    {
-     "id": "mj4kU-XDI3I",
-     "title": "Data Structures and Algorithms using Python | Full Course | DSA in Python in 1 video",
-     "channel": "Coding With Sagar",
-     "views": 377586,
-     "likes": 5897,
-     "dur": "5h 21m",
-     "published": "2026-05-20"
     }
    ]
   },
@@ -457,8 +309,8 @@
      "id": "Ez8F0nW6S-w",
      "title": "Complete Git and GitHub Tutorial for Beginners",
      "channel": "Apna College",
-     "views": 9218811,
-     "likes": 160369,
+     "views": 9224793,
+     "likes": 160409,
      "dur": "1h 14m",
      "published": "2023-08-24"
     },
@@ -466,8 +318,8 @@
      "id": "8JJ101D3knE",
      "title": "Git Tutorial for Beginners: Learn Git in 1 Hour",
      "channel": "Programming with Mosh",
-     "views": 3673055,
-     "likes": 64238,
+     "views": 3673615,
+     "likes": 64243,
      "dur": "1h 09m",
      "published": "2020-09-15"
     },
@@ -475,8 +327,8 @@
      "id": "apGV9Kg7ics",
      "title": "Complete Git and GitHub Tutorial",
      "channel": "Kunal Kushwaha",
-     "views": 3314578,
-     "likes": 61212,
+     "views": 3315278,
+     "likes": 61215,
      "dur": "1h 12m",
      "published": "2021-08-01"
     },
@@ -484,8 +336,8 @@
      "id": "tRZGeaHPoaw",
      "title": "Git and GitHub Tutorial for Beginners",
      "channel": "Kevin Stratvert",
-     "views": 2069311,
-     "likes": 42427,
+     "views": 2069605,
+     "likes": 42429,
      "dur": "46m",
      "published": "2022-06-24"
     },
@@ -493,8 +345,8 @@
      "id": "AB3J8ufDYHQ",
      "title": "Complete Git and GitHub Tutorial for Beginners in Hindi (2027) | Full Course",
      "channel": "CodeWithHarry",
-     "views": 1930742,
-     "likes": 48682,
+     "views": 1937174,
+     "likes": 48784,
      "dur": "2h 31m",
      "published": "2026-07-12"
     },
@@ -502,8 +354,8 @@
      "id": "zTjRZNkhiEU",
      "title": "Learn Git – Full Course for Beginners",
      "channel": "freeCodeCamp.org",
-     "views": 1593500,
-     "likes": 18608,
+     "views": 1594127,
+     "likes": 18613,
      "dur": "3h 43m",
      "published": "2024-05-08"
     },
@@ -511,8 +363,8 @@
      "id": "mAFoROnOfHs",
      "title": "Git & GitHub Crash Course for Beginners [2026]",
      "channel": "freeCodeCamp.org",
-     "views": 1093794,
-     "likes": 23355,
+     "views": 1095732,
+     "likes": 23376,
      "dur": "1h 21m",
      "published": "2025-12-04"
     },
@@ -520,8 +372,8 @@
      "id": "rH3zE7VlIMs",
      "title": "Git and GitHub - Full Course",
      "channel": "Boot dev",
-     "views": 672102,
-     "likes": 20818,
+     "views": 672370,
+     "likes": 20820,
      "dur": "4h 20m",
      "published": "2024-11-12"
     }
@@ -531,8 +383,8 @@
      "id": "Ez8F0nW6S-w",
      "title": "Complete Git and GitHub Tutorial for Beginners",
      "channel": "Apna College",
-     "views": 9218811,
-     "likes": 160369,
+     "views": 9224793,
+     "likes": 160409,
      "dur": "1h 14m",
      "published": "2023-08-24"
     },
@@ -540,8 +392,8 @@
      "id": "apGV9Kg7ics",
      "title": "Complete Git and GitHub Tutorial",
      "channel": "Kunal Kushwaha",
-     "views": 3314578,
-     "likes": 61212,
+     "views": 3315278,
+     "likes": 61215,
      "dur": "1h 12m",
      "published": "2021-08-01"
     },
@@ -549,8 +401,8 @@
      "id": "AB3J8ufDYHQ",
      "title": "Complete Git and GitHub Tutorial for Beginners in Hindi (2027) | Full Course",
      "channel": "CodeWithHarry",
-     "views": 1930742,
-     "likes": 48682,
+     "views": 1937174,
+     "likes": 48784,
      "dur": "2h 31m",
      "published": "2026-07-12"
     },
@@ -558,8 +410,8 @@
      "id": "q8EevlEpQ2A",
      "title": "Complete git and Github course in Hindi",
      "channel": "Chai aur Code",
-     "views": 1424045,
-     "likes": 47476,
+     "views": 1424894,
+     "likes": 47485,
      "dur": "2h 54m",
      "published": "2024-06-09"
     },
@@ -567,8 +419,8 @@
      "id": "mAFoROnOfHs",
      "title": "Git & GitHub Crash Course for Beginners [2026]",
      "channel": "freeCodeCamp.org",
-     "views": 1093794,
-     "likes": 23355,
+     "views": 1095732,
+     "likes": 23376,
      "dur": "1h 21m",
      "published": "2025-12-04"
     },
@@ -576,8 +428,8 @@
      "id": "ZoOdwgxmw4U",
      "title": "What is GIT in Hindi/Urdu | What is github | Distributed Version Control System | Github tutorial",
      "channel": "Technical Guftgu",
-     "views": 512205,
-     "likes": 11812,
+     "views": 512237,
+     "likes": 11813,
      "dur": "35m",
      "published": "2020-07-06"
     },
@@ -585,8 +437,8 @@
      "id": "uwyP5SNlQAU",
      "title": "Git and GitHUB For Beginners In One Video🔥 [HINDI] | MPrashant",
      "channel": "M Prashant",
-     "views": 342443,
-     "likes": 8583,
+     "views": 342626,
+     "likes": 8584,
      "dur": "1h 57m",
      "published": "2024-04-23"
     },
@@ -594,8 +446,8 @@
      "id": "MuZySo5lF8E",
      "title": "Complete Git and GitHub Tutorial for Beginners 2025 || Zero to Hero Git Master Class #sdet #devops",
      "channel": "Tech with Jatin",
-     "views": 226404,
-     "likes": 5974,
+     "views": 226609,
+     "likes": 5975,
      "dur": "6h 49m",
      "published": "2024-06-28"
     }
@@ -604,20 +456,20 @@
   "linux": {
    "en": [
     {
-     "id": "_tCY-c-sPZc",
-     "title": "Linux Tutorial For Beginners in Hindi",
-     "channel": "CodeWithHarry",
-     "views": 3755259,
-     "likes": 93439,
-     "dur": "1h 03m",
-     "published": "2019-06-27"
+     "id": "wBp0Rb-ZJak",
+     "title": "The Complete Linux Course: Beginner to Power User!",
+     "channel": "Joseph Delgadillo",
+     "views": 3937286,
+     "likes": 84342,
+     "dur": "7h 23m",
+     "published": "2017-01-16"
     },
     {
      "id": "sWbUDq4S6Y8",
      "title": "Introduction to Linux – Full Course for Beginners",
      "channel": "freeCodeCamp.org",
-     "views": 3625512,
-     "likes": 72121,
+     "views": 3626938,
+     "likes": 72136,
      "dur": "6h 07m",
      "published": "2023-02-23"
     },
@@ -625,55 +477,55 @@
      "id": "ZtqBQ68cfJc",
      "title": "The 50 Most Popular Linux & Terminal Commands - Full Course for Beginners",
      "channel": "freeCodeCamp.org",
-     "views": 2933807,
-     "likes": 71146,
+     "views": 2934087,
+     "likes": 71148,
      "dur": "5h 00m",
      "published": "2021-11-03"
+    },
+    {
+     "id": "Wgi-OfbP2Gw",
+     "title": "Linux Full Course In 5 Hours | Linux Tutorial For Beginners | Linux Training | Edureka",
+     "channel": "edureka!",
+     "views": 1586582,
+     "likes": 22171,
+     "dur": "5h 15m",
+     "published": "2021-02-17"
     },
     {
      "id": "2PGnYjbYuUo",
      "title": "Linux Command Line Full course: Beginners to Experts. Bash Command Line Tutorials",
      "channel": "Geek's Lesson",
-     "views": 1453047,
+     "views": 1453059,
      "likes": 20955,
      "dur": "3h 23m",
      "published": "2019-08-08"
     },
     {
-     "id": "YJUVNlmIO6E",
-     "title": "Linux for Hackers Tutorial (And Free Courses)",
-     "channel": "David Bombal",
-     "views": 1269102,
-     "likes": 34230,
-     "dur": "1h 11m",
-     "published": "2023-09-10"
+     "id": "v392lEyM29A",
+     "title": "Learn Linux - The Full Course",
+     "channel": "Boot dev",
+     "views": 1137808,
+     "likes": 23106,
+     "dur": "2h 33m",
+     "published": "2025-02-18"
     },
     {
-     "id": "RsTeDuC6xHY",
-     "title": "𝐋𝐢𝐧𝐮𝐱 𝐌𝐚𝐬𝐭𝐞𝐫𝐜𝐥𝐚𝐬𝐬 𝐢𝐧 𝐓𝐚𝐦𝐢𝐥 - 𝟐𝟎𝟐𝟓 𝐄𝐝𝐢𝐭𝐢𝐨𝐧 (𝟒+ 𝐇𝐨𝐮𝐫𝐬 𝐅𝐮𝐥𝐥 𝐂𝐨𝐮𝐫𝐬𝐞) 💻",
-     "channel": "Data Engineering",
-     "views": 566295,
-     "likes": 12723,
-     "dur": "4h 10m",
-     "published": "2025-06-15"
+     "id": "29eDuMjsEF8",
+     "title": "Complete Linux Course with Networking and Shell Scripting | Notes Provided",
+     "channel": "Abhishek.Veeramalla",
+     "views": 571263,
+     "likes": 8305,
+     "dur": "7h 53m",
+     "published": "2025-04-23"
     },
     {
-     "id": "YsFfo9IF4W4",
-     "title": "Linux  Course in Telugu | Linux Tutorials in Telugu",
-     "channel": "PythonLife",
-     "views": 452654,
-     "likes": 7475,
-     "dur": "5h 09m",
-     "published": "2022-07-18"
-    },
-    {
-     "id": "tS_zLaH-tew",
-     "title": "Linux Essentials for DevOps and Cloud | One-Shot Linux Tutorial",
-     "channel": "Telusko",
-     "views": 104385,
-     "likes": 1767,
-     "dur": "1h 35m",
-     "published": "2026-01-07"
+     "id": "16d2lHc0Pe8",
+     "title": "Linux Command Line for Beginners",
+     "channel": "Keep On Coding",
+     "views": 467214,
+     "likes": 10916,
+     "dur": "59m",
+     "published": "2024-04-22"
     }
    ],
    "hi": [
@@ -681,7 +533,7 @@
      "id": "_tCY-c-sPZc",
      "title": "Linux Tutorial For Beginners in Hindi",
      "channel": "CodeWithHarry",
-     "views": 3755260,
+     "views": 3755557,
      "likes": 93439,
      "dur": "1h 03m",
      "published": "2019-06-27"
@@ -690,8 +542,8 @@
      "id": "ldgl9Bd3lLg",
      "title": "Linux Full Course in Hindi (2027) | Complete Linux Tutorial for Beginners & DevOps + Notes",
      "channel": "CodeWithHarry",
-     "views": 1838760,
-     "likes": 18747,
+     "views": 1842304,
+     "likes": 18790,
      "dur": "2h 27m",
      "published": "2026-08-30"
     },
@@ -699,8 +551,8 @@
      "id": "e01GGTKmtpc",
      "title": "Linux For DevOps In One Shot | Complete Beginners to Advanced Linux (Hindi)",
      "channel": "TrainWithShubham",
-     "views": 1738379,
-     "likes": 28311,
+     "views": 1739864,
+     "likes": 28319,
      "dur": "5h 46m",
      "published": "2024-10-21"
     },
@@ -708,8 +560,8 @@
      "id": "CTZfWmMAdoI",
      "title": "Everything about Linux from Scratch-Part-1 Hindi/urdu | Linux tutorial for beginners in hindi",
      "channel": "Technical Guftgu",
-     "views": 1520102,
-     "likes": 51973,
+     "views": 1520213,
+     "likes": 51971,
      "dur": "41m",
      "published": "2020-06-25"
     },
@@ -717,8 +569,8 @@
      "id": "Byx4sgLR88E",
      "title": "Linux for Beginners in One Video 🔥 100 Commands Explanation [HINDI] | MPrashant",
      "channel": "M Prashant",
-     "views": 1053935,
-     "likes": 17643,
+     "views": 1054316,
+     "likes": 17647,
      "dur": "2h 48m",
      "published": "2023-08-07"
     },
@@ -726,8 +578,8 @@
      "id": "sm8bCHyTBNg",
      "title": "Kali Linux Full Course for Beginners 2025  | Ultimate Kali Linux Mastery Course! 🔥 in Hindi Hacking",
      "channel": "Cyber Mind Space",
-     "views": 965735,
-     "likes": 25460,
+     "views": 966649,
+     "likes": 25473,
      "dur": "1h 29m",
      "published": "2025-03-24"
     },
@@ -735,8 +587,8 @@
      "id": "J8odohybOIM",
      "title": "LINUX Full Course for Beginners in 2 HOURS - 2025 Edition",
      "channel": "WsCube Cyber Security",
-     "views": 321129,
-     "likes": 7235,
+     "views": 321266,
+     "likes": 7237,
      "dur": "1h 57m",
      "published": "2024-03-24"
     },
@@ -744,8 +596,8 @@
      "id": "ZuR0yvsMIkc",
      "title": "Complete Linux Course for DevOps",
      "channel": "Chai aur Code",
-     "views": 164327,
-     "likes": 2025,
+     "views": 165033,
+     "likes": 2029,
      "dur": "4h 34m",
      "published": "2026-10-21"
     }
@@ -757,8 +609,8 @@
      "id": "hlGoQC332VM",
      "title": "SQL - Complete Course in 3 Hours | SQL One Shot using MySQL",
      "channel": "Apna College",
-     "views": 23431224,
-     "likes": 306490,
+     "views": 23442136,
+     "likes": 306538,
      "dur": "3h 16m",
      "published": "2023-08-18"
     },
@@ -766,8 +618,8 @@
      "id": "yE6tIle64tU",
      "title": "SQL Full Course in Hindi (2027) | Complete MySQL Tutorial for Beginners in 1 Video + Free Notes",
      "channel": "CodeWithHarry",
-     "views": 5816266,
-     "likes": 77394,
+     "views": 5821937,
+     "likes": 77429,
      "dur": "3h 57m",
      "published": "2025-07-13"
     },
@@ -775,8 +627,8 @@
      "id": "1dWCqjhvF58",
      "title": "SQL Tutorial for Beginners in Hindi (SQL Full Course) - Great Learning",
      "channel": "Great Learning",
-     "views": 3403988,
-     "likes": 56691,
+     "views": 3404000,
+     "likes": 56689,
      "dur": "2h 58m",
      "published": "2020-05-08"
     },
@@ -784,8 +636,8 @@
      "id": "On9eSN3F8w0",
      "title": "SQL Tutorial for Beginners | Full SQL Course In Hindi",
      "channel": "Rishabh Mishra",
-     "views": 3377148,
-     "likes": 82273,
+     "views": 3378215,
+     "likes": 82279,
      "dur": "2h 34m",
      "published": "2022-12-10"
     },
@@ -793,26 +645,17 @@
      "id": "8IuqFU5gw1E",
      "title": "SQL tutorial from basic to advance in one complete video | SQL Full Course in Hindi",
      "channel": "Satish Dhawale",
-     "views": 1084668,
-     "likes": 18381,
+     "views": 1085268,
+     "likes": 18385,
      "dur": "8h 03m",
      "published": "2025-04-03"
-    },
-    {
-     "id": "Hy3qbMAoEJk",
-     "title": "Master MySQL in ONE VIDEO: Beginner to Advanced Course in Hindi | MPrashant",
-     "channel": "MPrashant TECH",
-     "views": 965444,
-     "likes": 19248,
-     "dur": "6h 59m",
-     "published": "2023-10-28"
     },
     {
      "id": "a4xjpxzqN1Q",
      "title": "Master SQL in One Video 💻 | Full SQL Course in Hindi (Beginner to Advanced 2026)",
      "channel": "Learn More",
-     "views": 766346,
-     "likes": 10933,
+     "views": 768909,
+     "likes": 10957,
      "dur": "8h 03m",
      "published": "2026-03-28"
     },
@@ -820,10 +663,19 @@
      "id": "hi9yINy2Yj4",
      "title": "Complete SQL course with Practice Labs",
      "channel": "Chai aur Code",
-     "views": 347355,
-     "likes": 4728,
+     "views": 348843,
+     "likes": 4738,
      "dur": "5h 26m",
      "published": "2026-10-13"
+    },
+    {
+     "id": "Bp703NkC00Q",
+     "title": "SQL Full Course in Hindi (5 Hours) | Complete SQL Tutorial for Beginners",
+     "channel": "Data Prodigy",
+     "views": 316034,
+     "likes": 8887,
+     "dur": "5h 03m",
+     "published": "2023-11-02"
     }
    ]
   },
@@ -833,8 +685,8 @@
      "id": "xxpc-HPKN28",
      "title": "Statistics - A Full University Course on Data Science Basics",
      "channel": "freeCodeCamp.org",
-     "views": 4026190,
-     "likes": 83549,
+     "views": 4026804,
+     "likes": 83554,
      "dur": "8h 15m",
      "published": "2019-06-12"
     },
@@ -842,8 +694,8 @@
      "id": "kyjlxsLW1Is",
      "title": "Teach me STATISTICS in half an hour! Seriously.",
      "channel": "zedstatistics",
-     "views": 3520469,
-     "likes": 74210,
+     "views": 3520807,
+     "likes": 74209,
      "dur": "42m",
      "published": "2018-12-01"
     },
@@ -851,8 +703,8 @@
      "id": "XZo4xyJXCak",
      "title": "Introduction to Statistics",
      "channel": "The Organic Chemistry Tutor",
-     "views": 2948821,
-     "likes": 38546,
+     "views": 2950026,
+     "likes": 38548,
      "dur": "56m",
      "published": "2023-02-09"
     },
@@ -860,8 +712,8 @@
      "id": "VPZD_aij8H0",
      "title": "1. Introduction to Statistics",
      "channel": "MIT OpenCourseWare",
-     "views": 2411000,
-     "likes": 32417,
+     "views": 2411373,
+     "likes": 32422,
      "dur": "1h 18m",
      "published": "2017-10-30"
     },
@@ -869,8 +721,8 @@
      "id": "LZzq1zSL1bs",
      "title": "Complete Statistics For Data Science In 6 hours By Krish Naik",
      "channel": "Krish Naik",
-     "views": 2119402,
-     "likes": 36386,
+     "views": 2120025,
+     "likes": 36390,
      "dur": "5h 28m",
      "published": "2022-06-19"
     },
@@ -878,8 +730,8 @@
      "id": "sbbYntt5CJk",
      "title": "Statistics and Probability Full Course || Statistics For Data Science",
      "channel": "Geek's Lesson",
-     "views": 1474262,
-     "likes": 36173,
+     "views": 1474418,
+     "likes": 36171,
      "dur": "11h 39m",
      "published": "2020-09-18"
     },
@@ -887,8 +739,8 @@
      "id": "_Pyi12dn4Kw",
      "title": "All of Statistics in 1 Hour (ultimate study guide)",
      "channel": "JensenMath",
-     "views": 985328,
-     "likes": 21518,
+     "views": 987314,
+     "likes": 21549,
      "dur": "1h 03m",
      "published": "2026-01-23"
     },
@@ -896,8 +748,8 @@
      "id": "K9teElePNkk",
      "title": "Statistics - A Full Lecture to learn Data Science (2025 Version)",
      "channel": "numiqo",
-     "views": 800346,
-     "likes": 22564,
+     "views": 801590,
+     "likes": 22586,
      "dur": "4h 55m",
      "published": "2025-01-29"
     }
@@ -907,26 +759,17 @@
      "id": "4LxrzD-MRBk",
      "title": "Statistics | Full Chapter in ONE SHOT | Chapter 13 | Class 11 Maths 🔥",
      "channel": "PW Class 11 Science",
-     "views": 3356108,
-     "likes": 38077,
+     "views": 3362268,
+     "likes": 38100,
      "dur": "2h 40m",
      "published": "2025-02-02"
-    },
-    {
-     "id": "Q-pX21LtnJI",
-     "title": "Complete Statistics ( सांख्यिकी ) for SSC Exams By Gagan Pratap Sir CGL, CHSL, CPO, MTS, Railway",
-     "channel": "Gagan Pratap Maths",
-     "views": 2050555,
-     "likes": 74599,
-     "dur": "1h 14m",
-     "published": "2022-09-22"
     },
     {
      "id": "AoghUKIWLSo",
      "title": "सांख्यिकी Statistics in One Shot Class 10 Maths || माध्य, माध्यक व बहुलक Mean, Median and Mode",
      "channel": "GYANODAY KE GURU JI",
-     "views": 1758661,
-     "likes": 54611,
+     "views": 1760099,
+     "likes": 54640,
      "dur": "2h 05m",
      "published": "2023-10-22"
     },
@@ -934,8 +777,8 @@
      "id": "fz-Ldy6PaFc",
      "title": "COMPLETE  STATISTICS  / सांख्यिकी | 3 घंटे में खत्म 🔥 By Aditya Ranjan Sir",
      "channel": "Vidyagram",
-     "views": 1610585,
-     "likes": 46220,
+     "views": 1616567,
+     "likes": 46311,
      "dur": "3h 23m",
      "published": "2026-07-30"
     },
@@ -943,8 +786,8 @@
      "id": "jmXgJk4ILkE",
      "title": "Statistics (सांख्यिकी) | Maths | Complete Statistics By Aditya Sir | #AdityaPatelWiNNERS",
      "channel": "The WiNNERS Institute",
-     "views": 1172760,
-     "likes": 42205,
+     "views": 1173117,
+     "likes": 42214,
      "dur": "1h 14m",
      "published": "2022-10-19"
     },
@@ -952,8 +795,8 @@
      "id": "-5AOzv7yHEM",
      "title": "सांख्यिकी- समान्तर माध्य || Statistics : Mean in One Shot✅ बस एक क्लास में समाप्त ✅ Class 10th Maths",
      "channel": "GYANODAY KE GURU JI",
-     "views": 679214,
-     "likes": 19697,
+     "views": 679611,
+     "likes": 19699,
      "dur": "2h 06m",
      "published": "2025-10-26"
     },
@@ -961,8 +804,8 @@
      "id": "S7LvZZNq4ys",
      "title": "Complete STATISTICS for Data Science | Data Analysis | Full Crash Course",
      "channel": "Tech Classes",
-     "views": 528916,
-     "likes": 13539,
+     "views": 529312,
+     "likes": 13542,
      "dur": "3h 45m",
      "published": "2024-03-11"
     },
@@ -970,10 +813,19 @@
      "id": "NHDqlCTPeTU",
      "title": "गणित : सांख्यिकी in one shot | कक्षा 10वी | Statistics",
      "channel": "PW Hindi Medium",
-     "views": 486734,
+     "views": 486887,
      "likes": 9400,
      "dur": "1h 38m",
      "published": "2023-02-06"
+    },
+    {
+     "id": "bLZ-LSsQMCc",
+     "title": "Statistics for Data Science: Full Course for Beginners in 5 Hours | Probability and Statistics 2026",
+     "channel": "WsCube Tech",
+     "views": 305713,
+     "likes": 5911,
+     "dur": "5h 28m",
+     "published": "2024-09-11"
     }
    ]
   },
@@ -983,8 +835,8 @@
      "id": "r-uOLxNrNk8",
      "title": "Data Analysis with Python - Full Course for Beginners (Numpy, Pandas, Matplotlib, Seaborn)",
      "channel": "freeCodeCamp.org",
-     "views": 4315476,
-     "likes": 83712,
+     "views": 4316182,
+     "likes": 83717,
      "dur": "4h 22m",
      "published": "2020-04-15"
     },
@@ -992,8 +844,8 @@
      "id": "2uvysYbKdjM",
      "title": "Complete Python Pandas Data Science Tutorial! (2025 Updated Edition)",
      "channel": "Keith Galli",
-     "views": 846427,
-     "likes": 19962,
+     "views": 846765,
+     "likes": 19965,
      "dur": "1h 34m",
      "published": "2024-06-29"
     },
@@ -1001,8 +853,8 @@
      "id": "VXtjG_GzO7Q",
      "title": "Learn Pandas in 1 hour! 🐼",
      "channel": "Bro Code",
-     "views": 662794,
-     "likes": 14143,
+     "views": 663869,
+     "likes": 14161,
      "dur": "1h 00m",
      "published": "2025-09-11"
     },
@@ -1010,8 +862,8 @@
      "id": "gtjxAH8uaP0",
      "title": "Pandas & Python for Data Analysis by Example – Full Course for Beginners",
      "channel": "freeCodeCamp.org",
-     "views": 650125,
-     "likes": 13223,
+     "views": 650311,
+     "likes": 13225,
      "dur": "4h 57m",
      "published": "2023-06-21"
     },
@@ -1019,8 +871,8 @@
      "id": "vtgDGrUiUKk",
      "title": "Pandas Full Course (2025) | Python Pandas Tutorial For Beginners | Python Pandas Course |Intellipaat",
      "channel": "Intellipaat",
-     "views": 459425,
-     "likes": 6826,
+     "views": 459899,
+     "likes": 6828,
      "dur": "1h 06m",
      "published": "2025-05-30"
     },
@@ -1028,8 +880,8 @@
      "id": "EXIgjIBu4EU",
      "title": "Learn Pandas in 30 Minutes - Python Pandas Tutorial",
      "channel": "Tech With Tim",
-     "views": 434724,
-     "likes": 8648,
+     "views": 435314,
+     "likes": 8655,
      "dur": "30m",
      "published": "2025-08-06"
     },
@@ -1037,8 +889,8 @@
      "id": "_BA5kFO7w44",
      "title": "Complete Python Pandas Data Science Tutorial",
      "channel": "Rishabh Mishra",
-     "views": 345778,
-     "likes": 5143,
+     "views": 346614,
+     "likes": 5145,
      "dur": "1h 13m",
      "published": "2026-01-11"
     },
@@ -1046,7 +898,7 @@
      "id": "oiCppYglBIU",
      "title": "PANDAS Full Course with PRACTICAL (2024) | Learn Python Pandas in 1 Hour",
      "channel": "WsCube Tech",
-     "views": 258276,
+     "views": 258336,
      "likes": 4570,
      "dur": "1h 42m",
      "published": "2023-12-24"
@@ -1057,8 +909,8 @@
      "id": "RhEjmHeDNoA",
      "title": "Python Pandas Tutorial in Hindi",
      "channel": "CodeWithHarry",
-     "views": 1827654,
-     "likes": 36482,
+     "views": 1828020,
+     "likes": 36487,
      "dur": "1h 05m",
      "published": "2019-07-04"
     },
@@ -1066,8 +918,8 @@
      "id": "qrMnoY8qBJM",
      "title": "Pandas for Data Analysis In Python | Sagar Chouksey | Part-1",
      "channel": "Coding With Sagar",
-     "views": 606893,
-     "likes": 15876,
+     "views": 607333,
+     "likes": 15881,
      "dur": "1h 13m",
      "published": "2025-01-12"
     },
@@ -1075,8 +927,8 @@
      "id": "E9WGC0SLPVs",
      "title": "Python Pandas Full Course in Hindi (2027) | Pandas Tutorial for Beginners",
      "channel": "CodeWithHarry",
-     "views": 564380,
-     "likes": 11633,
+     "views": 565387,
+     "likes": 11636,
      "dur": "36m",
      "published": "2025-01-24"
     },
@@ -1084,8 +936,8 @@
      "id": "vtgDGrUiUKk",
      "title": "Pandas Full Course (2025) | Python Pandas Tutorial For Beginners | Python Pandas Course |Intellipaat",
      "channel": "Intellipaat",
-     "views": 459425,
-     "likes": 6826,
+     "views": 459899,
+     "likes": 6828,
      "dur": "1h 06m",
      "published": "2025-05-30"
     },
@@ -1093,8 +945,8 @@
      "id": "QUaSmqBeR9w",
      "title": "Complete Data Science Course for Beginners| Pandas Library | Sheryians AI School",
      "channel": "Sheryians AI School",
-     "views": 408819,
-     "likes": 6173,
+     "views": 409383,
+     "likes": 6174,
      "dur": "2h 23m",
      "published": "2025-05-05"
     },
@@ -1102,8 +954,8 @@
      "id": "_BA5kFO7w44",
      "title": "Complete Python Pandas Data Science Tutorial",
      "channel": "Rishabh Mishra",
-     "views": 345778,
-     "likes": 5143,
+     "views": 346614,
+     "likes": 5145,
      "dur": "1h 13m",
      "published": "2026-01-11"
     },
@@ -1111,19 +963,19 @@
      "id": "oiCppYglBIU",
      "title": "PANDAS Full Course with PRACTICAL (2024) | Learn Python Pandas in 1 Hour",
      "channel": "WsCube Tech",
-     "views": 258276,
+     "views": 258336,
      "likes": 4570,
      "dur": "1h 42m",
      "published": "2023-12-24"
     },
     {
-     "id": "BN0nnnadFl0",
-     "title": "Tutorial 9- Python Pandas Tutorials In Hindi- Dataframes, Series And Dataframes Operation-Part 1",
-     "channel": "Krish Naik Hindi",
-     "views": 168584,
-     "likes": 3816,
-     "dur": "32m",
-     "published": "2022-02-21"
+     "id": "kQQaO5Cm5AI",
+     "title": "Python Pandas Tutorial for Beginners [FREE | Learn Pandas in 3 Hours",
+     "channel": "WsCube Tech",
+     "views": 216707,
+     "likes": 4013,
+     "dur": "3h 33m",
+     "published": "2022-06-26"
     }
    ]
   },
@@ -1133,16 +985,25 @@
      "id": "FwjaHCVNBWA",
      "title": "Power BI for Data Analytics - Full Course for Beginners",
      "channel": "Luke Barousse",
-     "views": 1816258,
-     "likes": 29841,
+     "views": 1818125,
+     "likes": 29857,
      "dur": "8h 24m",
      "published": "2025-06-11"
+    },
+    {
+     "id": "TPMlZxRRaBQ",
+     "title": "Tableau for Data Science and Data Visualization - Crash Course Tutorial",
+     "channel": "freeCodeCamp.org",
+     "views": 930655,
+     "likes": 13519,
+     "dur": "28m",
+     "published": "2019-01-29"
     },
     {
      "id": "2LhoCfjm8R4",
      "title": "Data Visualization with D3, JavaScript, React - Full Course",
      "channel": "freeCodeCamp.org",
-     "views": 524761,
+     "views": 524770,
      "likes": 13064,
      "dur": "11h 37m",
      "published": "2021-02-22"
@@ -1151,8 +1012,8 @@
      "id": "xkBheRZTkaw",
      "title": "Data Visualization with D3 – Full Course for Beginners",
      "channel": "freeCodeCamp.org",
-     "views": 372251,
-     "likes": 6202,
+     "views": 372262,
+     "likes": 6203,
      "dur": "19h 32m",
      "published": "2022-05-05"
     },
@@ -1160,8 +1021,8 @@
      "id": "-jTD74eEy2I",
      "title": "Complete Data Visualization Course for Beginners |  Matplotlib & Seaborn | Sheryians AI School",
      "channel": "Sheryians AI School",
-     "views": 368240,
-     "likes": 5709,
+     "views": 368885,
+     "likes": 5714,
      "dur": "2h 35m",
      "published": "2025-05-12"
     },
@@ -1169,7 +1030,7 @@
      "id": "MiiANxRHSv4",
      "title": "Data Visualization Tutorial For Beginners | Big Data Analytics Tutorial | Simplilearn",
      "channel": "Simplilearn",
-     "views": 349704,
+     "views": 349779,
      "likes": 3460,
      "dur": "27m",
      "published": "2017-08-13"
@@ -1178,8 +1039,8 @@
      "id": "ZUeWXNK-9yA",
      "title": "Data Visualization Crash Course | Consulting Best Practices",
      "channel": "Analyst Academy",
-     "views": 270015,
-     "likes": 7564,
+     "views": 270043,
+     "likes": 7566,
      "dur": "25m",
      "published": "2023-05-26"
     },
@@ -1187,180 +1048,22 @@
      "id": "xXibS9832FM",
      "title": "Matplotlib Python Full Course 2025| Matplotlib in One Hour-Data Visualization Tutorial | Intellipaat",
      "channel": "Intellipaat",
-     "views": 217545,
+     "views": 217795,
      "likes": 3488,
      "dur": "50m",
      "published": "2025-06-16"
-    },
-    {
-     "id": "ZgOGDI5HUKg",
-     "title": "Complete Data Visualisation Course Matplotlib & Seaborn | Data Science Full Course | Sagar Chouksey",
-     "channel": "Coding With Sagar",
-     "views": 103504,
-     "likes": 1934,
-     "dur": "4h 35m",
-     "published": "2025-09-25"
-    }
-   ],
-   "hi": [
-    {
-     "id": "6cV3OwFrOkk",
-     "title": "Power Bi tutorial for Beginners | Power BI Dashboard Project in Hindi | Power Bi Course 2023",
-     "channel": "Rishabh Mishra",
-     "views": 4923103,
-     "likes": 107020,
-     "dur": "44m",
-     "published": "2023-02-25"
-    },
-    {
-     "id": "GbszEsOY3wo",
-     "title": "Tableau Full Course with Project – Master Data Visualization in 3 Hours (Beginner Level) – 2026",
-     "channel": "WsCube Tech",
-     "views": 436979,
-     "likes": 7642,
-     "dur": "3h 00m",
-     "published": "2024-12-29"
-    },
-    {
-     "id": "Te8ROybkRnQ",
-     "title": "Complete powerBI Course for Data Analysis and Visualization | Job Oriented.",
-     "channel": "Sheryians AI School",
-     "views": 397704,
-     "likes": 6534,
-     "dur": "5h 16m",
-     "published": "2025-07-07"
-    },
-    {
-     "id": "-jTD74eEy2I",
-     "title": "Complete Data Visualization Course for Beginners |  Matplotlib & Seaborn | Sheryians AI School",
-     "channel": "Sheryians AI School",
-     "views": 368240,
-     "likes": 5709,
-     "dur": "2h 35m",
-     "published": "2025-05-12"
-    },
-    {
-     "id": "kM_eVEEWfnE",
-     "title": "Matplotlib Full Course in 1 Shot | Data Visualization for Data Science with Netflix Dataset Project",
-     "channel": "Coding With Sagar",
-     "views": 355996,
-     "likes": 11886,
-     "dur": "2h 46m",
-     "published": "2025-04-29"
-    },
-    {
-     "id": "xXibS9832FM",
-     "title": "Matplotlib Python Full Course 2025| Matplotlib in One Hour-Data Visualization Tutorial | Intellipaat",
-     "channel": "Intellipaat",
-     "views": 217545,
-     "likes": 3488,
-     "dur": "50m",
-     "published": "2025-06-16"
-    },
-    {
-     "id": "nUqsRpWJ4Qg",
-     "title": "Matplotlib Python Tutorial for Beginners | Data Visualization in Python",
-     "channel": "Rishabh Mishra",
-     "views": 151034,
-     "likes": 2990,
-     "dur": "39m",
-     "published": "2026-01-28"
-    },
-    {
-     "id": "MqppsRq3EJQ",
-     "title": "Data Visualization Masterclass in Python | Matplotlib, Seaborn & Plotly for Beginners to Advanced",
-     "channel": "Codanics",
-     "views": 49769,
-     "likes": 1423,
-     "dur": "5h 27m",
-     "published": "2024-12-01"
     }
    ]
   },
-  "ml": {
-   "hi": [
-    {
-     "id": "D1eL1EnxXXQ",
-     "title": "AI Complete OneShot Course for Beginners | Learn AI & ML Fundamentals from Scratch",
-     "channel": "Apna College",
-     "views": 6294709,
-     "likes": 127196,
-     "dur": "1h 06m",
-     "published": "2025-10-13"
-    },
-    {
-     "id": "JxgmHe2NyeY",
-     "title": "Complete Machine Learning In 6 Hours| Krish Naik",
-     "channel": "Krish Naik",
-     "views": 2523909,
-     "likes": 35091,
-     "dur": "6h 37m",
-     "published": "2022-05-28"
-    },
-    {
-     "id": "LvC68w9JS4Y",
-     "title": "Machine Learning FULL Course with Practical (10 HOURS) | Learn Free ML in 2025 | Part-1",
-     "channel": "WsCube Tech",
-     "views": 2194703,
-     "likes": 52258,
-     "dur": "10h 16m",
-     "published": "2024-04-15"
-    },
-    {
-     "id": "bZxAKA69xqg",
-     "title": "AI Complete OneShot Course | Learn AI & Deep Learning from Scratch",
-     "channel": "Apna College",
-     "views": 2071596,
-     "likes": 18294,
-     "dur": "1h 23m",
-     "published": "2026-09-12"
-    },
-    {
-     "id": "1L420xXpDTg",
-     "title": "Complete Machine Learning Course for Beginners | Part 1- Foundation | Sheryians AI School",
-     "channel": "Sheryians AI School",
-     "views": 1823023,
-     "likes": 22196,
-     "dur": "2h 43m",
-     "published": "2025-06-02"
-    },
-    {
-     "id": "ie4oGI85SAE",
-     "title": "Machine Learning Full Course with Scikit‑Learn | Math + Python + AI | Sagar Chouksey",
-     "channel": "Coding With Sagar",
-     "views": 965203,
-     "likes": 25204,
-     "dur": "4h 14m",
-     "published": "2025-08-04"
-    },
-    {
-     "id": "2oGsCHlfBUg",
-     "title": "Complete ML Machine Learning in one shot | Semester Exam | Hindi",
-     "channel": "KnowledgeGATE by Sanchit Sir",
-     "views": 925634,
-     "likes": 11693,
-     "dur": "7h 05m",
-     "published": "2024-06-09"
-    },
-    {
-     "id": "CLn76c8ESq4",
-     "title": "All AI Concepts in One Video (Animated) | Zero to Transformers & LLMs",
-     "channel": "CodeWithHarry",
-     "views": 816616,
-     "likes": 13188,
-     "dur": "56m",
-     "published": "2026-11-29"
-    }
-   ]
-  },
+  "ml": {},
   "dl": {
    "hi": [
     {
      "id": "D1eL1EnxXXQ",
      "title": "AI Complete OneShot Course for Beginners | Learn AI & ML Fundamentals from Scratch",
      "channel": "Apna College",
-     "views": 6294709,
-     "likes": 127196,
+     "views": 6305203,
+     "likes": 127285,
      "dur": "1h 06m",
      "published": "2025-10-13"
     },
@@ -1368,8 +1071,8 @@
      "id": "bZxAKA69xqg",
      "title": "AI Complete OneShot Course | Learn AI & Deep Learning from Scratch",
      "channel": "Apna College",
-     "views": 2071596,
-     "likes": 18294,
+     "views": 2076618,
+     "likes": 18334,
      "dur": "1h 23m",
      "published": "2026-09-12"
     },
@@ -1377,8 +1080,8 @@
      "id": "U5zQzSqywEY",
      "title": "Artificial Intelligence Full Course for Beginners (FREE) | 12 Hours | Complete AI Course",
      "channel": "The iScale",
-     "views": 1733725,
-     "likes": 40634,
+     "views": 1759001,
+     "likes": 41216,
      "dur": "11h 44m",
      "published": "2026-10-26"
     },
@@ -1386,8 +1089,8 @@
      "id": "d2kxUVwWWwU",
      "title": "Deep Learning Indepth Tutorials In 5 Hours With Krish Naik",
      "channel": "Krish Naik",
-     "views": 978909,
-     "likes": 16142,
+     "views": 979568,
+     "likes": 16146,
      "dur": "5h 42m",
      "published": "2022-05-22"
     },
@@ -1395,8 +1098,8 @@
      "id": "KuWj7_HO6i4",
      "title": "AI Complete RoadMap for 2027 | basics to AI/ML Advanced",
      "channel": "Apna College",
-     "views": 857994,
-     "likes": 10663,
+     "views": 879870,
+     "likes": 10911,
      "dur": "20m",
      "published": "2026-12-19"
     },
@@ -1404,28 +1107,28 @@
      "id": "CLn76c8ESq4",
      "title": "All AI Concepts in One Video (Animated) | Zero to Transformers & LLMs",
      "channel": "CodeWithHarry",
-     "views": 816616,
-     "likes": 13188,
+     "views": 835627,
+     "likes": 13472,
      "dur": "56m",
      "published": "2026-11-29"
-    },
-    {
-     "id": "kyQ0CRkYhy4",
-     "title": "1: Introduction to Neural Networks and Deep Learning; Training Deep NNs",
-     "channel": "MIT OpenCourseWare",
-     "views": 535783,
-     "likes": 9322,
-     "dur": "57m",
-     "published": "2026-01-07"
     },
     {
      "id": "qi95XCEGgrA",
      "title": "AI Engineer Roadmap 2027: Stop Learning ML First (6-Month Plan)",
      "channel": "CodeWithHarry",
-     "views": 413378,
-     "likes": 7079,
+     "views": 537081,
+     "likes": 8605,
      "dur": "31m",
      "published": "2026-12-26"
+    },
+    {
+     "id": "kyQ0CRkYhy4",
+     "title": "1: Introduction to Neural Networks and Deep Learning; Training Deep NNs",
+     "channel": "MIT OpenCourseWare",
+     "views": 536583,
+     "likes": 9328,
+     "dur": "57m",
+     "published": "2026-01-07"
     }
    ]
   },
@@ -1436,16 +1139,25 @@
      "id": "MQiMFs2SIFk",
      "title": "What is NLP & How Does It Work?  Neuro Linguistic Programming Basics",
      "channel": "NLP And Hypnosis",
-     "views": 1184950,
-     "likes": 19209,
+     "views": 1185126,
+     "likes": 19211,
      "dur": "27m",
      "published": "2015-02-05"
+    },
+    {
+     "id": "dIUTsFT2MeQ",
+     "title": "Natural Language Processing with spaCy & Python - Course for Beginners",
+     "channel": "freeCodeCamp.org",
+     "views": 891660,
+     "likes": 12705,
+     "dur": "3h 02m",
+     "published": "2021-09-27"
     },
     {
      "id": "MIl3WGKVBn4",
      "title": "Neuro Linguistic Programming Techniques You Can Use Instantly",
      "channel": "Damon Cart NLP",
-     "views": 640294,
+     "views": 640323,
      "likes": 18580,
      "dur": "24m",
      "published": "2019-05-22"
@@ -1454,8 +1166,8 @@
      "id": "ENLEjGozrio",
      "title": "Complete NLP Machine Learning In One Shot",
      "channel": "Krish Naik",
-     "views": 557589,
-     "likes": 7821,
+     "views": 557846,
+     "likes": 7824,
      "dur": "3h 53m",
      "published": "2023-11-27"
     },
@@ -1463,8 +1175,8 @@
      "id": "DzpHeXVSC5I",
      "title": "Stanford CS224N: NLP with Deep Learning | Spring 2024 | Lecture 1 - Intro and Word Vectors",
      "channel": "Stanford Online",
-     "views": 360034,
-     "likes": 3685,
+     "views": 360532,
+     "likes": 3686,
      "dur": "1h 20m",
      "published": "2025-03-04"
     },
@@ -1472,8 +1184,8 @@
      "id": "yiNS_Sh9KDA",
      "title": "Learn Complete NLP with Project (Bag of Words, Tf-idf) | For Beginners",
      "channel": "Sheryians AI School",
-     "views": 212468,
-     "likes": 3467,
+     "views": 212867,
+     "likes": 3469,
      "dur": "2h 30m",
      "published": "2025-07-26"
     },
@@ -1481,7 +1193,7 @@
      "id": "-33oXx0TwHI",
      "title": "Natural Language Processing (NLP) Full Course | Learn NLP in Deep Learning Tutorial",
      "channel": "WsCube Tech",
-     "views": 195770,
+     "views": 195853,
      "likes": 4137,
      "dur": "1h 58m",
      "published": "2024-03-27"
@@ -1490,19 +1202,10 @@
      "id": "E-wcRzz8KTA",
      "title": "Complete NLP One-Shot | Natural Language Processing Course",
      "channel": "Gate Smashers",
-     "views": 143986,
-     "likes": 1063,
+     "views": 144676,
+     "likes": 1064,
      "dur": "3h 24m",
      "published": "2026-10-23"
-    },
-    {
-     "id": "Jzw2iw-2CMM",
-     "title": "NLP Masterclass: From Beginner to Mastery",
-     "channel": "Damon Cart NLP",
-     "views": 84386,
-     "likes": 2028,
-     "dur": "1h 14m",
-     "published": "2023-10-25"
     }
    ],
    "hi": [
@@ -1510,17 +1213,26 @@
      "id": "LIKtGdhdylU",
      "title": "2 NLP Techniques To Heal Your Subconscious Mind | ऐसे बदले NLP से अपने Mind को | Ram Verma",
      "channel": "Ram Verma",
-     "views": 675631,
-     "likes": 24098,
+     "views": 675822,
+     "likes": 24100,
      "dur": "1h 26m",
      "published": "2023-09-29"
+    },
+    {
+     "id": "ojMZWIpYUMg",
+     "title": "The Power of Words: How NLP Programs Your Mind & Changes Your Life Ft. @Shatakshisinghnlp",
+     "channel": "Dr Amiett Kumar",
+     "views": 307351,
+     "likes": 3838,
+     "dur": "1h 14m",
+     "published": "2026-10-04"
     },
     {
      "id": "LtaLd2pjjeI",
      "title": "NLP Course in Hindi | Full 3-Hour Neuro-Linguistic Programming Class",
      "channel": "RAHUL JAJORIYA",
-     "views": 293787,
-     "likes": 8236,
+     "views": 293933,
+     "likes": 8237,
      "dur": "3h 10m",
      "published": "2025-08-06"
     },
@@ -1528,7 +1240,7 @@
      "id": "Umh1Xvbe7DM",
      "title": "MasterClass: Heal Your Subconscious Mind by Neuro Linguistic Programming with Ram Verma Hindi",
      "channel": "Ram Verma",
-     "views": 280591,
+     "views": 280602,
      "likes": 9221,
      "dur": "2h 05m",
      "published": "2022-07-04"
@@ -1537,8 +1249,8 @@
      "id": "bQQliGMROfo",
      "title": "Rewire Tour Subconscious Mind | 3 NLP Mind Techniques in Hindi | Ram Verma",
      "channel": "Ram Verma",
-     "views": 276972,
-     "likes": 8466,
+     "views": 277009,
+     "likes": 8467,
      "dur": "1h 45m",
      "published": "2023-03-17"
     },
@@ -1546,7 +1258,7 @@
      "id": "jSssfKfe3bo",
      "title": "NLP Made Easy by Ali Campbell Audiobook | Book Summary in Hindi",
      "channel": "Readers Books Club",
-     "views": 253611,
+     "views": 253646,
      "likes": 9036,
      "dur": "21m",
      "published": "2022-09-03"
@@ -1555,8 +1267,8 @@
      "id": "9buCsVpleGE",
      "title": "NLP Techniques - Communication & Flexibility | By Rafiq Dar Neuropsychologist",
      "channel": "Qasim Ali Shah Foundation",
-     "views": 204352,
-     "likes": 4739,
+     "views": 204392,
+     "likes": 4741,
      "dur": "1h 39m",
      "published": "2022-07-08"
     },
@@ -1564,19 +1276,10 @@
      "id": "v_UBR8zoh-8",
      "title": "NLP Techniques to Rewire Your Brain & Build New Habits ft. Dr. YSR | DEEPAK BAJAJ",
      "channel": "DEEPAK BAJAJ",
-     "views": 202040,
-     "likes": 5356,
+     "views": 202135,
+     "likes": 5358,
      "dur": "1h 20m",
      "published": "2024-06-14"
-    },
-    {
-     "id": "xacsXKtyzbg",
-     "title": "Learn To ReProgram Your Neurons by Neuro Linguistic Programming with Ram Verma Hindi",
-     "channel": "Ram Verma",
-     "views": 152838,
-     "likes": 4435,
-     "dur": "2h 05m",
-     "published": "2022-09-28"
     }
    ]
   },
@@ -1586,8 +1289,8 @@
      "id": "3c-iBn73dDE",
      "title": "Docker Tutorial for Beginners [FULL COURSE in 3 Hours]",
      "channel": "TechWorld with Nana",
-     "views": 6654965,
-     "likes": 105890,
+     "views": 6655766,
+     "likes": 105893,
      "dur": "2h 46m",
      "published": "2020-10-21"
     },
@@ -1595,7 +1298,7 @@
      "id": "pTFZFxd4hOI",
      "title": "Docker Tutorial for Beginners",
      "channel": "Programming with Mosh",
-     "views": 3283265,
+     "views": 3283575,
      "likes": 52227,
      "dur": "56m",
      "published": "2021-03-30"
@@ -1604,8 +1307,8 @@
      "id": "pg19Z8LL06w",
      "title": "Docker Crash Course for Absolute Beginners [NEW]",
      "channel": "TechWorld with Nana",
-     "views": 3194436,
-     "likes": 65627,
+     "views": 3195163,
+     "likes": 65635,
      "dur": "1h 07m",
      "published": "2023-02-15"
     },
@@ -1613,8 +1316,8 @@
      "id": "fqMOX6JJhGo",
      "title": "Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers",
      "channel": "freeCodeCamp.org",
-     "views": 2920680,
-     "likes": 47769,
+     "views": 2920833,
+     "likes": 47770,
      "dur": "2h 10m",
      "published": "2019-08-16"
     },
@@ -1622,7 +1325,7 @@
      "id": "zJ6WbK9zFpI",
      "title": "Learn Docker in 2 Hours - A Full Tutorial (2025)",
      "channel": "KodeKloud",
-     "views": 1168210,
+     "views": 1168274,
      "likes": 17159,
      "dur": "2h 09m",
      "published": "2019-08-09"
@@ -1631,8 +1334,8 @@
      "id": "RqTEHSBrYFw",
      "title": "Complete Docker Course - From BEGINNER to PRO! (Learn Containers)",
      "channel": "DevOps Directive",
-     "views": 894981,
-     "likes": 21791,
+     "views": 895223,
+     "likes": 21794,
      "dur": "4h 44m",
      "published": "2023-04-25"
     },
@@ -1640,8 +1343,8 @@
      "id": "rjjES5IsPdg",
      "title": "Learn Docker – Full DevOps Course for Deploying Containerized Apps",
      "channel": "freeCodeCamp.org",
-     "views": 416846,
-     "likes": 8310,
+     "views": 417838,
+     "likes": 8314,
      "dur": "7h 29m",
      "published": "2026-06-03"
     },
@@ -1649,7 +1352,7 @@
      "id": "p28piYY_wv8",
      "title": "Docker Tutorial for Beginners | Full Course [2021]",
      "channel": "Amigoscode",
-     "views": 398134,
+     "views": 398150,
      "likes": 9448,
      "dur": "3h 00m",
      "published": "2020-10-24"
@@ -1660,8 +1363,8 @@
      "id": "exmSJpJvIPs",
      "title": "Docker Tutorial for beginners - Complete One Shot",
      "channel": "Apna College",
-     "views": 1851006,
-     "likes": 30372,
+     "views": 1852654,
+     "likes": 30384,
      "dur": "2h 06m",
      "published": "2025-02-17"
     },
@@ -1669,7 +1372,7 @@
      "id": "vWjP3fsfgrw",
      "title": "What is Docker and how it works ? | Docker tutorial for Beginners | Microservices | Devops Tools",
      "channel": "Technical Guftgu",
-     "views": 1004973,
+     "views": 1005026,
      "likes": 24710,
      "dur": "49m",
      "published": "2020-08-25"
@@ -1678,8 +1381,8 @@
      "id": "31k6AtW-b3Y",
      "title": "Docker In One Shot - Part 1",
      "channel": "Piyush Garg",
-     "views": 785644,
-     "likes": 17226,
+     "views": 786036,
+     "likes": 17228,
      "dur": "1h 11m",
      "published": "2023-10-21"
     },
@@ -1687,8 +1390,8 @@
      "id": "9bSbNNH4Nqw",
      "title": "Docker In One Shot with 2 Live DevOps Projects (Hindi)",
      "channel": "TrainWithShubham",
-     "views": 731946,
-     "likes": 12792,
+     "views": 732626,
+     "likes": 12795,
      "dur": "5h 07m",
      "published": "2024-11-09"
     },
@@ -1696,8 +1399,8 @@
      "id": "OhnTMWmfTBE",
      "title": "DOCKER In ONE VIDEO For Beginners: Basic to Advance Tutorial 🔥 [HINDI] | MPrashant",
      "channel": "M Prashant",
-     "views": 633783,
-     "likes": 9838,
+     "views": 634006,
+     "likes": 9840,
      "dur": "3h 08m",
      "published": "2023-11-14"
     },
@@ -1705,8 +1408,8 @@
      "id": "Gw2Jrid4SaQ",
      "title": "Docker Tutorial in Hindi",
      "channel": "CodeWithHarry",
-     "views": 488650,
-     "likes": 12931,
+     "views": 488661,
+     "likes": 12930,
      "dur": "1h 30m",
      "published": "2019-07-25"
     },
@@ -1714,8 +1417,8 @@
      "id": "WNUCAPKa44Y",
      "title": "Ultimate Docker Crash Course: Learn Docker within 30 Minutes!",
      "channel": "CodeWithHarry",
-     "views": 457137,
-     "likes": 9583,
+     "views": 457399,
+     "likes": 9584,
      "dur": "33m",
      "published": "2022-06-19"
     },
@@ -1723,7 +1426,7 @@
      "id": "X3Wtjwu0vBI",
      "title": "🔥Complete Docker Tutorial in one video for Beginners in Hindi",
      "channel": "Learn Code With Durgesh",
-     "views": 413230,
+     "views": 413301,
      "likes": 8509,
      "dur": "1h 55m",
      "published": "2022-10-25"
@@ -1737,7 +1440,7 @@
      "id": "-dJPoLm_gtE",
      "title": "MLOps Course – Build Machine Learning Production Grade Projects",
      "channel": "freeCodeCamp.org",
-     "views": 561247,
+     "views": 561338,
      "likes": 8502,
      "dur": "3h 01m",
      "published": "2023-12-04"
@@ -1746,8 +1449,8 @@
      "id": "w71RHxAWxaM",
      "title": "Ultimate MLOps Full Course in One Video 🔥",
      "channel": "DSwithBappy",
-     "views": 218948,
-     "likes": 4640,
+     "views": 219190,
+     "likes": 4643,
      "dur": "11h 26m",
      "published": "2025-06-12"
     },
@@ -1755,99 +1458,16 @@
      "id": "dPmH3G9NQtY",
      "title": "Build ML Production Grade Projects For Free | MLOps Course For Beginners",
      "channel": "Ayush Singh",
-     "views": 214436,
+     "views": 214463,
      "likes": 6182,
      "dur": "3h 01m",
      "published": "2023-08-05"
-    },
-    {
-     "id": "biqYkVf-a7Y",
-     "title": "MLOps Explained - What It Is, Why You Need It and How It Works",
-     "channel": "TechWorld with Nana",
-     "views": 189862,
-     "likes": 3761,
-     "dur": "26m",
-     "published": "2025-11-13"
-    },
-    {
-     "id": "tVskbekONlw",
-     "title": "Learn MLOps with MLflow and Databricks – Full Course for Machine Learning Engineers",
-     "channel": "freeCodeCamp.org",
-     "views": 80743,
-     "likes": 2025,
-     "dur": "5h 27m",
-     "published": "2026-03-05"
-    },
-    {
-     "id": "0Z0vZU6cMKY",
-     "title": "MLOps Full Course | MLOps Tutorial For Beginners | Machine Learning Operations | Intellipaat",
-     "channel": "Intellipaat",
-     "views": 65654,
-     "likes": 1017,
-     "dur": "5h 12m",
-     "published": "2022-10-15"
-    },
-    {
-     "id": "hw17NDhjVHo",
-     "title": "Build and Deploy your First MLOps project in 40 minutes to Kubernetes",
-     "channel": "Abhishek.Veeramalla",
-     "views": 51663,
-     "likes": 1123,
-     "dur": "41m",
-     "published": "2025-06-26"
-    },
-    {
-     "id": "zUbL0tW8yaM",
-     "title": "MLOps and AIOps explained in 30 minutes",
-     "channel": "Abhishek.Veeramalla",
-     "views": 45095,
-     "likes": 723,
-     "dur": "26m",
-     "published": "2025-07-10"
-    }
-   ],
-   "hi": [
-    {
-     "id": "-dJPoLm_gtE",
-     "title": "MLOps Course – Build Machine Learning Production Grade Projects",
-     "channel": "freeCodeCamp.org",
-     "views": 561260,
-     "likes": 8502,
-     "dur": "3h 01m",
-     "published": "2023-12-04"
-    },
-    {
-     "id": "w71RHxAWxaM",
-     "title": "Ultimate MLOps Full Course in One Video 🔥",
-     "channel": "DSwithBappy",
-     "views": 218948,
-     "likes": 4640,
-     "dur": "11h 26m",
-     "published": "2025-06-12"
-    },
-    {
-     "id": "dPmH3G9NQtY",
-     "title": "Build ML Production Grade Projects For Free | MLOps Course For Beginners",
-     "channel": "Ayush Singh",
-     "views": 214436,
-     "likes": 6182,
-     "dur": "3h 01m",
-     "published": "2023-08-05"
-    },
-    {
-     "id": "6ngxBkx05Fs",
-     "title": "MLFlow Tutorial | ML Ops Tutorial",
-     "channel": "codebasics",
-     "views": 203962,
-     "likes": 3762,
-     "dur": "50m",
-     "published": "2024-08-08"
     },
     {
      "id": "5pniK1RV_6o",
      "title": "MLOps: Day 1 - Introduction to MLOps",
      "channel": "Vikash Das",
-     "views": 192599,
+     "views": 192790,
      "likes": 3216,
      "dur": "1h 18m",
      "published": "2024-07-23"
@@ -1856,113 +1476,48 @@
      "id": "biqYkVf-a7Y",
      "title": "MLOps Explained - What It Is, Why You Need It and How It Works",
      "channel": "TechWorld with Nana",
-     "views": 189862,
+     "views": 190007,
      "likes": 3761,
      "dur": "26m",
      "published": "2025-11-13"
     },
     {
-     "id": "ciqWMIf7Pz0",
-     "title": "MLOPS Github Action With CICD Pipeline One Shot Tutorial",
-     "channel": "Krish Naik",
-     "views": 151634,
-     "likes": 3120,
-     "dur": "1h 08m",
-     "published": "2024-09-03"
+     "id": "tVskbekONlw",
+     "title": "Learn MLOps with MLflow and Databricks – Full Course for Machine Learning Engineers",
+     "channel": "freeCodeCamp.org",
+     "views": 80816,
+     "likes": 2027,
+     "dur": "5h 27m",
+     "published": "2026-03-05"
     },
     {
-     "id": "H4fZ3HFv684",
-     "title": "Why Should You Learn MLOps in 2024? | Software Systems Vs ML Systems | MLOPs Roadmap",
-     "channel": "CampusX",
-     "views": 143092,
-     "likes": 2723,
-     "dur": "38m",
-     "published": "2023-12-31"
+     "id": "0Z0vZU6cMKY",
+     "title": "MLOps Full Course | MLOps Tutorial For Beginners | Machine Learning Operations | Intellipaat",
+     "channel": "Intellipaat",
+     "views": 65670,
+     "likes": 1017,
+     "dur": "5h 12m",
+     "published": "2022-10-15"
+    },
+    {
+     "id": "hw17NDhjVHo",
+     "title": "Build and Deploy your First MLOps project in 40 minutes to Kubernetes",
+     "channel": "Abhishek.Veeramalla",
+     "views": 51692,
+     "likes": 1123,
+     "dur": "41m",
+     "published": "2025-06-26"
     }
    ]
   },
   "etl": {
-   "en": [
-    {
-     "id": "PHsC_t0j1dU",
-     "title": "Data Engineering Course for Beginners",
-     "channel": "freeCodeCamp.org",
-     "views": 1208326,
-     "likes": 17434,
-     "dur": "3h 03m",
-     "published": "2024-01-16"
-    },
-    {
-     "id": "OLXkGB7krGo",
-     "title": "Code along - build an ELT Pipeline in 1 Hour (dbt, Snowflake, Airflow)",
-     "channel": "jayzern",
-     "views": 486087,
-     "likes": 9811,
-     "dur": "36m",
-     "published": "2024-02-26"
-    },
-    {
-     "id": "Y_vQyMljDsE",
-     "title": "Apache Airflow One Shot- Building End To End ETL Pipeline Using AirFlow And Astro",
-     "channel": "Krish Naik",
-     "views": 308874,
-     "likes": 5095,
-     "dur": "51m",
-     "published": "2024-10-15"
-    },
-    {
-     "id": "Vht4hoRHEek",
-     "title": "Learn ETL Pipelines in Databricks in Under 1 Hour | Data Engineering in Databricks",
-     "channel": "Alex The Analyst",
-     "views": 105933,
-     "likes": 1495,
-     "dur": "1h 04m",
-     "published": "2026-04-28"
-    },
-    {
-     "id": "CCc6w8lkAek",
-     "title": "Databricks Declarative Pipelines Full Course | Master DELTA LIVE TABLES In 2025",
-     "channel": "Ansh Lamba",
-     "views": 102092,
-     "likes": 1717,
-     "dur": "3h 44m",
-     "published": "2025-08-03"
-    },
-    {
-     "id": "zs-XFmXm-hM",
-     "title": "How To DESIGN YOUR First DATA PIPELINE ??🔥 15 Minutes BASIC STEPS",
-     "channel": "GrowDataSkills",
-     "views": 71695,
-     "likes": 1982,
-     "dur": "31m",
-     "published": "2022-10-27"
-    },
-    {
-     "id": "DBTG3P0q1yw",
-     "title": "Fabric Data Pipelines FULL COURSE For Beginners [2026 Edition]",
-     "channel": "Ansh Lamba",
-     "views": 56297,
-     "likes": 909,
-     "dur": "3h 32m",
-     "published": "2026-06-21"
-    },
-    {
-     "id": "D_-qy1A76EM",
-     "title": "ETL Pipeline in MLOps | Data Management in MLOps | CampusX",
-     "channel": "CampusX",
-     "views": 47125,
-     "likes": 1404,
-     "dur": "32m",
-     "published": "2024-06-18"
-    }
-   ],
    "hi": [
     {
      "id": "Y_vQyMljDsE",
      "title": "Apache Airflow One Shot- Building End To End ETL Pipeline Using AirFlow And Astro",
      "channel": "Krish Naik",
-     "views": 308874,
-     "likes": 5095,
+     "views": 309100,
+     "likes": 5096,
      "dur": "51m",
      "published": "2024-10-15"
     },
@@ -1970,7 +1525,7 @@
      "id": "lFfqBxZf-6c",
      "title": "GitLab In One Shot | DevOps Production CICD Pipelines [Hindi]",
      "channel": "TrainWithShubham",
-     "views": 121540,
+     "views": 121644,
      "likes": 1992,
      "dur": "2h 39m",
      "published": "2024-10-23"
@@ -1979,8 +1534,8 @@
      "id": "Vht4hoRHEek",
      "title": "Learn ETL Pipelines in Databricks in Under 1 Hour | Data Engineering in Databricks",
      "channel": "Alex The Analyst",
-     "views": 105933,
-     "likes": 1495,
+     "views": 106120,
+     "likes": 1498,
      "dur": "1h 04m",
      "published": "2026-04-28"
     },
@@ -1988,8 +1543,8 @@
      "id": "CCc6w8lkAek",
      "title": "Databricks Declarative Pipelines Full Course | Master DELTA LIVE TABLES In 2025",
      "channel": "Ansh Lamba",
-     "views": 102092,
-     "likes": 1717,
+     "views": 102164,
+     "likes": 1718,
      "dur": "3h 44m",
      "published": "2025-08-03"
     },
@@ -1997,7 +1552,7 @@
      "id": "D_-qy1A76EM",
      "title": "ETL Pipeline in MLOps | Data Management in MLOps | CampusX",
      "channel": "CampusX",
-     "views": 47125,
+     "views": 47144,
      "likes": 1404,
      "dur": "32m",
      "published": "2024-06-18"
@@ -2006,8 +1561,8 @@
      "id": "R0nctNQh-Kg",
      "title": "Build an End-to-End ETL Pipeline with Python & PostgreSQL",
      "channel": "Data Network",
-     "views": 30938,
-     "likes": 474,
+     "views": 31040,
+     "likes": 475,
      "dur": "32m",
      "published": "2026-02-15"
     },
@@ -2015,7 +1570,7 @@
      "id": "UyWO7GjYtyo",
      "title": "Informatica powercenter tutorial in hindi|What is ETL?|informatica powercenter tutorial in one video",
      "channel": "Deepu Singh",
-     "views": 30713,
+     "views": 30718,
      "likes": 598,
      "dur": "26m",
      "published": "2021-07-02"
@@ -2024,8 +1579,8 @@
      "id": "D18PQG7Ae34",
      "title": "ETL Full Course 2027 [FREE] | Extract Transform And Load | ETL Tutorial For Beginners | Simplilearn",
      "channel": "Simplilearn",
-     "views": 28056,
-     "likes": 367,
+     "views": 28106,
+     "likes": 368,
      "dur": "9h 57m",
      "published": "2026-02-15"
     }
@@ -2037,8 +1592,8 @@
      "id": "_C8kWso4ne4",
      "title": "PySpark Tutorial",
      "channel": "freeCodeCamp.org",
-     "views": 1861276,
-     "likes": 25998,
+     "views": 1861490,
+     "likes": 25999,
      "dur": "1h 49m",
      "published": "2021-07-14"
     },
@@ -2046,8 +1601,8 @@
      "id": "94w6hPk7nkM",
      "title": "PySpark Tutorial | Full Course (From Zero to Pro!)",
      "channel": "Ansh Lamba",
-     "views": 1548470,
-     "likes": 20473,
+     "views": 1549814,
+     "likes": 20482,
      "dur": "5h 54m",
      "published": "2024-11-10"
     },
@@ -2055,7 +1610,7 @@
      "id": "zC9cnh8rJd0",
      "title": "Spark Tutorial | Spark Tutorial for Beginners | Apache Spark Full Course - Learn Apache Spark 2020",
      "channel": "Great Learning",
-     "views": 621998,
+     "views": 622012,
      "likes": 7487,
      "dur": "7h 43m",
      "published": "2020-04-24"
@@ -2064,8 +1619,8 @@
      "id": "FNJze2Ea780",
      "title": "Apache Spark - The Ultimate Guide [From ZERO To PRO]",
      "channel": "Ansh Lamba",
-     "views": 411910,
-     "likes": 5562,
+     "views": 412465,
+     "likes": 5567,
      "dur": "5h 52m",
      "published": "2025-06-01"
     },
@@ -2073,7 +1628,7 @@
      "id": "F8pyaR4uQ2g",
      "title": "Apache Spark Full Course - Learn Apache Spark in 8 Hours | Apache Spark Tutorial | Edureka",
      "channel": "edureka!",
-     "views": 308230,
+     "views": 308235,
      "likes": 3682,
      "dur": "7h 48m",
      "published": "2019-10-27"
@@ -2082,8 +1637,8 @@
      "id": "z4Owc8RRApg",
      "title": "Apache Spark Was Hard Until I Learned These 30 Concepts!",
      "channel": "Afaque Ahmad",
-     "views": 241281,
-     "likes": 5547,
+     "views": 241493,
+     "likes": 5549,
      "dur": "42m",
      "published": "2025-11-23"
     },
@@ -2091,7 +1646,7 @@
      "id": "S2MUhGA3lEw",
      "title": "Spark Full Course | Spark Tutorial For Beginners | Learn Apache Spark | Simplilearn",
      "channel": "Simplilearn",
-     "views": 236702,
+     "views": 236710,
      "likes": 2586,
      "dur": "7h 15m",
      "published": "2021-05-18"
@@ -2100,169 +1655,21 @@
      "id": "iXVIPQEGZ9Y",
      "title": "Apache Spark Architecture - EXPLAINED!",
      "channel": "Databricks For Professionals",
-     "views": 201235,
-     "likes": 4482,
+     "views": 201325,
+     "likes": 4484,
      "dur": "1h 15m",
      "published": "2024-08-14"
-    }
-   ],
-   "hi": [
-    {
-     "id": "_C8kWso4ne4",
-     "title": "PySpark Tutorial",
-     "channel": "freeCodeCamp.org",
-     "views": 1861277,
-     "likes": 25998,
-     "dur": "1h 49m",
-     "published": "2021-07-14"
-    },
-    {
-     "id": "94w6hPk7nkM",
-     "title": "PySpark Tutorial | Full Course (From Zero to Pro!)",
-     "channel": "Ansh Lamba",
-     "views": 1548470,
-     "likes": 20473,
-     "dur": "5h 54m",
-     "published": "2024-11-10"
-    },
-    {
-     "id": "zC9cnh8rJd0",
-     "title": "Spark Tutorial | Spark Tutorial for Beginners | Apache Spark Full Course - Learn Apache Spark 2020",
-     "channel": "Great Learning",
-     "views": 621998,
-     "likes": 7487,
-     "dur": "7h 43m",
-     "published": "2020-04-24"
-    },
-    {
-     "id": "FNJze2Ea780",
-     "title": "Apache Spark - The Ultimate Guide [From ZERO To PRO]",
-     "channel": "Ansh Lamba",
-     "views": 411910,
-     "likes": 5562,
-     "dur": "5h 52m",
-     "published": "2025-06-01"
-    },
-    {
-     "id": "z4Owc8RRApg",
-     "title": "Apache Spark Was Hard Until I Learned These 30 Concepts!",
-     "channel": "Afaque Ahmad",
-     "views": 241281,
-     "likes": 5547,
-     "dur": "42m",
-     "published": "2025-11-23"
-    },
-    {
-     "id": "S2MUhGA3lEw",
-     "title": "Spark Full Course | Spark Tutorial For Beginners | Learn Apache Spark | Simplilearn",
-     "channel": "Simplilearn",
-     "views": 236702,
-     "likes": 2586,
-     "dur": "7h 15m",
-     "published": "2021-05-18"
-    },
-    {
-     "id": "iXVIPQEGZ9Y",
-     "title": "Apache Spark Architecture - EXPLAINED!",
-     "channel": "Databricks For Professionals",
-     "views": 201235,
-     "likes": 4482,
-     "dur": "1h 15m",
-     "published": "2024-08-14"
-    },
-    {
-     "id": "vqEF9F7pH40",
-     "title": "Apache Spark Full Course | Apache Spark Tutorial For Beginners | Learn Spark In 7 Hours |Simplilearn",
-     "channel": "Simplilearn",
-     "views": 120568,
-     "likes": 1569,
-     "dur": "6h 41m",
-     "published": "2020-02-20"
     }
    ]
   },
   "html": {
-   "en": [
-    {
-     "id": "G3e-cpL7ofc",
-     "title": "HTML & CSS Full Course - Beginner to Pro",
-     "channel": "SuperSimpleDev",
-     "views": 20657680,
-     "likes": 355488,
-     "dur": "6h 31m",
-     "published": "2022-02-05"
-    },
-    {
-     "id": "qz0aGYrrlhU",
-     "title": "HTML Tutorial for Beginners: HTML Crash Course",
-     "channel": "Programming with Mosh",
-     "views": 11437696,
-     "likes": 241949,
-     "dur": "1h 09m",
-     "published": "2021-01-11"
-    },
-    {
-     "id": "HGTJBPNC-Gw",
-     "title": "HTML & CSS Full Course for free 🌎",
-     "channel": "Bro Code",
-     "views": 6704163,
-     "likes": 147680,
-     "dur": "4h 02m",
-     "published": "2023-05-31"
-    },
-    {
-     "id": "kUMe1FH4CHE",
-     "title": "Learn HTML – Full Tutorial for Beginners",
-     "channel": "freeCodeCamp.org",
-     "views": 4743134,
-     "likes": 79377,
-     "dur": "4h 07m",
-     "published": "2022-03-08"
-    },
-    {
-     "id": "nu_pCVPKzTk",
-     "title": "Full Stack Web Development for Beginners (Full Course on HTML, CSS, JavaScript, Node.js, MongoDB)",
-     "channel": "freeCodeCamp.org",
-     "views": 3422292,
-     "likes": 72449,
-     "dur": "7h 29m",
-     "published": "2022-11-01"
-    },
-    {
-     "id": "HBqWsrqK89U",
-     "title": "HTML and CSS Full Course | Beginner to Pro with 3 Mini Projects",
-     "channel": "College Wallah",
-     "views": 1807661,
-     "likes": 29479,
-     "dur": "5h 29m",
-     "published": "2024-03-28"
-    },
-    {
-     "id": "lGKGDxwvrEQ",
-     "title": "HTML Full Course in Telugu | From a ZERO to HERO | Code With Swaroop",
-     "channel": "Swaroop Talks",
-     "views": 1353581,
-     "likes": 33087,
-     "dur": "1h 17m",
-     "published": "2024-11-16"
-    },
-    {
-     "id": "a_iQb1lnAEQ",
-     "title": "Learn HTML & CSS – Full Course for Beginners",
-     "channel": "freeCodeCamp.org",
-     "views": 988570,
-     "likes": 25206,
-     "dur": "5h 21m",
-     "published": "2022-09-14"
-    }
-   ],
    "hi": [
     {
      "id": "HcOc7P5BMi4",
      "title": "HTML Tutorial for Beginners | Complete HTML with Notes & Code",
      "channel": "Apna College",
-     "views": 34479387,
-     "likes": 578239,
+     "views": 34490620,
+     "likes": 578301,
      "dur": "2h 06m",
      "published": "2022-03-22"
     },
@@ -2270,8 +1677,8 @@
      "id": "G3e-cpL7ofc",
      "title": "HTML & CSS Full Course - Beginner to Pro",
      "channel": "SuperSimpleDev",
-     "views": 20657680,
-     "likes": 355488,
+     "views": 20661894,
+     "likes": 355529,
      "dur": "6h 31m",
      "published": "2022-02-05"
     },
@@ -2279,55 +1686,55 @@
      "id": "ESnrn1kAD4E",
      "title": "CSS Tutorial for Beginners | Complete CSS with Project, Notes & Code",
      "channel": "Apna College",
-     "views": 19141785,
-     "likes": 210131,
+     "views": 19146763,
+     "likes": 210153,
      "dur": "7h 18m",
      "published": "2023-06-04"
+    },
+    {
+     "id": "BsDoLVMnmZs",
+     "title": "HTML Tutorial For Beginners In Hindi (With Notes) 🔥",
+     "channel": "CodeWithHarry",
+     "views": 15324612,
+     "likes": 357497,
+     "dur": "3h 11m",
+     "published": "2021-03-17"
     },
     {
      "id": "-G7bJVAIiEI",
      "title": "Learn HTML & CSS in 60 Minutes | Full Beginners Course Video With Practicals",
      "channel": "Technology Gyan",
-     "views": 10952112,
-     "likes": 346080,
+     "views": 10952722,
+     "likes": 346087,
      "dur": "1h 11m",
      "published": "2018-12-29"
-    },
-    {
-     "id": "HGTJBPNC-Gw",
-     "title": "HTML & CSS Full Course for free 🌎",
-     "channel": "Bro Code",
-     "views": 6704163,
-     "likes": 147680,
-     "dur": "4h 02m",
-     "published": "2023-05-31"
     },
     {
      "id": "k2DSi1zGEc8",
      "title": "HTML Tutorial for Beginners (2027) | Complete HTML Full Course with Notes & Code",
      "channel": "CodeWithHarry",
-     "views": 3273909,
-     "likes": 59002,
+     "views": 3277077,
+     "likes": 59030,
      "dur": "2h 39m",
      "published": "2024-09-28"
+    },
+    {
+     "id": "QXPWs00RD3A",
+     "title": "HTML Tutorial for Beginners | HTML Full Course in Hindi | How to create a Website using HTML and CSS",
+     "channel": "Tech Gun",
+     "views": 2336918,
+     "likes": 53088,
+     "dur": "4h 23m",
+     "published": "2020-06-01"
     },
     {
      "id": "HBqWsrqK89U",
      "title": "HTML and CSS Full Course | Beginner to Pro with 3 Mini Projects",
      "channel": "College Wallah",
-     "views": 1807661,
-     "likes": 29479,
+     "views": 1809115,
+     "likes": 29484,
      "dur": "5h 29m",
      "published": "2024-03-28"
-    },
-    {
-     "id": "kkOuRJ69BRY",
-     "title": "Learn HTML, CSS and JavaScript in Single Video | Basics of MERN Stack Development",
-     "channel": "Sheryians Coding School",
-     "views": 1038128,
-     "likes": 17893,
-     "dur": "3h 53m",
-     "published": "2024-09-28"
     }
    ]
   },
@@ -2337,8 +1744,8 @@
      "id": "PkZNo7MFNFg",
      "title": "Learn JavaScript - Full Course for Beginners",
      "channel": "freeCodeCamp.org",
-     "views": 21272789,
-     "likes": 291128,
+     "views": 21274051,
+     "likes": 291133,
      "dur": "3h 26m",
      "published": "2018-12-10"
     },
@@ -2346,8 +1753,8 @@
      "id": "W6NZfCO5SIk",
      "title": "JavaScript Course for Beginners – Your First Step to Web Development",
      "channel": "Programming with Mosh",
-     "views": 15557525,
-     "likes": 260154,
+     "views": 15558745,
+     "likes": 260161,
      "dur": "48m",
      "published": "2018-04-24"
     },
@@ -2355,17 +1762,26 @@
      "id": "EerdGm-ehJQ",
      "title": "JavaScript Tutorial Full Course - Beginner to Pro",
      "channel": "SuperSimpleDev",
-     "views": 10288954,
-     "likes": 182721,
+     "views": 10292271,
+     "likes": 182747,
      "dur": "22h 15m",
      "published": "2024-05-09"
+    },
+    {
+     "id": "ajdRvxDWH4w",
+     "title": "JavaScript Full Course ❤️ | Variables & Data Types | Lecture 1",
+     "channel": "Shradha Khapra",
+     "views": 9347980,
+     "likes": 115898,
+     "dur": "1h 21m",
+     "published": "2023-11-17"
     },
     {
      "id": "lfmg-EJ8gm4",
      "title": "JavaScript Full Course for free 🌐",
      "channel": "Bro Code",
-     "views": 6126623,
-     "likes": 129029,
+     "views": 6128686,
+     "likes": 129047,
      "dur": "12h 00m",
      "published": "2024-01-01"
     },
@@ -2373,8 +1789,8 @@
      "id": "hdI2bqOjy3c",
      "title": "JavaScript Crash Course For Beginners",
      "channel": "Traversy Media",
-     "views": 4707373,
-     "likes": 82693,
+     "views": 4707665,
+     "likes": 82694,
      "dur": "1h 40m",
      "published": "2019-03-13"
     },
@@ -2382,8 +1798,8 @@
      "id": "jS4aFq5-91M",
      "title": "JavaScript Programming - Full Course",
      "channel": "freeCodeCamp.org",
-     "views": 4074937,
-     "likes": 84658,
+     "views": 4075254,
+     "likes": 84660,
      "dur": "7h 44m",
      "published": "2021-06-21"
     },
@@ -2391,19 +1807,10 @@
      "id": "8dWL3wF_OMw",
      "title": "JavaScript Full Course for free 🌐",
      "channel": "Bro Code",
-     "views": 2889605,
-     "likes": 85307,
+     "views": 2889911,
+     "likes": 85308,
      "dur": "8h 00m",
      "published": "2022-03-05"
-    },
-    {
-     "id": "a-wVHL0lpb0",
-     "title": "JavaScript Full Course | JavaScript - Learn Everything | Sheryians Coding School",
-     "channel": "Sheryians Coding School",
-     "views": 2304485,
-     "likes": 40396,
-     "dur": "8h 04m",
-     "published": "2025-06-28"
     }
    ],
    "hi": [
@@ -2411,8 +1818,8 @@
      "id": "hKB-YGF14SY",
      "title": "JavaScript Full Course in Hindi (2027) | Complete JavaScript Tutorial for Beginners + Notes",
      "channel": "CodeWithHarry",
-     "views": 7651994,
-     "likes": 203581,
+     "views": 7653208,
+     "likes": 203588,
      "dur": "3h 44m",
      "published": "2020-05-16"
     },
@@ -2420,8 +1827,8 @@
      "id": "VlPiVmYuoqw",
      "title": "JavaScript Tutorial (2024) for Beginners to Pro (with Notes, Projects & Practice Questions)",
      "channel": "Apna College",
-     "views": 7359039,
-     "likes": 81570,
+     "views": 7362363,
+     "likes": 81590,
      "dur": "11h 47m",
      "published": "2023-12-21"
     },
@@ -2429,8 +1836,8 @@
      "id": "sscX432bMZo",
      "title": "Javascript in 1 shot in Hindi | part 1",
      "channel": "Chai aur Code",
-     "views": 2550655,
-     "likes": 39354,
+     "views": 2551919,
+     "likes": 39362,
      "dur": "9h 02m",
      "published": "2023-08-27"
     },
@@ -2438,8 +1845,8 @@
      "id": "a-wVHL0lpb0",
      "title": "JavaScript Full Course | JavaScript - Learn Everything | Sheryians Coding School",
      "channel": "Sheryians Coding School",
-     "views": 2304485,
-     "likes": 40396,
+     "views": 2306349,
+     "likes": 40401,
      "dur": "8h 04m",
      "published": "2025-06-28"
     },
@@ -2447,7 +1854,7 @@
      "id": "13gLB6hDHR8",
      "title": "JavaScript Full Course Tutorial for Beginners in Hindi🔥Free Notes with 10+ Projects | P-1",
      "channel": "Thapa Technical",
-     "views": 1085359,
+     "views": 1085534,
      "likes": 18168,
      "dur": "11h 58m",
      "published": "2024-02-14"
@@ -2456,254 +1863,105 @@
      "id": "Kdz9J5vC4_o",
      "title": "JavaScript Tutorial for Beginners | Full Course to Learn What is JavaScript in Hindi",
      "channel": "WsCube Tech",
-     "views": 931176,
-     "likes": 19416,
+     "views": 931238,
+     "likes": 19417,
      "dur": "2h 51m",
      "published": "2021-12-10"
-    },
-    {
-     "id": "lGmRnu--iU8",
-     "title": "Complete JavaScript Course + Notes for Beginners in Hindi",
-     "channel": "Coder Dost",
-     "views": 415758,
-     "likes": 7599,
-     "dur": "10h 25m",
-     "published": "2023-03-30"
     },
     {
      "id": "6_NrgoEkjnE",
      "title": "JavaScript Full Course 2026 | Master Javascript in 22 Hours",
      "channel": "Coder Army",
-     "views": 198724,
-     "likes": 3445,
+     "views": 199378,
+     "likes": 3451,
      "dur": "22h 19m",
      "published": "2026-05-17"
+    },
+    {
+     "id": "ivp0eNc0u9E",
+     "title": "Part 1- JavaScript Full Course for Beginners (Hindi) | Learn Coding",
+     "channel": "Learn Coding",
+     "views": 145050,
+     "likes": 3229,
+     "dur": "2h 03m",
+     "published": "2022-05-08"
     }
    ]
   },
-  "ts": {
-   "en": [
-    {
-     "id": "d56mG7DezGs",
-     "title": "TypeScript Tutorial for Beginners",
-     "channel": "Programming with Mosh",
-     "views": 2323949,
-     "likes": 38999,
-     "dur": "1h 04m",
-     "published": "2022-05-23"
-    },
-    {
-     "id": "30LWjhZzg50",
-     "title": "Learn TypeScript – Full Tutorial",
-     "channel": "freeCodeCamp.org",
-     "views": 1822598,
-     "likes": 39089,
-     "dur": "4h 46m",
-     "published": "2022-11-10"
-    },
-    {
-     "id": "gieEQFIfgYc",
-     "title": "TypeScript Full Course for Beginners | Complete All-in-One Tutorial | 8 Hours",
-     "channel": "Dave Gray",
-     "views": 773255,
-     "likes": 15856,
-     "dur": "8h 21m",
-     "published": "2023-01-27"
-    },
-    {
-     "id": "lVzb6pmel_E",
-     "title": "TypeScript Domination - Full Course",
-     "channel": "Sheryians Coding School",
-     "views": 418911,
-     "likes": 9466,
-     "dur": "3h 57m",
-     "published": "2024-09-12"
-    },
-    {
-     "id": "kvP6hDXWy88",
-     "title": "Typescript Course in 1 Shot in Hindi",
-     "channel": "Chai aur Code",
-     "views": 369948,
-     "likes": 9211,
-     "dur": "4h 37m",
-     "published": "2025-12-18"
-    },
-    {
-     "id": "SpwzRDUQ1GI",
-     "title": "Learn TypeScript - Full Course for Beginners",
-     "channel": "freeCodeCamp.org",
-     "views": 361206,
-     "likes": 7773,
-     "dur": "2h 06m",
-     "published": "2024-07-09"
-    },
-    {
-     "id": "gp5H0Vw39yw",
-     "title": "Learn TypeScript - Full Course for Beginners",
-     "channel": "freeCodeCamp.org",
-     "views": 354429,
-     "likes": 9819,
-     "dur": "1h 34m",
-     "published": "2021-03-15"
-    },
-    {
-     "id": "iJkaAJUzeWQ",
-     "title": "TypeScript Full Course - From Beginner to Advanced",
-     "channel": "Tech With Tim",
-     "views": 310336,
-     "likes": 4252,
-     "dur": "3h 54m",
-     "published": "2024-10-01"
-    }
-   ],
-   "hi": [
-    {
-     "id": "lVzb6pmel_E",
-     "title": "TypeScript Domination - Full Course",
-     "channel": "Sheryians Coding School",
-     "views": 418911,
-     "likes": 9466,
-     "dur": "3h 57m",
-     "published": "2024-09-12"
-    },
-    {
-     "id": "kvP6hDXWy88",
-     "title": "Typescript Course in 1 Shot in Hindi",
-     "channel": "Chai aur Code",
-     "views": 369948,
-     "likes": 9211,
-     "dur": "4h 37m",
-     "published": "2025-12-18"
-    },
-    {
-     "id": "F5pjG-sP0c8",
-     "title": "Master TypeScript in Just 3 Hours: Your Ultimate Crash Course | Hindi",
-     "channel": "Coder's Gyan",
-     "views": 171895,
-     "likes": 5285,
-     "dur": "2h 52m",
-     "published": "2022-11-26"
-    },
-    {
-     "id": "DTR2p7D6tjk",
-     "title": "Learn TypeScript in 40 Minutes (Full Course)",
-     "channel": "RoadsideCoder",
-     "views": 134299,
-     "likes": 2568,
-     "dur": "40m",
-     "published": "2026-02-08"
-    },
-    {
-     "id": "rRAVqEFnT1s",
-     "title": "TypeScript Full Course in Hindi | ZERO to HERO | Beginner To Advanced (8 Hours)",
-     "channel": "Code with Technyks",
-     "views": 63778,
-     "likes": 1575,
-     "dur": "7h 42m",
-     "published": "2024-10-22"
-    },
-    {
-     "id": "oTam-6tHew4",
-     "title": "TypeScript  Complete Course in Hindi | Beginner to Advanced Tutorial (Full TS Guide) 2025",
-     "channel": "Code Step By Step",
-     "views": 60552,
-     "likes": 1027,
-     "dur": "6h 03m",
-     "published": "2025-07-21"
-    },
-    {
-     "id": "i3-jsXrOaB4",
-     "title": "🔥 Master Typescript | Learn Typescript in one video | Typescript basics crash course | Hindi",
-     "channel": "Learn Code With Durgesh",
-     "views": 40214,
-     "likes": 927,
-     "dur": "3h 21m",
-     "published": "2024-02-18"
-    },
-    {
-     "id": "60MuRIFK-VE",
-     "title": "TypeScript Full Course in Telugu | Get Job Ready in 2025!",
-     "channel": "Tech Jashwanth",
-     "views": 31590,
-     "likes": 784,
-     "dur": "47m",
-     "published": "2025-10-11"
-    }
-   ]
-  },
+  "ts": {},
   "react": {
    "en": [
     {
      "id": "Ke90Tje7VS0",
      "title": "React JS - React Tutorial for Beginners",
      "channel": "Programming with Mosh",
-     "views": 6449613,
-     "likes": 93737,
+     "views": 6449770,
+     "likes": 93736,
      "dur": "2h 25m",
      "published": "2018-07-16"
-    },
-    {
-     "id": "SqcY0GlETPk",
-     "title": "React Tutorial for Beginners",
-     "channel": "Programming with Mosh",
-     "views": 6429585,
-     "likes": 102464,
-     "dur": "1h 20m",
-     "published": "2023-03-12"
     },
     {
      "id": "CgkZ7MvWUAA",
      "title": "React Full Course for free ⚛️",
      "channel": "Bro Code",
-     "views": 4155039,
-     "likes": 66444,
+     "views": 4156045,
+     "likes": 66450,
      "dur": "4h 43m",
      "published": "2024-01-16"
     },
     {
-     "id": "DLX62G4lc44",
-     "title": "Learn React JS - Full Course for Beginners - Tutorial 2019",
-     "channel": "freeCodeCamp.org",
-     "views": 3229928,
-     "likes": 45899,
-     "dur": "5h 05m",
-     "published": "2018-12-18"
-    },
-    {
-     "id": "3LRZRSIh_KE",
-     "title": "ReactJS Full Course | ReactJS - Learn Everything | Sheryians Coding School",
-     "channel": "Sheryians Coding School",
-     "views": 2630578,
-     "likes": 41504,
-     "dur": "11h 15m",
-     "published": "2025-10-10"
+     "id": "w7ejDZ8SWv8",
+     "title": "React JS Crash Course",
+     "channel": "Traversy Media",
+     "views": 3607183,
+     "likes": 62227,
+     "dur": "1h 48m",
+     "published": "2021-01-18"
     },
     {
      "id": "dCLhUialKPQ",
      "title": "React JS 19 Full Course 2025 | Build an App and Master React in 2 Hours",
      "channel": "JS Mastery",
-     "views": 2443261,
-     "likes": 28371,
+     "views": 2443541,
+     "likes": 28374,
      "dur": "2h 07m",
      "published": "2025-01-24"
-    },
-    {
-     "id": "TtPXvEcE11E",
-     "title": "React Tutorial Full Course - Beginner to Pro",
-     "channel": "SuperSimpleDev",
-     "views": 1761887,
-     "likes": 29045,
-     "dur": "11h 32m",
-     "published": "2025-09-15"
     },
     {
      "id": "RVFAyFWO4go",
      "title": "React JS Full Course for Beginners | Complete All-in-One Tutorial | 9 Hours",
      "channel": "Dave Gray",
-     "views": 1252350,
+     "views": 1252459,
      "likes": 21820,
      "dur": "8h 49m",
      "published": "2021-09-10"
+    },
+    {
+     "id": "G6D9cBaLViA",
+     "title": "Learn React With This ONE Project",
+     "channel": "Tech With Tim",
+     "views": 1098028,
+     "likes": 24694,
+     "dur": "1h 39m",
+     "published": "2024-11-24"
+    },
+    {
+     "id": "Xe8CkYZvCig",
+     "title": "ReactJs Crash Course: Master the Basics in One Video! Ignite Your Front-End Mastery Series!",
+     "channel": "Sheryians Coding School",
+     "views": 787430,
+     "likes": 19875,
+     "dur": "1h 20m",
+     "published": "2023-12-23"
+    },
+    {
+     "id": "dz458ZkBMak",
+     "title": "React JS Full Course 2024 | 6+ Projects | 15 Hours",
+     "channel": "Sangam Mukherjee",
+     "views": 639195,
+     "likes": 20233,
+     "dur": "14h 36m",
+     "published": "2024-07-16"
     }
    ],
    "hi": [
@@ -2711,8 +1969,8 @@
      "id": "RGKi6LSPDLU",
      "title": "React JS Full Course in Hindi (2027) | Complete React Tutorial for Beginners in One Video",
      "channel": "CodeWithHarry",
-     "views": 4250049,
-     "likes": 82197,
+     "views": 4251088,
+     "likes": 82199,
      "dur": "2h 12m",
      "published": "2021-04-14"
     },
@@ -2720,8 +1978,8 @@
      "id": "eILUmCJhl64",
      "title": "🚀🔥 React & Redux Complete Course (2024) with Projects | Notes | Free Certification",
      "channel": "Complete Coding by Prashant Sir",
-     "views": 4130097,
-     "likes": 63248,
+     "views": 4130696,
+     "likes": 63253,
      "dur": "19h 53m",
      "published": "2023-11-04"
     },
@@ -2729,8 +1987,8 @@
      "id": "3LRZRSIh_KE",
      "title": "ReactJS Full Course | ReactJS - Learn Everything | Sheryians Coding School",
      "channel": "Sheryians Coding School",
-     "views": 2630578,
-     "likes": 41504,
+     "views": 2633461,
+     "likes": 41522,
      "dur": "11h 15m",
      "published": "2025-10-10"
     },
@@ -2738,8 +1996,8 @@
      "id": "FxgM9k1rg0Q",
      "title": "Complete React course with projects | part 1",
      "channel": "Chai aur Code",
-     "views": 1824715,
-     "likes": 41732,
+     "views": 1825176,
+     "likes": 41731,
      "dur": "8h 32m",
      "published": "2023-09-11"
     },
@@ -2747,8 +2005,8 @@
      "id": "EHTWMpD6S_0",
      "title": "React.js Complete Tutorial for Beginners in Hindi | 5 Projects + Free Notes",
      "channel": "Thapa Technical",
-     "views": 1324797,
-     "likes": 22972,
+     "views": 1324816,
+     "likes": 22971,
      "dur": "3h 47m",
      "published": "2021-07-21"
     },
@@ -2756,8 +2014,8 @@
      "id": "ZaC6oCIpjR0",
      "title": "React JS Full Course with Project: Beginner to PRO Tutorial in 9 HOURS",
      "channel": "WsCube Tech",
-     "views": 950550,
-     "likes": 13856,
+     "views": 950750,
+     "likes": 13855,
      "dur": "9h 43m",
      "published": "2024-01-28"
     },
@@ -2765,8 +2023,8 @@
      "id": "LuNPCSNr-nE",
      "title": "React JS 19 Full Course in Hindi | Learn React from Scratch (2025) in One Video",
      "channel": "Code Step By Step",
-     "views": 841328,
-     "likes": 11093,
+     "views": 841703,
+     "likes": 11097,
      "dur": "14h 01m",
      "published": "2025-05-19"
     },
@@ -2774,95 +2032,30 @@
      "id": "Xe8CkYZvCig",
      "title": "ReactJs Crash Course: Master the Basics in One Video! Ignite Your Front-End Mastery Series!",
      "channel": "Sheryians Coding School",
-     "views": 786994,
-     "likes": 19873,
+     "views": 787430,
+     "likes": 19875,
      "dur": "1h 20m",
      "published": "2023-12-23"
     }
    ]
   },
   "node": {
-   "en": [
+   "hi": [
     {
      "id": "TlB_eWDSMt4",
      "title": "Node.js Tutorial for Beginners: Learn Node in 1 Hour",
      "channel": "Programming with Mosh",
-     "views": 6765197,
-     "likes": 103446,
+     "views": 6765690,
+     "likes": 103448,
      "dur": "1h 18m",
      "published": "2018-02-21"
     },
     {
-     "id": "Oe421EPjeBE",
-     "title": "Node.js and Express.js - Full Course",
-     "channel": "freeCodeCamp.org",
-     "views": 4539391,
-     "likes": 73890,
-     "dur": "8h 16m",
-     "published": "2021-04-01"
-    },
-    {
      "id": "BLl32FvcdVM",
      "title": "Node Js Tutorial in Hindi 🔥🔥",
      "channel": "CodeWithHarry",
-     "views": 2698442,
-     "likes": 53793,
-     "dur": "1h 48m",
-     "published": "2021-06-21"
-    },
-    {
-     "id": "f2EqECiTBL8",
-     "title": "Node.js Full Course for Beginners | Complete All-in-One Tutorial | 7 Hours",
-     "channel": "Dave Gray",
-     "views": 1515900,
-     "likes": 28524,
-     "dur": "6h 50m",
-     "published": "2021-12-03"
-    },
-    {
-     "id": "RLtyhwFtXQA",
-     "title": "Learn Node.js - Full Tutorial for Beginners",
-     "channel": "freeCodeCamp.org",
-     "views": 1258764,
-     "likes": 15606,
-     "dur": "2h 48m",
-     "published": "2018-12-04"
-    },
-    {
-     "id": "32M1al-Y6Ag",
-     "title": "Node.js Crash Course",
-     "channel": "Traversy Media",
-     "views": 678623,
-     "likes": 13324,
-     "dur": "2h 06m",
-     "published": "2024-04-23"
-    },
-    {
-     "id": "9BD9eK9VqXA",
-     "title": "Backend Full Course | NodeJS ExpressJS PostgreSQL Prisma & Docker",
-     "channel": "Smoljames",
-     "views": 515457,
-     "likes": 14638,
-     "dur": "5h 17m",
-     "published": "2024-11-21"
-    },
-    {
-     "id": "vJEO57B05Sg",
-     "title": "Node JS Tutorial | Crash Course",
-     "channel": "Telusko",
-     "views": 383290,
-     "likes": 6640,
-     "dur": "1h 28m",
-     "published": "2020-05-29"
-    }
-   ],
-   "hi": [
-    {
-     "id": "BLl32FvcdVM",
-     "title": "Node Js Tutorial in Hindi 🔥🔥",
-     "channel": "CodeWithHarry",
-     "views": 2698442,
-     "likes": 53793,
+     "views": 2698905,
+     "likes": 53796,
      "dur": "1h 48m",
      "published": "2021-06-21"
     },
@@ -2870,299 +2063,67 @@
      "id": "0IciwnJ6PJI",
      "title": "Complete Backend One Shot | Beginners to Advanced  | Learn Node.js, Express, MongoDB from Scratch",
      "channel": "Sheryians Coding School",
-     "views": 1478298,
-     "likes": 23329,
+     "views": 1481081,
+     "likes": 23350,
      "dur": "8h 23m",
      "published": "2026-01-31"
-    },
-    {
-     "id": "VrQgmNY96wo",
-     "title": "Node js complete tutorial in Hindi -  Full Node course in one video",
-     "channel": "Code Step By Step",
-     "views": 928252,
-     "likes": 19573,
-     "dur": "8h 57m",
-     "published": "2022-01-29"
     },
     {
      "id": "AZzV3wZCvI4",
      "title": "🚀🔥  Lecture 1: Introduction to NodeJS | NodeJS Complete Course ❤️ in Hindi | Notes | Certification",
      "channel": "Complete Coding by Prashant Sir",
-     "views": 625848,
+     "views": 626316,
      "likes": 6651,
      "dur": "46m",
      "published": "2024-09-18"
     },
     {
-     "id": "ChVE-JbtYbM",
-     "title": "12-Hour NodeJS Express MongoDB Tutorial 2023 | MERN stack in Hindi",
-     "channel": "Coder Dost",
-     "views": 585864,
-     "likes": 10577,
-     "dur": "11h 59m",
-     "published": "2023-02-22"
+     "id": "XdH3gpcwnoA",
+     "title": "Node JS Full Course 2026 | Complete Backend Development Course | 17 Hours",
+     "channel": "Sangam Mukherjee",
+     "views": 231175,
+     "likes": 6375,
+     "dur": "17h 06m",
+     "published": "2026-07-13"
     },
     {
      "id": "Eafgk0GbEUg",
      "title": "Node.js Full Course in Hindi 2025 | Learn Node.js with Projects | Complete Backend Tutorial",
      "channel": "Code Step By Step",
-     "views": 219468,
+     "views": 219735,
      "likes": 2966,
      "dur": "11h 08m",
      "published": "2025-10-27"
     },
     {
-     "id": "EfWlJ9-1fVw",
-     "title": "Node.js Tutorial in Hindi (2026) | Complete Backend Development Course with 5 Projects",
-     "channel": "Web Dev Mastery",
-     "views": 175742,
-     "likes": 3913,
-     "dur": "11h 34m",
-     "published": "2025-01-01"
+     "id": "wm6d2WOpxDs",
+     "title": "Node.js  HINDI - Top 100 Interview Questions and Answers",
+     "channel": "Happy Rawat",
+     "views": 101942,
+     "likes": 1986,
+     "dur": "3h 59m",
+     "published": "2024-05-03"
     },
     {
-     "id": "jsZgkQcah1Y",
-     "title": "NodeJS & ExpressJS Introduction Tutorial in Hindi / Urdu",
-     "channel": "YOOBABA",
-     "views": 140798,
-     "likes": 1659,
-     "dur": "22m",
-     "published": "2025-03-05"
+     "id": "qthiEMUDCkU",
+     "title": "Express js tutorial for beginners | REST api node js express | node js tutorial in hindi",
+     "channel": "Hello World",
+     "views": 97861,
+     "likes": 3286,
+     "dur": "33m",
+     "published": "2024-01-15"
     }
    ]
   },
-  "api": {
-   "en": [
-    {
-     "id": "GZvSYJDk-us",
-     "title": "APIs for Beginners - How to use an API (Full Course / Tutorial)",
-     "channel": "freeCodeCamp.org",
-     "views": 4819053,
-     "likes": 97786,
-     "dur": "2h 19m",
-     "published": "2019-12-17"
-    },
-    {
-     "id": "WXsD0ZgxjRw",
-     "title": "APIs for Beginners - How to use an API (Full Course / Tutorial)",
-     "channel": "freeCodeCamp.org",
-     "views": 4537527,
-     "likes": 60392,
-     "dur": "3h 07m",
-     "published": "2023-02-06"
-    },
-    {
-     "id": "qbLc5a9jdXo",
-     "title": "REST API Crash Course - Introduction + Full Python API Tutorial",
-     "channel": "Caleb Curry",
-     "views": 1504526,
-     "likes": 32613,
-     "dur": "51m",
-     "published": "2020-11-19"
-    },
-    {
-     "id": "BZi44GOD8kY",
-     "title": "Rest API | Web Service Tutorial",
-     "channel": "Telusko",
-     "views": 1305118,
-     "likes": 16069,
-     "dur": "2h 34m",
-     "published": "2019-06-16"
-    },
-    {
-     "id": "2JYT5f2isg4",
-     "title": "Full HTTP Networking Course – Fetch and REST APIs in JavaScript",
-     "channel": "freeCodeCamp.org",
-     "views": 1216609,
-     "likes": 35192,
-     "dur": "5h 08m",
-     "published": "2023-01-30"
-    },
-    {
-     "id": "rtWH70_MMHM",
-     "title": "What is REST API? | REST API Tutorial | REST API  Concepts and Examples | Edureka",
-     "channel": "edureka!",
-     "views": 759204,
-     "likes": 9830,
-     "dur": "37m",
-     "published": "2019-06-21"
-    },
-    {
-     "id": "YGqCZjdgJJk",
-     "title": "How to Build a REST API With Laravel: PHP Full Course",
-     "channel": "Envato",
-     "views": 349485,
-     "likes": 6665,
-     "dur": "1h 49m",
-     "published": "2022-06-22"
-    },
-    {
-     "id": "bdHeDZPrYec",
-     "title": "Learn Rest API Testing Fundamentals with real time Examples in 75Minutes",
-     "channel": "Rahul Shetty Academy",
-     "views": 240453,
-     "likes": 3962,
-     "dur": "1h 15m",
-     "published": "2020-10-07"
-    }
-   ],
-   "hi": [
-    {
-     "id": "sdDDuQuX2cg",
-     "title": "Spring boot 🔥🔥💯💯| Creating REST API using spring boot in one  video in Hindi",
-     "channel": "Learn Code With Durgesh",
-     "views": 1220100,
-     "likes": 18650,
-     "dur": "1h 08m",
-     "published": "2020-05-10"
-    },
-    {
-     "id": "rxT5RFYxjSg",
-     "title": "Creating REST API using Spring Boot in Hindi | A Step-by-Step Tutorial",
-     "channel": "Engineering Digest",
-     "views": 422906,
-     "likes": 6183,
-     "dur": "27m",
-     "published": "2023-10-21"
-    },
-    {
-     "id": "qgZiUvV41TI",
-     "title": "HTTP crash course | http Methods | http headers",
-     "channel": "Chai aur Code",
-     "views": 316824,
-     "likes": 16134,
-     "dur": "24m",
-     "published": "2023-11-16"
-    },
-    {
-     "id": "QQvlxcq6TDc",
-     "title": "Build REST APIs in Spring Boot as a Complete Beginner | 2 Hrs Crash Course | Bootcamp",
-     "channel": "Anuj Kumar Sharma",
-     "views": 257308,
-     "likes": 4227,
-     "dur": "2h 03m",
-     "published": "2024-05-21"
-    },
-    {
-     "id": "DNFTUtZf1Zc",
-     "title": "🔥 Ultimate Django Rest API Course in Hindi |  Rest APIS using Django in one shot",
-     "channel": "Learn Code With Durgesh",
-     "views": 238088,
-     "likes": 5026,
-     "dur": "1h 49m",
-     "published": "2022-08-31"
-    },
-    {
-     "id": "Gzk9QiJQ140",
-     "title": "Build REST APIs in Spring Boot | Spring MVC | Request Validation | In One Shot | Hindi",
-     "channel": "Anuj Kumar Sharma",
-     "views": 236197,
-     "likes": 3831,
-     "dur": "1h 55m",
-     "published": "2025-07-11"
-    },
-    {
-     "id": "6SJQ5eOChrA",
-     "title": "Master REST APIs - The Beginner's Guide | NodeJS, Express, MongoDB, Mongoose | Hindi",
-     "channel": "Coder's Gyan",
-     "views": 142198,
-     "likes": 4594,
-     "dur": "5h 16m",
-     "published": "2024-04-10"
-    },
-    {
-     "id": "iM8h8-LcJPk",
-     "title": "REST APIs in Hindi: The Ultimate Course for Web Development Mastery🔥| Coder's Gyan",
-     "channel": "Coder's Gyan",
-     "views": 101827,
-     "likes": 2756,
-     "dur": "4h 56m",
-     "published": "2021-04-11"
-    }
-   ]
-  },
+  "api": {},
   "db": {
-   "en": [
-    {
-     "id": "ztHopE5Wnpc",
-     "title": "Database Design Course - Learn how to design and plan a database for beginners",
-     "channel": "freeCodeCamp.org",
-     "views": 3301767,
-     "likes": 76157,
-     "dur": "8h 07m",
-     "published": "2018-08-31"
-    },
-    {
-     "id": "C842vFY5kRo",
-     "title": "System Design Course – APIs, Databases, Caching, CDNs, Load Balancing & Production Infra",
-     "channel": "freeCodeCamp.org",
-     "views": 2022761,
-     "likes": 26562,
-     "dur": "2h 05m",
-     "published": "2026-04-16"
-    },
-    {
-     "id": "4cWkVbC2bNE",
-     "title": "Database Systems - Cornell University Course (SQL, NoSQL, Large-Scale Data Analysis)",
-     "channel": "freeCodeCamp.org",
-     "views": 1474031,
-     "likes": 34030,
-     "dur": "17h 07m",
-     "published": "2021-03-11"
-    },
-    {
-     "id": "pPqazMTzNOM",
-     "title": "Databases In-Depth – Complete Course",
-     "channel": "freeCodeCamp.org",
-     "views": 851048,
-     "likes": 12602,
-     "dur": "3h 41m",
-     "published": "2024-10-09"
-    },
-    {
-     "id": "WXk7yDqsKxs",
-     "title": "Harvard CS50’s Intro to Databases with SQL – Full University Course",
-     "channel": "freeCodeCamp.org",
-     "views": 619714,
-     "likes": 13014,
-     "dur": "11h 08m",
-     "published": "2025-10-09"
-    },
-    {
-     "id": "26ls5lNiijk",
-     "title": "Relational Database Design – Full Course",
-     "channel": "freeCodeCamp.org",
-     "views": 204701,
-     "likes": 5182,
-     "dur": "5h 54m",
-     "published": "2026-01-27"
-    },
-    {
-     "id": "lWX5mk2adrg",
-     "title": "From Idea to Production-Ready Database Design (No More Mistakes!)",
-     "channel": "Jan Marshal",
-     "views": 174392,
-     "likes": 5244,
-     "dur": "22m",
-     "published": "2025-01-15"
-    },
-    {
-     "id": "_jf7KZqne-8",
-     "title": "Database Design & Data Modeling Full Course For Beginners [2026]",
-     "channel": "Ansh Lamba",
-     "views": 167850,
-     "likes": 2887,
-     "dur": "3h 40m",
-     "published": "2026-06-14"
-    }
-   ],
    "hi": [
     {
      "id": "yE6tIle64tU",
      "title": "SQL Full Course in Hindi (2027) | Complete MySQL Tutorial for Beginners in 1 Video + Free Notes",
      "channel": "CodeWithHarry",
-     "views": 5816266,
-     "likes": 77394,
+     "views": 5821937,
+     "likes": 77429,
      "dur": "3h 57m",
      "published": "2025-07-13"
     },
@@ -3170,8 +2131,8 @@
      "id": "1SnPKhCdlsU",
      "title": "Php Tutorial for Beginners in Hindi with MySQL Project",
      "channel": "CodeWithHarry",
-     "views": 3922581,
-     "likes": 82865,
+     "views": 3923063,
+     "likes": 82869,
      "dur": "2h 33m",
      "published": "2020-02-11"
     },
@@ -3179,8 +2140,8 @@
      "id": "1dWCqjhvF58",
      "title": "SQL Tutorial for Beginners in Hindi (SQL Full Course) - Great Learning",
      "channel": "Great Learning",
-     "views": 3403988,
-     "likes": 56691,
+     "views": 3404000,
+     "likes": 56689,
      "dur": "2h 58m",
      "published": "2020-05-08"
     },
@@ -3188,8 +2149,8 @@
      "id": "ztHopE5Wnpc",
      "title": "Database Design Course - Learn how to design and plan a database for beginners",
      "channel": "freeCodeCamp.org",
-     "views": 3301767,
-     "likes": 76157,
+     "views": 3301953,
+     "likes": 76158,
      "dur": "8h 07m",
      "published": "2018-08-31"
     },
@@ -3197,8 +2158,8 @@
      "id": "dl00fOOYLOM",
      "title": "Complete DBMS in 1 Video (With Notes) || For Placement Interviews",
      "channel": "CodeHelp - by Babbar",
-     "views": 2796536,
-     "likes": 40473,
+     "views": 2798251,
+     "likes": 40482,
      "dur": "11h 42m",
      "published": "2023-06-26"
     },
@@ -3206,8 +2167,8 @@
      "id": "jzuzxEFoiss",
      "title": "Complete DBMS Database Management System in One Shot 5 Hours | Semester Exam | Hindi",
      "channel": "5 Minutes Engineering",
-     "views": 1310219,
-     "likes": 21593,
+     "views": 1311509,
+     "likes": 21601,
      "dur": "5h 36m",
      "published": "2024-01-14"
     },
@@ -3215,8 +2176,8 @@
      "id": "FchQ6wZVqsA",
      "title": "Data Base Management System | DBMS in one shot | Complete GATE Course | Hindi #withsanchitsir",
      "channel": "KnowledgeGATE by Sanchit Sir",
-     "views": 1185001,
-     "likes": 14833,
+     "views": 1186813,
+     "likes": 14842,
      "dur": "11h 37m",
      "published": "2024-04-20"
     },
@@ -3224,8 +2185,8 @@
      "id": "5ozClNjO44A",
      "title": "System Design Complete Course | All Important Concepts Explained",
      "channel": "Gate Smashers",
-     "views": 492420,
-     "likes": 3328,
+     "views": 494168,
+     "likes": 3342,
      "dur": "3h 52m",
      "published": "2026-10-01"
     }
@@ -3237,8 +2198,8 @@
      "id": "N4sJj-SxX00",
      "title": "AWS in ONE VIDEO 🔥 For Beginners 2026 [HINDI] | MPrashant",
      "channel": "M Prashant",
-     "views": 2096801,
-     "likes": 39777,
+     "views": 2098461,
+     "likes": 39797,
      "dur": "10h 25m",
      "published": "2025-01-17"
     },
@@ -3246,17 +2207,26 @@
      "id": "dDN-t69sa3U",
      "title": "AWS Tutorial for beginners in Hindi | AWS Full Course Hindi - Learn AWS In 5 Hours | Great Learning",
      "channel": "Great Learning",
-     "views": 1266246,
+     "views": 1266274,
      "likes": 20430,
      "dur": "4h 55m",
      "published": "2020-06-20"
     },
     {
+     "id": "Ae3xyW2Ef0c",
+     "title": "AWS Tutorial For Beginners (2026 Guide)  | AWS Data Engineer",
+     "channel": "Ansh Lamba",
+     "views": 276778,
+     "likes": 4327,
+     "dur": "5h 20m",
+     "published": "2026-01-18"
+    },
+    {
      "id": "3WZzmiAkYBQ",
      "title": "Top AWS Services Explained - System Design",
      "channel": "Piyush Garg",
-     "views": 212865,
-     "likes": 5102,
+     "views": 213243,
+     "likes": 5106,
      "dur": "32m",
      "published": "2025-09-27"
     },
@@ -3264,7 +2234,7 @@
      "id": "Ens8asZLomk",
      "title": "AWS EC2 Instance & Security Groups: A Complete Beginner’s Guide [HINDI]",
      "channel": "M Prashant",
-     "views": 166661,
+     "views": 166833,
      "likes": 2231,
      "dur": "39m",
      "published": "2024-10-14"
@@ -3273,8 +2243,8 @@
      "id": "3YkSb9oO14o",
      "title": "AWS S3, IAM & CLI Explained in 1 Hour | Hands-On for Beginners (Hindi)",
      "channel": "TrainWithShubham",
-     "views": 80459,
-     "likes": 1198,
+     "views": 80640,
+     "likes": 1199,
      "dur": "1h 10m",
      "published": "2025-11-10"
     },
@@ -3282,7 +2252,7 @@
      "id": "ufm1Fme84P4",
      "title": "Learn Complete AWS Course Free | Amazon Web Service Full Course 2026 | Intellipaat",
      "channel": "Intellipaat",
-     "views": 45870,
+     "views": 46001,
      "likes": 422,
      "dur": "11h 05m",
      "published": "2026-07-17"
@@ -3291,263 +2261,49 @@
      "id": "r96K4lTz5bg",
      "title": "AWS RDS, DynamoDB & Lambda in 1 Video | Hands-On for Beginners (Hindi)",
      "channel": "TrainWithShubham",
-     "views": 44821,
+     "views": 44903,
      "likes": 826,
      "dur": "1h 18m",
      "published": "2025-11-17"
-    },
-    {
-     "id": "KmNZo741hsg",
-     "title": "Learn AWS Billing, Monitoring & VPC in One Shot (Hindi)",
-     "channel": "TrainWithShubham",
-     "views": 28427,
-     "likes": 482,
-     "dur": "1h 20m",
-     "published": "2025-11-24"
     }
    ]
   },
-  "sysd": {
-   "en": [
-    {
-     "id": "F2FmTdLtb_4",
-     "title": "System Design Concepts Course and Interview Prep",
-     "channel": "freeCodeCamp.org",
-     "views": 3364000,
-     "likes": 47884,
-     "dur": "53m",
-     "published": "2024-07-25"
-    },
-    {
-     "id": "s9Qh9fWeOAk",
-     "title": "System Design was HARD until I Learned these 30 Concepts",
-     "channel": "Ashish Pratap Singh",
-     "views": 2072408,
-     "likes": 71975,
-     "dur": "20m",
-     "published": "2025-03-25"
-    },
-    {
-     "id": "C842vFY5kRo",
-     "title": "System Design Course – APIs, Databases, Caching, CDNs, Load Balancing & Production Infra",
-     "channel": "freeCodeCamp.org",
-     "views": 2022761,
-     "likes": 26562,
-     "dur": "2h 05m",
-     "published": "2026-04-16"
-    },
-    {
-     "id": "m8Icp_Cid5o",
-     "title": "System Design for Beginners Course",
-     "channel": "freeCodeCamp.org",
-     "views": 2015300,
-     "likes": 43967,
-     "dur": "1h 25m",
-     "published": "2023-01-12"
-    },
-    {
-     "id": "Vnm-ycSfJx4",
-     "title": "System Design One Shot Full Course",
-     "channel": "Telusko",
-     "views": 1161636,
-     "likes": 19066,
-     "dur": "5h 05m",
-     "published": "2026-05-30"
-    },
-    {
-     "id": "SE2KF-vxvS0",
-     "title": "System Design for Beginners (2026)",
-     "channel": "KodeKloud",
-     "views": 1119298,
-     "likes": 25150,
-     "dur": "1h 25m",
-     "published": "2026-07-23"
-    },
-    {
-     "id": "soTfFFIQQ8U",
-     "title": "Design Software Systems Like a Senior Engineer – Complete Course",
-     "channel": "freeCodeCamp.org",
-     "views": 967110,
-     "likes": 10283,
-     "dur": "3h 16m",
-     "published": "2026-10-13"
-    },
-    {
-     "id": "CuQmQpvw04I",
-     "title": "Complete System Design Roadmap 2027 | HLD & LLD by Shradha Ma'am",
-     "channel": "Apna College",
-     "views": 870327,
-     "likes": 19038,
-     "dur": "20m",
-     "published": "2025-05-01"
-    }
-   ],
-   "hi": [
-    {
-     "id": "Vnm-ycSfJx4",
-     "title": "System Design One Shot Full Course",
-     "channel": "Telusko",
-     "views": 1161636,
-     "likes": 19066,
-     "dur": "5h 05m",
-     "published": "2026-05-30"
-    },
-    {
-     "id": "lFeYU31TnQ8",
-     "title": "System Design for Beginners",
-     "channel": "Piyush Garg",
-     "views": 1145169,
-     "likes": 27412,
-     "dur": "47m",
-     "published": "2025-05-17"
-    },
-    {
-     "id": "SE2KF-vxvS0",
-     "title": "System Design for Beginners (2026)",
-     "channel": "KodeKloud",
-     "views": 1119298,
-     "likes": 25150,
-     "dur": "1h 25m",
-     "published": "2026-07-23"
-    },
-    {
-     "id": "CuQmQpvw04I",
-     "title": "Complete System Design Roadmap 2027 | HLD & LLD by Shradha Ma'am",
-     "channel": "Apna College",
-     "views": 870327,
-     "likes": 19038,
-     "dur": "20m",
-     "published": "2025-05-01"
-    },
-    {
-     "id": "5ozClNjO44A",
-     "title": "System Design Complete Course | All Important Concepts Explained",
-     "channel": "Gate Smashers",
-     "views": 492420,
-     "likes": 3328,
-     "dur": "3h 52m",
-     "published": "2026-10-01"
-    },
-    {
-     "id": "YuB3OuF3MUE",
-     "title": "System Design Crash Course - Part 2",
-     "channel": "Piyush Garg",
-     "views": 258290,
-     "likes": 9632,
-     "dur": "50m",
-     "published": "2025-05-24"
-    },
-    {
-     "id": "W8kg8h-uIC8",
-     "title": "System Design Full Course (High Level Design)",
-     "channel": "Rohit Negi",
-     "views": 174526,
-     "likes": 3686,
-     "dur": "2h 24m",
-     "published": "2026-04-04"
-    },
-    {
-     "id": "5XmZK5fls5w",
-     "title": "System Design Complete Course 2026 | Hindi + English | 10+ Hours | SDE Interview Preparation",
-     "channel": "designKarle - System Design By Shivam Tiwari",
-     "views": 171408,
-     "likes": 4297,
-     "dur": "10h 00m",
-     "published": "2026-02-12"
-    }
-   ]
-  },
+  "sysd": {},
   "test": {
-   "en": [
-    {
-     "id": "QJqNYhiHysM",
-     "title": "QA Manual Testing Full Course for Beginners Part-1",
-     "channel": "SDET- QA",
-     "views": 3975042,
-     "likes": 52665,
-     "dur": "4h 41m",
-     "published": "2018-11-23"
-    },
-    {
-     "id": "sO8eGL6SFsA",
-     "title": "Software Testing Full Course In 10 Hours | Software Testing Tutorial | Edureka",
-     "channel": "edureka!",
-     "views": 1983500,
-     "likes": 30788,
-     "dur": "10h 18m",
-     "published": "2021-03-11"
-    },
-    {
-     "id": "qDUnCJA24eE",
-     "title": "Manual Testing In Telugu | Testing in 4hrs |QA Manual Testing Full Course for Beginners Part-1",
-     "channel": "MasterQAAutomation",
-     "views": 564381,
-     "likes": 6665,
-     "dur": "4h 02m",
-     "published": "2022-07-15"
-    },
-    {
-     "id": "Pus2sIUHmMc",
-     "title": "QA Manual Testing Full Course for Beginners Part-2",
-     "channel": "SDET- QA",
-     "views": 508903,
-     "likes": 6117,
-     "dur": "4h 33m",
-     "published": "2018-11-23"
-    },
-    {
-     "id": "jydYq7oAtD8",
-     "title": "Software Testing Course – Playwright, E2E, and AI Agents",
-     "channel": "freeCodeCamp.org",
-     "views": 293282,
-     "likes": 5110,
-     "dur": "1h 03m",
-     "published": "2026-03-19"
-    },
-    {
-     "id": "_5Pme4i2FRU",
-     "title": "Complete Manual Testing Course: Learn Testing from Scratch",
-     "channel": "Automation Testing Insider",
-     "views": 173466,
-     "likes": 3146,
-     "dur": "11h 16m",
-     "published": "2023-12-11"
-    },
-    {
-     "id": "HmQv8Z4om4I",
-     "title": "Test Automation Engineer Full Course 2026 | Testing Course For Beginners | Edureka",
-     "channel": "edureka!",
-     "views": 98657,
-     "likes": 1552,
-     "dur": "9h 57m",
-     "published": "2025-03-14"
-    },
-    {
-     "id": "Ala8uVlIauE",
-     "title": "How to Become an Automation Tester in 2026 (Step-by-Step Beginner Roadmap) | automatewithamit",
-     "channel": "automatewithamit",
-     "views": 59892,
-     "likes": 1102,
-     "dur": "20m",
-     "published": "2025-12-11"
-    }
-   ],
    "hi": [
     {
-     "id": "oOvURgHcd4w",
-     "title": "Manual Software Testing Training Part-1",
-     "channel": "SDET- QA",
-     "views": 4386813,
-     "likes": 52589,
-     "dur": "52m",
-     "published": "2021-01-16"
+     "id": "UrsmFxEIp5k",
+     "title": "Python Tutorial For Beginners in Hindi | Complete Python Course 🔥",
+     "channel": "CodeWithHarry",
+     "views": 27315768,
+     "likes": 484707,
+     "dur": "10h 53m",
+     "published": "2024-06-16"
+    },
+    {
+     "id": "VywxIQ2ZXw4",
+     "title": "Postman Beginner's Course - API Testing",
+     "channel": "freeCodeCamp.org",
+     "views": 3158681,
+     "likes": 47444,
+     "dur": "2h 09m",
+     "published": "2021-03-01"
+    },
+    {
+     "id": "Kjz_DDO4Fzs",
+     "title": "MS Excel Full Course in Hindi | Basic to Advanced | Learn Excel in Just 3 Hours",
+     "channel": "The iScale",
+     "views": 2992247,
+     "likes": 78017,
+     "dur": "3h 10m",
+     "published": "2024-10-22"
     },
     {
      "id": "NlLM3sVF8wY",
      "title": "Complete Software Engineering in one shot | Semester Exam | Hindi",
      "channel": "KnowledgeGATE by Sanchit Sir",
-     "views": 2072925,
-     "likes": 26232,
+     "views": 2074193,
+     "likes": 26235,
      "dur": "5h 57m",
      "published": "2023-12-17"
     },
@@ -3555,17 +2311,26 @@
      "id": "sO8eGL6SFsA",
      "title": "Software Testing Full Course In 10 Hours | Software Testing Tutorial | Edureka",
      "channel": "edureka!",
-     "views": 1983499,
+     "views": 1983602,
      "likes": 30788,
      "dur": "10h 18m",
      "published": "2021-03-11"
     },
     {
+     "id": "j734B7ALN-4",
+     "title": "PTE Full Course in 2 Hours (2024) | Hindi | Tips & Strategies - In-Depth Explanation & Practice Plan",
+     "channel": "Language Academy PTE",
+     "views": 1111275,
+     "likes": 31830,
+     "dur": "2h 09m",
+     "published": "2021-10-10"
+    },
+    {
      "id": "zZgF8mvvORg",
      "title": "Python Full Course in Hindi 2026 | Beginner to Advanced Python Masterclass",
      "channel": "Satish Dhawale",
-     "views": 607627,
-     "likes": 8766,
+     "views": 611209,
+     "likes": 8796,
      "dur": "10h 46m",
      "published": "2026-10-26"
     },
@@ -3573,37 +2338,10 @@
      "id": "mjuc5SjtiKI",
      "title": "Software Testing Video Tutorials in Hindi | Learn Software Testing in Hindi | LearnVern",
      "channel": "LearnVern",
-     "views": 588853,
+     "views": 588854,
      "likes": 11061,
      "dur": "1h 05m",
      "published": "2018-08-14"
-    },
-    {
-     "id": "NIkTGnmMU_c",
-     "title": "Manual Testing Complete Tutorial In Hindi",
-     "channel": "CodeStudio",
-     "views": 173752,
-     "likes": 3207,
-     "dur": "10h 35m",
-     "published": "2023-06-26"
-    },
-    {
-     "id": "_5Pme4i2FRU",
-     "title": "Complete Manual Testing Course: Learn Testing from Scratch",
-     "channel": "Automation Testing Insider",
-     "views": 173446,
-     "likes": 3146,
-     "dur": "11h 16m",
-     "published": "2023-12-11"
-    },
-    {
-     "id": "BjfTANG5b4c",
-     "title": "Complete Software Testing in One Shot 4 Hours | Semester Exam | Hindi",
-     "channel": "5 Minutes Engineering",
-     "views": 162813,
-     "likes": 2168,
-     "dur": "3h 57m",
-     "published": "2025-12-03"
     }
    ]
   },
@@ -3613,7 +2351,7 @@
      "id": "qP8kir2GUgo",
      "title": "GitLab CI CD Tutorial for Beginners [Crash Course]",
      "channel": "TechWorld with Nana",
-     "views": 1894196,
+     "views": 1894494,
      "likes": 32762,
      "dur": "1h 09m",
      "published": "2022-06-09"
@@ -3622,17 +2360,26 @@
      "id": "AknbizcLq4w",
      "title": "CI/CD Explained: The DevOps Skill That Makes You 10x More Valuable",
      "channel": "TechWorld with Nana",
-     "views": 622330,
-     "likes": 13140,
+     "views": 622548,
+     "likes": 13145,
      "dur": "21m",
      "published": "2025-04-29"
+    },
+    {
+     "id": "OPwU3UWCxhw",
+     "title": "The IDEAL & Practical CI / CD Pipeline - Concepts Overview",
+     "channel": "Be A Better Dev",
+     "views": 553502,
+     "likes": 12778,
+     "dur": "22m",
+     "published": "2022-02-17"
     },
     {
      "id": "CmVxoNkkACQ",
      "title": "Day-18 | What is CICD ? | Introduction to CICD | How CICD works ? | #devops #abhishekveeramalla",
      "channel": "Abhishek.Veeramalla",
-     "views": 511222,
-     "likes": 6279,
+     "views": 511388,
+     "likes": 6280,
      "dur": "33m",
      "published": "2023-01-30"
     },
@@ -3640,8 +2387,8 @@
      "id": "lEcULR30-GM",
      "title": "Master Full-Stack Docker & CI/CD – Build a Production-Ready Pipeline",
      "channel": "freeCodeCamp.org",
-     "views": 413939,
-     "likes": 4438,
+     "views": 414437,
+     "likes": 4440,
      "dur": "3h 58m",
      "published": "2026-02-12"
     },
@@ -3649,8 +2396,8 @@
      "id": "Xwpi0ITkL3U",
      "title": "Complete GitHub Actions Course - From BEGINNER to PRO",
      "channel": "DevOps Directive",
-     "views": 394718,
-     "likes": 5540,
+     "views": 394926,
+     "likes": 5543,
      "dur": "3h 42m",
      "published": "2025-09-24"
     },
@@ -3658,7 +2405,7 @@
      "id": "h9K1NnqwUvE",
      "title": "CI/CD Full Course | CI/CD Tutorial | Continuous Integration And Continuous Delivery | Simplilearn",
      "channel": "Simplilearn",
-     "views": 239693,
+     "views": 239712,
      "likes": 3025,
      "dur": "1h 27m",
      "published": "2021-05-07"
@@ -3667,19 +2414,10 @@
      "id": "y7S2oSjJ8PA",
      "title": "GitHub Actions Tutorial - Deploy Node.js Application with CI CD and GitHub Actions",
      "channel": "Piyush Garg",
-     "views": 236777,
+     "views": 237185,
      "likes": 5810,
      "dur": "33m",
      "published": "2026-01-26"
-    },
-    {
-     "id": "B7GM6F3BP6A",
-     "title": "CI/CD Made Simple: Build a Real Pipeline",
-     "channel": "Traversy Media",
-     "views": 159242,
-     "likes": 2795,
-     "dur": "35m",
-     "published": "2026-10-05"
     }
    ],
    "hi": [
@@ -3687,7 +2425,7 @@
      "id": "N-Iv4KIOvKY",
      "title": "What is CI/CD Pipeline-Hindi/Urdu | What is Jenkins and how it works | CI/CD Pipeline using Jenkins",
      "channel": "Technical Guftgu",
-     "views": 501474,
+     "views": 501506,
      "likes": 15422,
      "dur": "1h 06m",
      "published": "2021-01-14"
@@ -3696,7 +2434,7 @@
      "id": "NVaP8qtLm6Q",
      "title": "Master JENKINS For Beginners In One Video 🔥 [HINDI] | MPrashant",
      "channel": "M Prashant",
-     "views": 479379,
+     "views": 479559,
      "likes": 9154,
      "dur": "3h 33m",
      "published": "2024-04-15"
@@ -3705,8 +2443,8 @@
      "id": "XaSdKR2fOU4",
      "title": "Jenkins In One Shot | DevOps Production CICD Pipelines [Hindi]",
      "channel": "TrainWithShubham",
-     "views": 444687,
-     "likes": 6801,
+     "views": 445053,
+     "likes": 6805,
      "dur": "6h 23m",
      "published": "2024-09-28"
     },
@@ -3714,7 +2452,7 @@
      "id": "y4RcDlfYKB8",
      "title": "🔥Master CI/CD Pipeline using Jenkins in one shot | Hindi",
      "channel": "Learn Code With Durgesh",
-     "views": 266052,
+     "views": 266107,
      "likes": 5906,
      "dur": "3h 21m",
      "published": "2023-09-05"
@@ -3723,7 +2461,7 @@
      "id": "y7S2oSjJ8PA",
      "title": "GitHub Actions Tutorial - Deploy Node.js Application with CI CD and GitHub Actions",
      "channel": "Piyush Garg",
-     "views": 236777,
+     "views": 237185,
      "likes": 5810,
      "dur": "33m",
      "published": "2026-01-26"
@@ -3732,7 +2470,7 @@
      "id": "Ip2TA2ijDmA",
      "title": "GitLab Masterclass: Create Pipelines in 1 Hour! 🔥 [HINDI]",
      "channel": "M Prashant",
-     "views": 167374,
+     "views": 167479,
      "likes": 2767,
      "dur": "1h 14m",
      "published": "2024-05-20"
@@ -3741,7 +2479,7 @@
      "id": "lFfqBxZf-6c",
      "title": "GitLab In One Shot | DevOps Production CICD Pipelines [Hindi]",
      "channel": "TrainWithShubham",
-     "views": 121540,
+     "views": 121644,
      "likes": 1992,
      "dur": "2h 39m",
      "published": "2024-10-23"
@@ -3750,8 +2488,8 @@
      "id": "Y0aKw5AfUj8",
      "title": "GitHub Actions & DevSecOps in One Shot | Full CICD Project",
      "channel": "TrainWithShubham",
-     "views": 112454,
-     "likes": 944,
+     "views": 112822,
+     "likes": 950,
      "dur": "10h 46m",
      "published": "2026-11-06"
     }
@@ -3760,20 +2498,11 @@
   "figma": {
    "en": [
     {
-     "id": "kbZejnPXyLM",
-     "title": "Free Figma UX Design UI Essentials Course",
-     "channel": "Bring Your Own Laptop",
-     "views": 3105313,
-     "likes": 71246,
-     "dur": "2h 57m",
-     "published": "2021-12-01"
-    },
-    {
      "id": "bI6q16ffdgQ",
      "title": "Basics of Figma UX? Ep 1 - Complete Design Course by Cutting Edge School",
      "channel": "The Cutting Edge School",
-     "views": 1319778,
-     "likes": 30151,
+     "views": 1319954,
+     "likes": 30153,
      "dur": "1h 24m",
      "published": "2023-10-05"
     },
@@ -3781,7 +2510,7 @@
      "id": "ezldKx-jPag",
      "title": "Figma Tutorial for Beginners",
      "channel": "Kevin Stratvert",
-     "views": 1236040,
+     "views": 1236220,
      "likes": 24737,
      "dur": "1h 13m",
      "published": "2024-04-11"
@@ -3790,7 +2519,7 @@
      "id": "RYDiDpW2VkM",
      "title": "Create a Design System with Figma - Full Course",
      "channel": "freeCodeCamp.org",
-     "views": 800963,
+     "views": 800974,
      "likes": 25209,
      "dur": "7h 38m",
      "published": "2021-06-28"
@@ -3799,8 +2528,8 @@
      "id": "1SNZRCVNizg",
      "title": "Free Figma Crash Course for Beginners 2026 | UI/UX Design",
      "channel": "DesignWithArash",
-     "views": 761479,
-     "likes": 16630,
+     "views": 762001,
+     "likes": 16642,
      "dur": "1h 29m",
      "published": "2025-02-24"
     },
@@ -3808,8 +2537,8 @@
      "id": "IOVFRMuPeVQ",
      "title": "Figma Tutorial: A Crash Course for Beginners",
      "channel": "Bring Your Own Laptop",
-     "views": 564573,
-     "likes": 16057,
+     "views": 564639,
+     "likes": 16058,
      "dur": "1h 22m",
      "published": "2023-03-16"
     },
@@ -3817,8 +2546,8 @@
      "id": "23lJ2YAnlC8",
      "title": "Figma Website Design Tutorial 2026",
      "channel": "Codex Community",
-     "views": 438652,
-     "likes": 8431,
+     "views": 439097,
+     "likes": 8433,
      "dur": "26m",
      "published": "2025-08-22"
     },
@@ -3826,162 +2555,22 @@
      "id": "QJBP2uy8LcU",
      "title": "Free Figma UX Design UI Essentials Course",
      "channel": "Bring Your Own Laptop",
-     "views": 358880,
-     "likes": 9489,
+     "views": 359097,
+     "likes": 9491,
      "dur": "2h 40m",
      "published": "2025-08-12"
-    }
-   ],
-   "hi": [
-    {
-     "id": "FxZFKSgpeBc",
-     "title": "Figma UI Design Tutorial: Get Started in Just 20 Minutes (2022) - Hindi",
-     "channel": "Nikhil Pawar",
-     "views": 1891658,
-     "likes": 49418,
-     "dur": "21m",
-     "published": "2021-12-29"
-    },
-    {
-     "id": "mpJb9GNxdYI",
-     "title": "Figma Basics in One Video | Sigma Web Development Course - Tutorial #52",
-     "channel": "CodeWithHarry",
-     "views": 743769,
-     "likes": 23887,
-     "dur": "27m",
-     "published": "2023-11-17"
-    },
-    {
-     "id": "UjPpvf4TNLI",
-     "title": "Figma Tutorial For Beginners in Hindi | figma full course in hindi | ui ux design full course free",
-     "channel": "LearnGrow",
-     "views": 651901,
-     "likes": 14483,
-     "dur": "1h 27m",
-     "published": "2021-12-05"
-    },
-    {
-     "id": "-mbYAj5hvLs",
-     "title": "Figma UI Design Tutorial: Website UI Design in Figma | Figma Tutorial for Beginners in Hindi",
-     "channel": "Nikhil Pawar",
-     "views": 608726,
-     "likes": 16985,
-     "dur": "21m",
-     "published": "2022-01-03"
     },
     {
      "id": "3m0TXas0Vjw",
      "title": "Figma Full Course 2026 – Master Figma from Zero to Pro.",
      "channel": "Supercreator",
-     "views": 329146,
-     "likes": 7665,
+     "views": 329404,
+     "likes": 7667,
      "dur": "6h 15m",
      "published": "2025-11-19"
-    },
-    {
-     "id": "B_Ih-vFc_Qw",
-     "title": "How to use Figma | Figma Tutorial in Hindi",
-     "channel": "Figma with Shruti",
-     "views": 153648,
-     "likes": 3122,
-     "dur": "21m",
-     "published": "2025-06-07"
-    },
-    {
-     "id": "hHY7FyPxzzE",
-     "title": "Figma UI Design tutorial for beginners 2025",
-     "channel": "HBA Services",
-     "views": 144514,
-     "likes": 3618,
-     "dur": "3h 00m",
-     "published": "2025-05-17"
-    },
-    {
-     "id": "4YmPB7KOaLA",
-     "title": "figma tutorial for beginners in Hindi | #figmatutorial  in Hindi by graphics guruji",
-     "channel": "Skillsterr - formerly Graphics Guruji",
-     "views": 126293,
-     "likes": 2351,
-     "dur": "1h 29m",
-     "published": "2023-08-02"
     }
    ]
   },
-  "ux": {
-   "en": [
-    {
-     "id": "6qLq7xkodA8",
-     "title": "UX Design Tutorial For Beginners | ( Course 1/7 )  Foundations User Experience Design",
-     "channel": "My Lesson",
-     "views": 536782,
-     "likes": 10214,
-     "dur": "3h 14m",
-     "published": "2021-06-26"
-    },
-    {
-     "id": "kQ_6faxhyIw",
-     "title": "What is UX Research? | Google UX Design Certificate",
-     "channel": "Grow with Google",
-     "views": 480698,
-     "likes": 9126,
-     "dur": "23m",
-     "published": "2021-04-07"
-    },
-    {
-     "id": "R7urbI0iqb0",
-     "title": "10 Years of UX Product Research Experience in 4.5 hours - Ultimate Crash Course",
-     "channel": "Kevin Liang | Zero to UX",
-     "views": 239331,
-     "likes": 5177,
-     "dur": "4h 32m",
-     "published": "2024-10-08"
-    },
-    {
-     "id": "dDVQthdknyc",
-     "title": "Conduct UX Research and Test Early Concepts | (Course 4/7) Complete Course  | UX  Design by Google",
-     "channel": "My Lesson",
-     "views": 64957,
-     "likes": 725,
-     "dur": "2h 54m",
-     "published": "2021-06-26"
-    },
-    {
-     "id": "kQ2YOLlGjxk",
-     "title": "The Ultimate UX Design Process | Step by Step Guide From Research to Prototype & Beyond",
-     "channel": "Bikash Joshi",
-     "views": 19753,
-     "likes": 822,
-     "dur": "23m",
-     "published": "2024-06-07"
-    },
-    {
-     "id": "j1brWkl1TWg",
-     "title": "UI UX Design Full Course 2027 | UX Research, Design Thinking & User Interviews | Simplilearn",
-     "channel": "Simplilearn",
-     "views": 13158,
-     "likes": 71,
-     "dur": "8h 20m",
-     "published": "2026-12-13"
-    },
-    {
-     "id": "xkXaPOb9Qxo",
-     "title": "User Research Full Course 2026 [FREE] | User Research UX Design Tutorial For Beginners | Simplilearn",
-     "channel": "Simplilearn",
-     "views": 4210,
-     "likes": 69,
-     "dur": "8h 17m",
-     "published": "2026-03-05"
-    },
-    {
-     "id": "A5gc9A6Zj3w",
-     "title": "User Research Full Course 2026 [FREE] | User Research UX Design Tutorial For Beginners | Simplilearn",
-     "channel": "Simplilearn",
-     "views": 1943,
-     "likes": 35,
-     "dur": "8h 17m",
-     "published": "2026-03-06"
-    }
-   ]
-  }
+  "ux": {}
  }
 }
